@@ -4,105 +4,37 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. S&P, 프랑스 신용등급 전망 '부정적' 하향...재정적자 개선 난항 경고</b>
-<blockquote>S&P가 프랑스 신용등급 전망을 '안정적'에서 '부정적'으로 낮췄다. 정치 불안정으로 재정적자 축소가 어려워졌다는 판단이다. 등급 하락 가능성이 커지면서 프랑스 국채 리스크 프리미엄 확대가 우려된다.
-<a href="https://www.ft.com/content/4e16110a-9604-4455-8557-4edece5df01a">[FT]</a> <a href="https://www.wsj.com/world/europe/s-p-revises-outlook-on-french-credit-rating-to-negative-from-stable-eab7384f">[WSJ]</a></blockquote>
+<b>1. Netanyahu, 대연정 구성 위해 Eisenkot에게 총리직 순환 제안...교착 정국 돌파 시도</b>
+<blockquote>이스라엘 Benjamin Netanyahu 총리가 무승부로 끝난 총선 이후 권력 유지를 위해 경쟁자인 Gadi Eisenkot에게 총리직 순환 방안을 제시했다. 대연정 구성을 통해 극우 정당 의존에서 벗어나려는 타협안으로 풀이된다.
+<a href="https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649">[FT]</a></blockquote>
 
-<b>2. 프랑스 3분기 GDP -0.2%...폭염에 Airbus 공장 가동 차질</b>
-<blockquote>프랑스 경제가 3분기 역성장하며 경기침체에 진입했다. 여름 폭염이 항공기 제조사 Airbus의 생산 차질을 유발한 것으로 분석됐다. 초기 추정치보다 하락폭이 컸다.
-<a href="https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5">[WSJ]</a> <a href="https://www.ft.com/content/5325ace3-d69a-4686-acb6-2f06de6afd11">[FT]</a></blockquote>
+<b>2. 대만 타이베이 시장 선거, 친중 성향 국민당 현직 재선...집권 민진당에 타격</b>
+<blockquote>중국과 우호적인 국민당 소속 현직 시장이 타이베이 시장 선거에서 재선에 성공하며, 집권 민진당의 차기 총통 선거 전망에 먹구름이 드리워졌다. 타이완 총통의 재선 가능성에도 부정적 신호로 작용한다.
+<a href="https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542">[FT]</a></blockquote>
 
-<b>3. 프랑스·스페인 11월 인플레이션 급감...유류비 하락 주도</b>
-<blockquote>프랑스와 스페인의 11월 소비자물가 상승률이 예상을 밑돌았다. 유류 가격 하락이 주된 요인이다. 유로존 3분기 경제성장률도 당초 추정치를 하회했다.
-<a href="https://www.wsj.com/world/europe/french-inflation-slides-on-drop-in-fuel-prices-2bd7e78e">[WSJ]</a></blockquote>
+<b>3. 포클랜드 해상 유전 개발 계속 진행...아르헨티나 중단 요구 기각</b>
+<blockquote>유엔 지원 법원이 Javier Milei 아르헨티나 대통령의 포클랜드 제도 해상 유전 개발 중단 요청을 기각했다. 영국령 포클랜드의 신규 석유 산업이 본격화되면서 남대서양 에너지 자산 확보 경쟁이 가속화될 전망이다.
+<a href="https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59">[FT]</a></blockquote>
 
-<b>4. Rheinmetall, 중기 가이던스 대폭 하향...독일 함정·전투차 발주 취소·연기</b>
-<blockquote>독일 방산업체 Rheinmetall이 2030년 매출·마진 전망을 대폭 낮췄다. 독일 정부가 프리깃함 발주를 취소하고 주요 전투차 계약을 연기한 탓이다. 유럽 방산 수요 증가 기대와 엇갈린 모습이다.
-<a href="https://www.wsj.com/business/earnings/arms-maker-rheinmetall-slashes-midterm-forecasts-after-order-setbacks-6f24dfad">[WSJ]</a></blockquote>
+<b>4. 프랑스 대선 구도 급변, 우파 신흥 주자 David Lisnard 약진...급진적 지출 삭감 공약</b>
+<blockquote>칸 시장 출신 우파 후보 David Lisnard가 여론조사에서 급부상하며 프랑스 대선 판도를 흔들고 있다. 비대한 국가 기구 비판과 과감한 재정 긴축 공약이 유권자의 주목을 받으면서 기존 주류 정치권에 새로운 변수로 떠올랐다.
+<a href="https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9">[FT]</a></blockquote>
 
-<b>5. BAE Systems, 유럽 여러 국가에 60억 달러 전투차 공급 계약</b>
-<blockquote>영국 방산업체 BAE Systems가 여러 유럽 국가로부터 총 60억 달러 규모의 전투 차량 공급 계약을 따냈다. 지정학적 긴장 속 유럽 각국의 군비 증강 움직임이 반영됐다.
-<a href="https://www.wsj.com/business/bae-systems-secures-6-billion-in-combat-vehicle-contracts-for-several-european-nations-2205c760">[WSJ]</a></blockquote>
+<b>5. 프랑스 경찰, Le Pen 측근 사법 기밀 유출 혐의로 수사 착수...극우 정당 타격</b>
+<blockquote>프랑스 극우 정당 국민연합 측이 정부 기밀 정보를 불법 입수했다는 의혹으로 Marine Le Pen의 측근이 경찰 수사를 받고 있다. Le Pen은 연루 사실을 부인했지만, 대선을 앞두고 사법 리스크가 부각되고 있다.
+<a href="https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3">[FT]</a></blockquote>
 
-<b>6. 미 국채 수익률 상승·달러 강세...증시 반등 속 리스크 선호 복귀</b>
-<blockquote>미국 국채 수익률이 추수감사절 연휴 이전 하락에서 반전해 상승했다. 주식시장 강세와 달러 강세가 동반됐다. 투자자들은 연준의 12월 금리 결정을 앞두고 주요 고용지표에 주목하고 있다.
-<a href="https://www.wsj.com/finance/investing/short-term-jgb-yields-rise-on-elevated-tokyo-inflation-data-713a900b">[WSJ]</a> <a href="https://www.wsj.com/finance/investing/week-ahead-for-fx-bonds-key-labor-data-in-focus-ahead-of-feds-december-rate-decision-52cad754">[WSJ]</a></blockquote>
+<b>6. 스페인 Sánchez 총리 지지율 급락, 우파 연정 가능성 부상...유로존 정치 불확실성 확대</b>
+<blockquote>Pedro Sánchez 스페인 총리의 여론조사 수치가 급격히 악화되면서 차기 총선에서 우파 연정 정부가 들어설 가능성이 커졌다. 프랑스에 이어 유로존 핵심국에서 정권 교체 리스크가 동시 부상하고 있다.
+<a href="https://www.ft.com/content/19dd970c-6258-49ad-8f2d-df90bff90ef2">[FT]</a></blockquote>
 
-<b>7. 나스닥 2% 급등·AI 주식 재매수...기술주 변동성 휴지기 종료</b>
-<blockquote>나스닥 종합지수가 4월 이후 최대 주간 상승률을 기록하며 마감했다. 투자자들이 AI 관련 우려에서 벗어나 기술주를 재매수한 결과다. Dow와 S&P 500도 강세를 보였다.
-<a href="https://www.wsj.com/finance/stocks/tech-stocks-jump-as-investors-take-a-break-from-ai-jitters-ce6b2846">[WSJ]</a> <a href="https://www.wsj.com/finance/stocks/stock-futures-jump-as-ai-trade-set-for-rebound-98318fc0">[WSJ]</a> <a href="https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81">[FT]</a></blockquote>
+<b>7. 영국 고용연금부 사이버 공격 받아 대부분 온라인 서비스 중단...조사 착수</b>
+<blockquote>영국 고용연금부(DWP)가 사이버 공격을 받아 대부분의 온라인 서비스를 중단하고 조사에 착수했다. 주요 복지 행정 시스템이 마비되면서 선진국 정부 인프라의 사이버 보안 취약성이 다시 한 번 부각됐다.
+<a href="https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4">[FT]</a></blockquote>
 
-<b>8. Trump, Nvidia 개입 후폭풍...미국 증시 밸류에이션 압박 커져</b>
-<blockquote>Trump의 Nvidia 사태 개입이 미국 주식시장에 비용을 부과하고 있다. 정치적 간섭이 달러와 미 국채의 매력을 떨어뜨린 데 이어 이제 주식 시장까지 타격하고 있다는 분석이다.
-<a href="https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10">[FT]</a> <a href="https://www.ft.com/content/9c54e827-3786-4bad-ae06-f9a3f31fcab5">[FT]</a></blockquote>
-
-<b>9. OpenAI, Apple 상대 역고소...영업비밀 절취·공급업체 협박 주장</b>
-<blockquote>OpenAI가 Apple을 영업비밀 절취 혐의로 역고소했다. Apple이 양사와 거래하는 공급업체를 강요하고 위협했다는 주장도 함께 제기됐다. 양사 간 법적 분쟁이 격화되고 있다.
-<a href="https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4">[FT]</a></blockquote>
-
-<b>10. AI 암호 해독 능력 급증...상업·금융 데이터 유출 우려 확산</b>
-<blockquote>신규 AI 모델의 암호 해독 능력이 급격히 향상되면서 은행과 상거래 부문의 데이터 유출 위험이 커지고 있다. 보안 업그레이드 속도를 높여야 한다는 경고가 나왔다.
-<a href="https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a">[FT]</a> <a href="https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7">[FT]</a></blockquote>
-
-<b>11. 영국 고용연금부·FIFA·미 재무부 연쇄 사이버 공격...AI 위협 고조</b>
-<blockquote>영국 고용연금부, FIFA, 미국 재무부 등 주요 기관이 잇따라 사이버 공격을 받았다. AI 발전으로 사이버 위협이 커지면서 서방 경제 전반에 긴장이 높아지고 있다.
-<a href="https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4">[FT]</a> <a href="https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77">[FT]</a></blockquote>
-
-<b>12. Allstate 시스템 장애 수일째 지속...추수감사절 연휴 고객 불편 가중</b>
-<blockquote>미국 보험사 Allstate의 기술 장애가 며칠째 이어지면서 고객들이 추수감사절 연휴 기간 동안 연락에 어려움을 겪고 있다. 기업 대상 사이버 사고가 잇따르고 있다.
-<a href="https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488">[WSJ]</a></blockquote>
-
-<b>13. 미국, 이란 봉쇄 돌파 선박 타격...외교 교착 속 압박 강화</b>
-<blockquote>Trump 대통령이 이란 경제 봉쇄를 우회하려는 선박을 타격했다. 외교 협상이 교착된 가운데 이란에 대한 압박을 높이는 조치다. 중동 지정학 리스크가 다시 부각되고 있다.
-<a href="https://www.wsj.com/world/middle-east/u-s-strikes-vessel-attempting-blockade-run-near-iran-338439e4">[WSJ]</a></blockquote>
-
-<b>14. 국제유가 하락...OPEC+ 주말 회의 앞두고 중동 공급 리스크 엇갈려</b>
-<blockquote>국제유가가 하락 마감했다. 중동 공급 차질 우려에도 불구하고 OPEC+의 주말 회의를 앞두고 2027년 생산 정책에 초점이 맞춰졌다. 시장은 증산 연기 여부를 주목하고 있다.
-<a href="https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1">[WSJ]</a> <a href="https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550">[WSJ]</a></blockquote>
-
-<b>15. 미 천연가스 선물 4.5% 하락...단기 기온 전망 온화</b>
-<blockquote>미국 천연가스 선물 1월물이 첫 거래일 mmBtu당 $3.491로 4.5% 급락했다. 단기 날씨 전망이 온화하게 나오면서 난방 수요 기대가 꺾였다.
-<a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-as-front-month-shifts-to-january-3b1ef621">[WSJ]</a></blockquote>
-
-<b>16. 귀금속 가격 급등...AI 트레이드 복귀로 리스크 선호 증가</b>
-<blockquote>금과 은 등 귀금속 가격이 급등했다. 투자자들이 AI 관련 주식 매수를 재개하고 글로벌 증시가 반등하면서 리스크 선호 심리가 살아났다. 유동성 확보를 위한 매도 압력도 완화됐다.
-<a href="https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98">[WSJ]</a></blockquote>
-
-<b>17. Thames Water, 24억 파운드 긴급 대출 추진...부채 상환 연기 조건</b>
-<blockquote>영국 수도기업 Thames Water가 24억 파운드 긴급 대출 확보를 위해 채무 상환 연기를 추진 중이다. 신규 자금 조달로 당장의 유동성 위기는 넘기겠지만 금융비용 부담은 수억 파운드 늘어날 전망이다.
-<a href="https://www.ft.com/content/f7c0d928-ed8b-4835-9a60-1acf098a98c1">[FT]</a></blockquote>
-
-<b>18. Verizon, Fidium 60억 달러 인수 협상...뉴잉글랜드 광대역 확장</b>
-<blockquote>미국 통신사 Verizon이 Searchlight Capital과 캐나다 BCI 소유의 Fidium을 60억 달러에 인수하는 방안을 협의 중이다. 뉴잉글랜드 지역 광대역망 확충이 목적이다.
-<a href="https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398">[FT]</a></blockquote>
-
-<b>19. 북유럽 채권시장, PE 활용 급증...신속 조달·간소 절차 매력</b>
-<blockquote>사모펀드들이 북유럽 채권시장을 새로운 자금 조달처로 주목하고 있다. 미국 대비 빠른 클로징과 최소한의 서류 절차가 매력적인 대안으로 떠오르고 있다.
-<a href="https://www.wsj.com/finance/investing/private-equity-firms-have-a-surprising-new-source-for-debt-the-nordic-bond-market-24163a71">[WSJ]</a></blockquote>
-
-<b>20. 캐나다 3분기 경상수지 C$44.8억 흑자...2분기 연속 흑자는 4년 만</b>
-<blockquote>캐나다가 3분기 경상수지에서 C$44.8억 흑자를 기록했다. 2분기 연속 흑자는 약 4년 만이다. 다만 시장 예상보다는 흑자 폭이 작았다.
-<a href="https://www.wsj.com/world/americas/canada-posts-current-account-surplus-of-c-4-48-billion-6d4451a7">[WSJ]</a></blockquote>
-
-<b>21. FT, 인플레이션·금리 트래커 업데이트...국가별 비교 차트 제공</b>
-<blockquote>FT가 각국의 최신 인플레이션과 금리 데이터를 인터랙티브 차트로 제공하는 트래커를 업데이트했다. 글로벌 매크로 흐름을 한눈에 비교할 수 있다.
-<a href="https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2">[FT]</a></blockquote>
-
-<b>22. 스위스 증권거래소, IPO 아카데미 신설...유럽 기업 유치 경쟁</b>
-<blockquote>스위스 증권거래소 운영사 SIX가 유망 유럽 기업을 위한 IPO 인큐베이터를 출범한다. 미국 증시로 향하던 유럽 기업들을 역내에 유치하려는 전략이다.
-<a href="https://www.wsj.com/finance/swiss-bourse-to-launch-ipo-academy-in-bid-to-encourage-european-listings-d98da166">[WSJ]</a></blockquote>
-
-<b>23. 중국 중고 명품 시장 40억 달러 규모로 성장...소비 패턴 변화 반영</b>
-<blockquote>중국의 중고 명품 시장이 40억 달러 규모로 확대됐다. WSJ가 중국 최대 리셀 메가스토어를 취재한 결과 소비자 습관 변화가 뚜렷하게 나타나고 있다.
-<a href="https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c">[WSJ]</a></blockquote>
-
-<b>24. 일본 자동차, 중국 판매 급감...Nissan 10월 판매 67% 폭락</b>
-<blockquote>일본 자동차 업체들의 중국 판매가 급감하고 있다. Nissan의 10월 중국 판매는 67% 급락해 코로나 팬데믹 이후 최저 수준을 기록했다. 중국 소비 위축이 주요 원인으로 지목된다.
-<a href="https://www.ft.com/content/f627ff39-58e4-4def-8e79-794d3dc2996b">[FT]</a></blockquote>
-
-<b>25. 인도네시아, 시장 조작 혐의 3명 체포...MSCI 강등 위협 대응</b>
-<blockquote>인도네시아 당국이 시장 조작 혐의로 3명을 체포했다. MSCI가 인도네시아를 독립 시장 지위로 강등하겠다고 위협한 데 따른 조치다. 신흥시장 거버넌스 개선 압박이 커지고 있다.
-<a href="https://www.ft.com/content/50626b00-6d7b-47ac-b1f2-4b150ff9417e">[FT]</a></blockquote>
+<b>8. 스테이블코인 Tether에 러시아 억만장자 지분 보유 사실 드러나...규제 압박 우려</b>
+<blockquote>잘 알려지지 않은 러시아 벤처 투자자 Vitaly Bezrodnykh가 세계 최대 스테이블코인 발행사 Tether의 초기 투자자였던 것으로 확인됐다. 러시아 자본과의 연결 고리가 드러나면서 Tether에 대한 규제 당국의 압박이 거세질 가능성이 제기된다.
+<a href="https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
