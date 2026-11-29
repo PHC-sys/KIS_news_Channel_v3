@@ -4,37 +4,81 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. Netanyahu, 대연정 구성 위해 Eisenkot에게 총리직 순환 제안...교착 정국 돌파 시도</b>
-<blockquote>이스라엘 Benjamin Netanyahu 총리가 무승부로 끝난 총선 이후 권력 유지를 위해 경쟁자인 Gadi Eisenkot에게 총리직 순환 방안을 제시했다. 대연정 구성을 통해 극우 정당 의존에서 벗어나려는 타협안으로 풀이된다.
-<a href="https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649">[FT]</a></blockquote>
+<b>1. 주간 미국 고용지표 발표 주목...금리 인상 압력 가늠자</b>
+<blockquote>이번 주 발표되는 미국 고용지표가 금리 인상 요구 완화 여부를 판가름할 핵심 변수로 주목된다. 최근 노동시장 과열 우려가 제기되며 채권시장 변동성이 확대된 가운데, 고용 증가세와 임금 상승률이 시장 방향을 결정할 전망이다.
+<a href="https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261">[FT]</a></blockquote>
 
-<b>2. 대만 타이베이 시장 선거, 친중 성향 국민당 현직 재선...집권 민진당에 타격</b>
-<blockquote>중국과 우호적인 국민당 소속 현직 시장이 타이베이 시장 선거에서 재선에 성공하며, 집권 민진당의 차기 총통 선거 전망에 먹구름이 드리워졌다. 타이완 총통의 재선 가능성에도 부정적 신호로 작용한다.
-<a href="https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542">[FT]</a></blockquote>
+<b>2. OPEC+ 생산량 검토 2027년까지 연장...전쟁 불확실성에 결속 약화</b>
+<blockquote>OPEC+가 원유 생산량 검토 기한을 2027년까지 연장하기로 결정했다. 중동 전쟁 불확실성이 시장 안정화 능력을 약화시키는 가운데, 회원국들이 각기 다른 경제 우선순위와 불균등한 생산 능력으로 내부 갈등을 겪고 있다.
+<a href="https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed">[WSJ]</a></blockquote>
 
-<b>3. 포클랜드 해상 유전 개발 계속 진행...아르헨티나 중단 요구 기각</b>
-<blockquote>유엔 지원 법원이 Javier Milei 아르헨티나 대통령의 포클랜드 제도 해상 유전 개발 중단 요청을 기각했다. 영국령 포클랜드의 신규 석유 산업이 본격화되면서 남대서양 에너지 자산 확보 경쟁이 가속화될 전망이다.
-<a href="https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59">[FT]</a></blockquote>
+<b>3. 미 옥수수 재배농 E15 연중 판매 허가 추진...정제업체 반발</b>
+<blockquote>미국 옥수수 재배업자들이 에탄올 15% 휘발유(E15) 연중 판매 승인을 의회에 촉구하고 있다. 농업 투입 비용 상승으로 수익성이 악화된 농가들이 생존을 위한 '생명줄'로 규제 완화를 요구하는 반면, 정유업계는 강하게 반대하고 나섰다.
+<a href="https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c">[FT]</a></blockquote>
 
-<b>4. 프랑스 대선 구도 급변, 우파 신흥 주자 David Lisnard 약진...급진적 지출 삭감 공약</b>
-<blockquote>칸 시장 출신 우파 후보 David Lisnard가 여론조사에서 급부상하며 프랑스 대선 판도를 흔들고 있다. 비대한 국가 기구 비판과 과감한 재정 긴축 공약이 유권자의 주목을 받으면서 기존 주류 정치권에 새로운 변수로 떠올랐다.
-<a href="https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9">[FT]</a></blockquote>
+<b>4. 스페인 보수당 총선 승리...극우 연정 가능성에 유로 압력</b>
+<blockquote>스페인 총선에서 보수 국민당(PP)이 승리하며 극우 Vox당과 연정 구성 가능성이 높아졌다. 8년간 이어진 사회당 집권이 막을 내리고 극우 세력이 정부에 합류할 경우, 유럽 정치 리스크가 확대되며 유로존 통화정책에 악재로 작용할 전망이다.
+<a href="https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b">[WSJ]</a></blockquote>
 
-<b>5. 프랑스 경찰, Le Pen 측근 사법 기밀 유출 혐의로 수사 착수...극우 정당 타격</b>
-<blockquote>프랑스 극우 정당 국민연합 측이 정부 기밀 정보를 불법 입수했다는 의혹으로 Marine Le Pen의 측근이 경찰 수사를 받고 있다. Le Pen은 연루 사실을 부인했지만, 대선을 앞두고 사법 리스크가 부각되고 있다.
-<a href="https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3">[FT]</a></blockquote>
+<b>5. 스페인 Sánchez 총리 패배 인정...극우, 의회 다수 확보 임박</b>
+<blockquote>스페인 사회당 Sánchez 총리가 선거 패배를 공식 인정했다. 보수 국민당과 극우 Vox당이 의회 과반을 확보할 것으로 예상되며, 극우 포퓰리즘 세력이 서유럽 주요국 정부에 진입하는 첫 사례가 될 가능성이 커졌다.
+<a href="https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d">[FT]</a></blockquote>
 
-<b>6. 스페인 Sánchez 총리 지지율 급락, 우파 연정 가능성 부상...유로존 정치 불확실성 확대</b>
-<blockquote>Pedro Sánchez 스페인 총리의 여론조사 수치가 급격히 악화되면서 차기 총선에서 우파 연정 정부가 들어설 가능성이 커졌다. 프랑스에 이어 유로존 핵심국에서 정권 교체 리스크가 동시 부상하고 있다.
-<a href="https://www.ft.com/content/19dd970c-6258-49ad-8f2d-df90bff90ef2">[FT]</a></blockquote>
+<b>6. 스페인 개표 종료...극우 Vox, 연정 소수 파트너 확실시</b>
+<blockquote>스페인 총선 개표가 마무리되며 극우 Vox당이 국민당 주도 연정의 소수 파트너로 참여할 것이 확실시됐다. 유럽 주요국 중 극우 세력이 집권 연합에 공식 합류하는 첫 사례로, 유로존 정치 불확실성이 한층 높아질 전망이다.
+<a href="https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8">[FT]</a></blockquote>
 
-<b>7. 영국 고용연금부 사이버 공격 받아 대부분 온라인 서비스 중단...조사 착수</b>
-<blockquote>영국 고용연금부(DWP)가 사이버 공격을 받아 대부분의 온라인 서비스를 중단하고 조사에 착수했다. 주요 복지 행정 시스템이 마비되면서 선진국 정부 인프라의 사이버 보안 취약성이 다시 한 번 부각됐다.
-<a href="https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4">[FT]</a></blockquote>
+<b>7. ECB 신임 총재 취임 초기 시험대...유로존 경기 불확실성 직면</b>
+<blockquote>Pablo Hernández de Cos ECB 신임 총재가 취임 초기부터 유로존 경기 둔화와 정치 리스크라는 이중 압박에 직면했다. 스페인 극우 연정 가능성과 독일 경기 침체 우려 속에서 통화정책 선회 여지가 제한되며, 조기 신뢰 구축이 관건이 될 전망이다.
+<a href="https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064">[FT]</a></blockquote>
 
-<b>8. 스테이블코인 Tether에 러시아 억만장자 지분 보유 사실 드러나...규제 압박 우려</b>
-<blockquote>잘 알려지지 않은 러시아 벤처 투자자 Vitaly Bezrodnykh가 세계 최대 스테이블코인 발행사 Tether의 초기 투자자였던 것으로 확인됐다. 러시아 자본과의 연결 고리가 드러나면서 Tether에 대한 규제 당국의 압박이 거세질 가능성이 제기된다.
-<a href="https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13">[FT]</a></blockquote>
+<b>8. 유럽, '두려움 아닌 혁신' 선택해야...기술·산업 경쟁력 위기</b>
+<blockquote>유럽이 기술과 산업 혁신에서 중국과 미국에 뒤처지며 경쟁력 위기를 맞았다. 두 국가 모두 과감한 투자와 규제 완화로 신산업 주도권을 확보한 반면, 유럽은 보수적 규제와 위험 회피 성향으로 성장 기회를 놓치고 있다는 지적이 나온다.
+<a href="https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214">[FT]</a></blockquote>
+
+<b>9. Jensen Huang 의회 청문회 주목...AI 규제 본격화 신호</b>
+<blockquote>Nvidia CEO Jensen Huang이 이번 주 의회 청문회에 출석하며 워싱턴의 AI 우호 기조가 종료될 것이라는 전망이 나온다. 의회 감독과 규제 강화가 본격화되면서, 그간 완만했던 AI 산업 정책 환경이 엄격한 견제 국면으로 전환될 조짐이다.
+<a href="https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32">[WSJ]</a></blockquote>
+
+<b>10. Huang 의회 출석 앞두고 Nvidia 거버넌스 재점화...BBC 사장도 의원 질의</b>
+<blockquote>Jensen Huang의 상원 청문회를 앞두고 Nvidia 거버넌스 이슈가 다시 주목받고 있다. 같은 주 영국에서는 BBC 사장이 의회 질의에 응답하며, 양측 모두 공공 감독 강화라는 공통 압박에 직면한 모습이다.
+<a href="https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20">[FT]</a></blockquote>
+
+<b>11. AI 주가 변동성 급등...Nvidia 급락에 거버넌스 리스크 경고</b>
+<blockquote>AI 관련 주식의 급격한 등락이 이어지며 Nvidia 주가가 급락했다. 거버넌스 리스크와 규제 불확실성이 부각되면서, AI 섹터 전반에 대한 밸류에이션 재평가 압력이 가중되고 있다는 분석이다.
+<a href="https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f">[WSJ]</a></blockquote>
+
+<b>12. 민주당, 테크 억만장자 세금 허점 차단 추진...Huang·Musk 겨냥</b>
+<blockquote>민주당이 테크 억만장자들이 애용하는 '양도자 보유 연금 신탁(GRAT)' 세금 허점을 폐쇄하려는 움직임을 보이고 있다. Jensen Huang, Elon Musk, Satya Nadella, Lisa Su 등이 활용해온 이 절세 수단이 정치권의 타깃이 되면서, 테크 업계에 새로운 정치 리스크로 부상했다.
+<a href="https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408">[FT]</a></blockquote>
+
+<b>13. SpaceX·Tesla 합병 연말 전 성사 가능성...머스크 제국 통합 가속</b>
+<blockquote>SpaceX와 Tesla의 합병이 연말 이전에 성사될 가능성이 커졌다. 역대 최대 규모 M&A가 될 이번 거래는 Elon Musk의 기업 제국을 하나로 통합하는 전략의 일환으로, 자본시장과 규제 당국의 반응이 주목된다.
+<a href="https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e">[WSJ]</a></blockquote>
+
+<b>14. 트럼프 크립토 토큰 50% 폭락...벤처 타격 가중</b>
+<blockquote>트럼프 진영의 World Liberty 크립토 토큰이 50% 폭락하며 벤처 사업에 타격을 입었다. USD1 스테이블코인도 일시적으로 94센트까지 하락해 달러 페그를 이탈했다가 회복했으나, 프로젝트 신뢰도에 의문이 제기되고 있다.
+<a href="https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0">[WSJ]</a></blockquote>
+
+<b>15. 트럼프 이민 단속 강화로 화이트칼라 인력 파이프라인 마비</b>
+<blockquote>트럼프 행정부의 이민 단속 강화로 화이트칼라 인력 공급 경로가 막히고 있다. 고학력 외국인 인재 유입이 급감하며 미국 기업들이 인력난을 겪고 있으며, 장기적으로 경제 성장에 역풍이 될 것이라는 우려가 커지고 있다.
+<a href="https://www.wsj.com/articles/trumps-immigration-crackdown-is-choking-off-a-white-collar-talent-pipeline-dbcd5729">[WSJ]</a></blockquote>
+
+<b>16. 일본, AI 사이버 공격 급증...1인당 피해율 미국 추월</b>
+<blockquote>일본 기업들이 AI 기반 사이버 공격 급증으로 수백 건의 데이터 유출을 겪으며 주요 앱과 웹사이트가 오프라인에 내몰렸다. 1인당 피해 발생률이 미국을 넘어서며, 일본의 사이버 보안 취약성이 심각한 수준임이 드러났다.
+<a href="https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084">[FT]</a></blockquote>
+
+<b>17. 대만 집권 여당 지방선거 선전...對중국 강경 노선 지지 확인</b>
+<blockquote>대만 집권 여당이 지방선거에서 예상보다 선전하며 중국과의 거리두기 노선에 대한 지지를 확인받았다. 중국과의 긴밀한 관계를 선호하는 야당이 후퇴하면서, 대만 정치 지형이 대중 강경 쪽으로 기울었다는 평가다.
+<a href="https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections">[Economist]</a></blockquote>
+
+<b>18. 이스라엘 거국 연정 협상 난항...Netanyahu·Eisenkot 회담 성과 없어</b>
+<blockquote>이스라엘 Benjamin Netanyahu와 Gadi Eisenkot의 일요일 회담이 아무런 합의 없이 끝났다. 경쟁 정당들이 의회 과반 확보를 위해 고군분투하는 가운데, 거국 연정 구성 전망은 여전히 불투명한 상태다.
+<a href="https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840">[FT]</a></blockquote>
+
+<b>19. 스위스, 무기 수출법 완화 국민투표 통과...54% 찬성</b>
+<blockquote>스위스 국민투표에서 54% 이상이 찬성하며 엄격한 무기 수출법이 완화됐다. 무기 판매 대상국 제한과 구매자의 사용처 규제가 완화되면서, 중립국 스위스의 방산 정책이 전환점을 맞았다.
+<a href="https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
