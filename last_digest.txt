@@ -4,65 +4,129 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 이란, 호르무즈 예인선단까지 공격...해협 운영 인프라로 타격 확대</b>
-<blockquote>이란이 유조선과 화물선에 이어 호르무즈 해협 운영을 떠받치는 예인선단까지 공격 대상에 올렸다. 해협의 통항 유지에 필요한 기반 설비로 표적을 넓힌 것이다.
-<a href="https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd">[WSJ]</a></blockquote>
+<b>1. 유가 약 3개월 만에 최대 일간 급등...사우디 에너지 시설 피습에 호르무즈 위협 재부각</b>
+<blockquote>유가 선물이 약 3개월 만에 가장 큰 일간 상승폭을 기록했다. 사우디 에너지 인프라에 대한 새 공격과 호르무즈 해협 선박 위협이 이어지면서, 글로벌 공급 과잉 기대감을 상쇄했다.
+<a href="https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78">[WSJ]</a></blockquote>
 
-<b>2. OPEC+, 핵심 생산 논의 내년으로 이월...공급 과잉 전망 속 유가 혼조</b>
-<blockquote>OPEC+가 핵심 생산 논의를 내년으로 미루고, 2027년 쿼터 정책 결정은 6월로 연기했다. 회원국들은 생산능력 문제를 계속 협의하기로 했다. 시장이 글로벌 공급 과잉 가능성을 가늠하는 가운데 유가 선물은 혼조세로 마감했다.
-<a href="https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c">[WSJ]</a> <a href="https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300">[WSJ]</a></blockquote>
+<b>2. 美 10년물 금리 5% 재돌파...Fed 다음 주 금리 인상 기대 굳어져</b>
+<blockquote>10년물 국채 금리가 5% 선을 되찾았다. 미국 경제지표가 Fed의 다음 주 금리 인상 기대를 뒷받침한 영향이다. 유로존 국채 금리는 둔화된 물가 지표에도 상승세를 이어갔다.
+<a href="https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93">[WSJ]</a></blockquote>
 
-<b>3. 아르헨티나 500억 달러 LNG 프로젝트 승인...공급선 다변화 경쟁 가속</b>
-<blockquote>아르헨티나 YPF가 Eni, XRG와 함께 추진하는 500억 달러 규모 LNG 프로젝트를 승인했다. 초기 생산량은 연 1,200만t이며 최대 1,800만t까지 늘어날 수 있다. Eni가 세계 최대 부유식 LNG 설비를 짓는 이 사업은 향후 20년간 연 100억 달러가량의 수출 수입을 낼 것으로 FT는 전했다.
-<a href="https://www.wsj.com/business/energy-oil/argentinas-ypf-greenlights-50-billion-lng-project-with-eni-xrg-ee4609a8">[WSJ]</a> <a href="https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a">[FT]</a></blockquote>
+<b>3. 美 2년물 금리 0.11%p 급등...차입 비용 2주 만에 최고</b>
+<blockquote>경제지표 발표 직후 2년물 국채 가격이 하락하며 금리가 0.11%p 뛰었다. 미국 차입 비용은 2주 만에 가장 높은 수준으로 올라섰다.
+<a href="https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc">[FT]</a></blockquote>
 
-<b>4. 이스라엘, 트럼프 국제안정화군 가자 진입 허용...평화안 이행은 여전히 더뎌</b>
-<blockquote>이스라엘이 트럼프 대통령이 구상한 국제안정화군의 가자지구 진입을 받아들였다. Board of Peace는 수개월간 지연된 평화유지군이 이르면 1월 배치될 수 있다고 밝혔다. WSJ는 걸림돌 하나가 풀렸을 뿐 평화안 진전은 간헐적이라고 평가했다.
-<a href="https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9">[WSJ]</a> <a href="https://www.ft.com/content/cc0be51d-2da6-45fd-9e6e-0d31ef72e677">[FT]</a></blockquote>
+<b>4. Kevin Warsh와 Fed 금리 인상 변수...연말 증시 또 한 번 흔들까</b>
+<blockquote>FT는 Fed의 금리 인상이 또 한 차례 시장 매도세를 촉발할 수 있는지 짚었다. Kevin Warsh를 둘러싼 크리스마스 시즌 시장 부담을 거론하며 연말 Fed 행보에 쏠린 경계심을 조명했다.
+<a href="https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4">[FT]</a></blockquote>
 
-<b>5. 김정은, 중국 국빈 방문...북중 경제·지정학 협력 심화 신호</b>
-<blockquote>김정은 북한 국무위원장이 시진핑 주석과 회담하기 위해 중국을 찾았다. 김정은의 첫 중국 국빈 방문으로, 미국과 러시아가 북한에 접근하는 시점에 이뤄졌다. 전문가들은 양국의 경제·지정학적 동반자 관계를 강화하려는 행보로 분석한다.
-<a href="https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706">[FT]</a> <a href="https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8">[WSJ]</a></blockquote>
+<b>5. 금 선물 하락 마감...실질금리·달러 강세에 매파적 Fed 재반영</b>
+<blockquote>금 선물이 장 초반 상승분을 반납하고 하락 마감했다. 실질금리 상승과 달러 강세가 부담으로 작용했고, 시장이 Fed의 매파적 스탠스를 다시 가격에 반영한 점도 눌렀다.
+<a href="https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a">[WSJ]</a></blockquote>
 
-<b>6. 미국, 자국 기업에 중국 사업 위험 '고조' 경고...보복 가능성도 거론</b>
-<blockquote>미국 정부가 중국의 사업 환경이 악화하고 있다며 자국 기업에 경고를 내놨다. 공급망과 외국법 준수에 관한 중국의 규정이 사업 환경을 근본적으로 바꿔 놓았다는 설명이다. 미국 기업이 보복에 직면할 수 있다는 언급도 나왔다.
-<a href="https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64">[FT]</a> <a href="https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67">[WSJ]</a></blockquote>
+<b>6. 유로존 11월 물가 3.7%로 둔화...ECB 목표 2%와는 여전히 격차</b>
+<blockquote>11월 유로존 소비자물가 상승률이 3.7%로 낮아졌다. 다만 ECB의 목표치인 2%를 크게 웃도는 수준이다.
+<a href="https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128">[FT]</a></blockquote>
 
-<b>7. 중국, 다리형 로봇 수출 통제...첨단 기술 분야 '목줄 쥐기' 확대</b>
-<blockquote>중국이 군사적으로 활용될 수 있는 다리형(legged) 로봇의 수출을 통제하기로 했다. 새 규정에는 일부 첨단 휴머노이드 로봇도 포함됐다. 베이징이 첨단 기술 분야에서 핵심 공급을 장악하려는 흐름의 연장선으로 읽힌다.
-<a href="https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19">[FT]</a></blockquote>
+<b>7. 물가 둔화에도 ECB 12월 인상 유력...에너지 하락에 HICP 전월비 0.6% 감소</b>
+<blockquote>에너지 가격 하락이 크게 작용하면서 11월 HICP 전월 대비 하락폭이 0.6%에 달했다. 그럼에도 이번 물가 둔화가 ECB의 12월 금리 인상 기조를 꺾지는 못할 것이라는 분석이 나온다.
+<a href="https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a">[FT]</a></blockquote>
 
-<b>8. 미국산 구리, 중국행 컨테이너 쇄도...지역 간 가격차 노린 트레이드 부상</b>
-<blockquote>트레이더들이 미국에서 구리를 컨테이너에 가득 채워 더 높은 값을 쳐주는 중국으로 실어 보내고 있다. WSJ는 이를 요즘 가장 뜨거운 트레이드로 소개했다.
-<a href="https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e">[WSJ]</a></blockquote>
+<b>8. BOE Sarah Breeden "추가 인상 확정 아냐"...이달 인상론에 선 그어</b>
+<blockquote>Sarah Breeden BOE 부총재는 이달 중 기준금리를 올릴 근거가 있다면서도, 인상이 결코 보장된 것은 아니라고 밝혔다. 추가 인상 여부를 열어둔 발언이다.
+<a href="https://www.wsj.com/world/uk/boes-breeden-says-another-rate-rise-isnt-assured-7b75ea4c">[WSJ]</a></blockquote>
 
-<b>9. 독일 11월 인플레 또 둔화...이란 전쟁發 에너지 비용에 물가 압력 재확대 우려</b>
-<blockquote>독일의 11월 물가 상승률이 10월의 큰 폭 하락에 이어 소폭 더 낮아졌다. 다만 이란 전쟁으로 에너지 비용이 높은 수준을 유지하고 있어, 앞으로 몇 달간은 물가 압력이 다시 커질 것으로 예상된다.
-<a href="https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3">[WSJ]</a></blockquote>
+<b>9. ECB, Giorgia Meloni 정부에 은행세 경고...내년 총선 앞둔 마지막 예산 변수</b>
+<blockquote>이탈리아 집권 연정은 내년 총선 전 마지막 예산안에서 금융기관 법인세율 인상을 추진하고 있다. ECB가 이에 대해 우려의 뜻을 전달한 것으로 나타났다.
+<a href="https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892">[FT]</a></blockquote>
 
-<b>10. 11월 컨센서스, 2027년 Fed·BoE 금리 경로 상향...전망치 10월보다 높아져</b>
-<blockquote>FT가 집계한 11월 전문가 컨센서스에서 2027년 Federal Reserve와 Bank of England의 금리 경로 전망이 10월보다 높아졌다. 두 중앙은행 모두 금리가 더 높게 유지될 것으로 예상하는 쪽으로 기운 셈이다.
-<a href="https://www.ft.com/content/c02f0314-ed34-465e-a045-86b3c5cd7334">[FT]</a></blockquote>
+<b>10. 美 11월 ISM 제조업 PMI 55.4...확장 국면 유지</b>
+<blockquote>ISM 11월 제조업 PMI는 55.4로, 10월(55.5)보다 0.1포인트 낮아지는 데 그쳤다. 기준선 50을 크게 웃돌며 제조업 활동이 확장 흐름을 이어갔다.
+<a href="https://www.wsj.com/economy/u-s-factory-activity-expanded-in-november-4b615a52">[WSJ]</a></blockquote>
 
-<b>11. 캐나다 분기 성장률 2.2%...예상 웃돈 내수 탄탄함 확인</b>
-<blockquote>캐나다의 직전 분기 경제 성장률이 2.2%로 시장 예상을 웃돌았다. 가계 소비와 건설 투자가 수출 둔화와 기업 재고 감소 폭 확대를 상쇄했다.
-<a href="https://www.wsj.com/economy/central-banking/canadas-economy-grows-stronger-than-expected-2-2-1834d749">[WSJ]</a></blockquote>
+<b>11. 美 JOLTS 해고 감소...노동시장 긴축 신호</b>
+<blockquote>10월 JOLTS에서 해고 건수가 다시 줄었다. 기업들이 인력을 내보내는 데 소극적임을 보여주는 결과로, 미국 노동시장이 더 타이트해지고 있음을 시사한다.
+<a href="https://www.ft.com/content/9b7897cd-2bd5-4cd2-97f9-c3757b64b84a">[FT]</a></blockquote>
 
-<b>12. 캐나다 에너지장관 "새 구매처 발굴"...대아시아 석유·가스 판매 확대 추진</b>
-<blockquote>캐나다 에너지장관은 자원 정책의 초점이 석유·가스의 아시아 판매 확대에 있으며 중국이 핵심 구매국이라고 밝혔다. 미국 시장에 대한 목재 의존도를 낮추기 위해 임업 구조도 바꿀 계획이다.
-<a href="https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9">[WSJ]</a></blockquote>
+<b>12. 캐나다 11월 제조업 PMI 50.1...기준선 회복했으나 부진 지속</b>
+<blockquote>S&amp;P Global 캐나다 제조업 PMI는 11월 50.1을 기록했다. 10월 49.6으로 기준선 아래로 떨어졌다가 소폭 반등했지만, 사실상 변화가 거의 없는 수준이다.
+<a href="https://www.wsj.com/economy/canada-manufacturing-pmi-ticks-up-in-november-as-conditions-remain-soft-6721cd88">[WSJ]</a></blockquote>
 
-<b>13. 한국 연간 수출 사상 첫 1조 달러 돌파...AI 반도체 수요가 견인</b>
-<blockquote>아시아 4위 경제국인 한국의 올해 수출이 사상 처음으로 1조 달러를 넘어섰다. 11월에도 인공지능용 반도체 수요가 강하게 이어지며 수출을 끌어올렸다.
-<a href="https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46">[WSJ]</a></blockquote>
+<b>13. 美 증시 상승...AI 순환매 지속에도 유가·금리 반등이 상단 제약</b>
+<blockquote>투자자들이 AI 관련주로 다시 자금을 돌리면서 미국 증시가 올랐다. 다만 유가와 국채 금리가 반등해 상승폭은 제한됐다.
+<a href="https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33">[WSJ]</a></blockquote>
 
-<b>14. 뉴욕증시 AI 반등 지속...올해 최대 수준 기술주 변동성 뒤 상승</b>
-<blockquote>미국 증시가 올해 가장 큰 기술주 변동성 장세를 겪은 뒤 AI 반등세를 이어가며 상승했다. 나스닥이 상승을 주도했고 메모리·반도체 업체의 오름폭이 컸다. FT는 11월이 AI 트레이드에 대한 투자자 확신이 흔들리며 등락이 컸던 한 달이었다고 짚었다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d">[WSJ]</a> <a href="https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68">[WSJ]</a> <a href="https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a">[FT]</a></blockquote>
+<b>14. BlackRock, 美 증시 낙관론 복귀...기술주 매도 뒤 AI 확산에 매력 부각</b>
+<blockquote>세계 최대 자산운용사 BlackRock이 미국 주식에 대한 시각을 다시 긍정적으로 바꿨다. 10월 투자의견을 낮췄지만, AI 활용이 폭넓게 확산되면서 투자 매력이 높아졌다고 판단했다.
+<a href="https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda">[FT]</a></blockquote>
 
-<b>15. 스페인 총선 중도우파 승리...Vox 이민 요구가 연정 협상 변수로</b>
-<blockquote>스페인 유권자들이 8년간 이어진 Pedro Sánchez 총리의 사회당 정부에 등을 돌렸고, 중도우파 연정이 정권 인수를 준비 중이다. 연정 협상은 극우 Vox의 이민 관련 요구가 관건으로, 대규모 추방을 내세운 Vox와 달리 국민당(People's Party)은 신중한 입장이다. FT는 스페인 경제의 호조가 연정 세력이 Vox의 극단적 성향을 제어할 유인이 될 것이라고 짚었다.
-<a href="https://www.wsj.com/podcasts/opinion-potomac-watch/voters-in-spain-reject-the-ruling-socialists-as-europeans-move-right/3598AFB5-932B-4FD8-BDDA-0BD0A06C5D58">[WSJ]</a> <a href="https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb">[FT]</a> <a href="https://www.ft.com/content/1411d8a6-5efa-45d2-967a-590204fd783d">[FT]</a></blockquote>
+<b>15. Jensen Huang, 의회서 해명 나서...Nvidia 칩 밀반입 인지 의혹 압박</b>
+<blockquote>Jensen Huang은 Alice Huang에게 민감한 정보를 제공했다고 생각하지 않는다고 밝혔다. Nvidia가 칩 밀반입 사실을 알고 있었다는 의혹을 해명하기 위해 의회를 찾았다.
+<a href="https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168">[WSJ]</a></blockquote>
+
+<b>16. 美 신규 칩 규제 중국 AI에 타격...영향은 일시적일 듯</b>
+<blockquote>Economist는 미국의 새로운 반도체 통제가 중국 AI 산업에 상당한 타격을 줄 것으로 진단했다. 다만 그 효과는 오래가지 않을 것이라고 분석했다.
+<a href="https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard">[Economist]</a></blockquote>
+
+<b>17. Micron CEO "메모리 공급난 2028년까지"...수요·가격 강세 지속</b>
+<blockquote>Sanjay Mehrotra Micron CEO는 올해 실적 급증을 이끈 수요와 가격 추세가 여전히 강하다고 밝혔다. 메모리 공급 부족이 2028년까지 이어질 것으로 본다는 입장을 유지했다.
+<a href="https://www.wsj.com/tech/micron-ceo-still-sees-memory-crunch-lasting-through-2028-01c52749">[WSJ]</a></blockquote>
+
+<b>18. Marvell, 3분기 매출 증가...데이터센터 부문 전년비 75% 급증</b>
+<blockquote>Marvell의 3분기 매출이 늘었고, 성장을 이끈 건 데이터센터 사업이다. Matt Murphy CEO는 이 부문 매출이 전년 대비 75% 증가했다고 설명했다.
+<a href="https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4">[WSJ]</a></blockquote>
+
+<b>19. 美 천연가스 선물 상승...예보 다소 추워져 난방 수요 기대 확대</b>
+<blockquote>미국 천연가스 선물이 올라 마감했다. 단기 기상 예보가 온화한 쪽에서 약간 쌀쌀한 쪽으로 바뀌면서 난방 수요 전망이 커졌다.
+<a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e">[WSJ]</a></blockquote>
+
+<b>20. 구리 교역 흐름 역전...美에서 中으로 방향 선회</b>
+<blockquote>구리 교역 흐름이 미국발에서 중국행으로 뒤바뀌었다. 트레이더들이 기존 방향을 U턴해 미국에서 중국으로 대량의 구리를 보내고 있다.
+<a href="https://www.wsj.com/logistics-report/copper-trade-flow-flips-to-china-from-u-s-d0f16d0a">[WSJ]</a></blockquote>
+
+<b>21. IMO, 친환경 해운 규제 또 연기...net-zero 틀 채택 무산</b>
+<blockquote>국제해사기구(IMO) 특별회의에서 선박 탄소 순배출 제로 체계 채택이 다시 미뤄졌다. 약 80개국이 도입을 원했지만 채택에 필요한 지지에는 미치지 못했다.
+<a href="https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e">[WSJ]</a></blockquote>
+
+<b>22. Dangote, 나이지리아 IPO로 정유소 자금 $20억 조달...개인투자자 대거 몰려</b>
+<blockquote>아프리카 최고 부자 Dangote가 정유소 건설 자금으로 $20억을 마련했다. 대대적인 광고 공세 속에 수백만 명의 일반 나이지리아인이 공모에 참여했다.
+<a href="https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923">[FT]</a></blockquote>
+
+<b>23. 콜롬비아 석유·가스 부활 시도...Venezuela·Guyana·Brazil 증산에 험난</b>
+<blockquote>콜롬비아가 석유·가스 산업 재건에 나섰지만 기업 유치가 쉽지 않아 보인다. 인근 Venezuela, Guyana, Brazil이 생산을 늘리고 있어 경쟁이 치열하다.
+<a href="https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda">[FT]</a></blockquote>
+
+<b>24. 러시아, 우크라이나에 미사일 40발·드론 100기...인프라·경제 파괴 공세 지속</b>
+<blockquote>러시아가 미사일 40발과 드론 100기가량을 쏟아부어 5명이 숨지고 주요 교량이 파손됐다. 우크라이나의 인프라와 경제를 무너뜨리려는 전략적 공세의 일환으로 풀이된다.
+<a href="https://www.wsj.com/world/russian-strikes-in-ukraine-kill-five-damage-major-bridge-0add74f4">[WSJ]</a></blockquote>
+
+<b>25. 키이우 英 대사관저 러시아 공격 피격...Andy Burnham "평화 외면"</b>
+<blockquote>러시아의 공격이 키이우에 있는 영국 대사관저를 타격했다. Andy Burnham은 이번 공격을 '무모하다'고 규탄하며, 평화에 대한 '완전한 무시'를 보여준다고 비판했다.
+<a href="https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084">[FT]</a></blockquote>
+
+<b>26. 헤즈볼라 지지자, 베이루트 도로 봉쇄...레바논 정부 결정에 반발</b>
+<blockquote>레바논 정부가 폭발물 적재 트럭 사건을 특별 법원에 회부하자 헤즈볼라 지지자들이 베이루트 거리를 막고 항의했다. 정부가 무장 해제를 시도하는 가운데 벌어진 일이다.
+<a href="https://www.ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf">[FT]</a></blockquote>
+
+<b>27. 김정은, 베이징 방문...시진핑과 회담, 그 어느 때보다 커진 협상력</b>
+<blockquote>김정은이 시진핑의 환대 속에 베이징에 도착했다. 시진핑은 Trump, Putin과의 정상회담을 마친 직후 북한 지도자를 맞았다. 이번 첫 국빈 방문은 양국의 경제·지정학적 협력을 심화하려는 행보로 분석된다.
+<a href="https://www.wsj.com/world/asia/kim-jong-un-rolls-into-beijing-with-more-leverage-than-ever-cc2987c4">[WSJ]</a></blockquote>
+
+<b>28. 트럼프 "튀르키예, 러시아 S-400 포기하고 F-35 확보"...NATO 동맹 간 갈등 해소 가능성</b>
+<blockquote>트럼프 대통령은 튀르키예가 러시아제 미사일 방어 시스템을 내려놓는 대신 F-35를 얻게 될 것이라고 밝혔다. 이번 발표로 NATO 동맹국 간 오랜 분쟁이 마무리될 수 있다.
+<a href="https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185">[WSJ]</a></blockquote>
+
+<b>29. 프랑스 대선 선두주자들, 독일과의 관계 흔들어...EU 근간 시험대</b>
+<blockquote>프랑스 대선 선두권 후보들이 EU의 토대가 된 프랑스·독일 관계에 도전장을 내밀고 있다. 전후 유럽의 핵심 축이 전례 없는 시험대에 올랐다.
+<a href="https://www.wsj.com/world/europe/the-relationship-at-the-heart-of-europe-is-being-tested-like-never-before-9c281fe8">[WSJ]</a></blockquote>
+
+<b>30. Ford, 독일 생산 100년 만에 종료...$20억 투자 상각, 글로벌 자동차 업계 격변 방증</b>
+<blockquote>Ford가 독일 공장 투자 $20억을 손실 처리했다. EV 전환 부진과 비용 상승, 중국산 수출 확대 여파로 독일 내 수익성 있는 차량 생산은 불가능하다고 판단했다.
+<a href="https://www.wsj.com/business/autos/fords-closure-of-nearly-century-old-plant-shows-global-industrys-turmoil-f2f7f6cf">[WSJ]</a></blockquote>
+
+<b>31. 美 인구 100년 만에 첫 감소 전망...이민 단속 여파</b>
+<blockquote>이민 단속 강화로 미국 인구가 약 100년 만에 처음으로 줄어들 전망이다. 인구 조사 기록이 시작된 1790년 이후 감소한 사례는 단 한 번뿐이었다.
+<a href="https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
