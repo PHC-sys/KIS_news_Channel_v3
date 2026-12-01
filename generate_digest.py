@@ -33,6 +33,18 @@ KST         = timezone(timedelta(hours=9))
 # ─────────────────────────────────────────────────────────────────
 # README 로드
 # ─────────────────────────────────────────────────────────────────
+def extract_text(response) -> str:
+    """응답에서 text 블록만 뽑아 이어붙인다.
+
+    현행 모델은 thinking이 기본 활성이라 content[0]에
+    text 블록이 아닌 thinking 블록이 올 수 있다.
+    thinking 블록에는 .text 속성이 없으므로 인덱스 접근은 안전하지 않다.
+    """
+    return "".join(
+        b.text for b in response.content if getattr(b, "type", None) == "text"
+    ).strip()
+
+
 def load_readme() -> str:
     return (BASE_DIR / "README.md").read_text(encoding="utf-8")
 
@@ -94,12 +106,12 @@ def plan_digest(client: anthropic.Anthropic, articles: list[dict]) -> str:
     )
 
     response = client.messages.create(
-        model="claude-sonnet-4-5",
+        model="claude-sonnet-5-5",
         max_tokens=3000,
         system="당신은 FICC 매크로 트레이딩 전문 뉴스 에디터입니다.",
         messages=[{"role": "user", "content": msg}],
     )
-    plan = response.content[0].text.strip()
+    plan = extract_text(response)
     print("  1단계 완료.")
     return plan
 
@@ -124,7 +136,7 @@ def write_digest(client: anthropic.Anthropic, articles: list[dict], plan: str) -
     )
 
     response = client.messages.create(
-        model="claude-sonnet-4-5",
+        model="claude-sonnet-5-5",
         max_tokens=16000,
         system="당신은 KIS Global Brief 텔레그램 채널의 글로벌 마켓 뉴스 에디터입니다.",
         messages=[{"role": "user", "content": msg}],
@@ -133,7 +145,7 @@ def write_digest(client: anthropic.Anthropic, articles: list[dict], plan: str) -
     stop_reason = response.stop_reason
     if stop_reason == "max_tokens":
         print("[경고] max_tokens 도달 — 응답이 잘렸을 수 있음. 다이제스트를 확인하세요.")
-    result = response.content[0].text.strip()
+    result = extract_text(response)
     print(f"  2단계 완료. (stop_reason={stop_reason})")
     return result
 
