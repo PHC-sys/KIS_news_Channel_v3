@@ -4,81 +4,65 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 주간 미국 고용지표 발표 주목...금리 인상 압력 가늠자</b>
-<blockquote>이번 주 발표되는 미국 고용지표가 금리 인상 요구 완화 여부를 판가름할 핵심 변수로 주목된다. 최근 노동시장 과열 우려가 제기되며 채권시장 변동성이 확대된 가운데, 고용 증가세와 임금 상승률이 시장 방향을 결정할 전망이다.
-<a href="https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261">[FT]</a></blockquote>
+<b>1. 이란, 호르무즈 예인선단까지 공격...해협 운영 인프라로 타격 확대</b>
+<blockquote>이란이 유조선과 화물선에 이어 호르무즈 해협 운영을 떠받치는 예인선단까지 공격 대상에 올렸다. 해협의 통항 유지에 필요한 기반 설비로 표적을 넓힌 것이다.
+<a href="https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd">[WSJ]</a></blockquote>
 
-<b>2. OPEC+ 생산량 검토 2027년까지 연장...전쟁 불확실성에 결속 약화</b>
-<blockquote>OPEC+가 원유 생산량 검토 기한을 2027년까지 연장하기로 결정했다. 중동 전쟁 불확실성이 시장 안정화 능력을 약화시키는 가운데, 회원국들이 각기 다른 경제 우선순위와 불균등한 생산 능력으로 내부 갈등을 겪고 있다.
-<a href="https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed">[WSJ]</a></blockquote>
+<b>2. OPEC+, 핵심 생산 논의 내년으로 이월...공급 과잉 전망 속 유가 혼조</b>
+<blockquote>OPEC+가 핵심 생산 논의를 내년으로 미루고, 2027년 쿼터 정책 결정은 6월로 연기했다. 회원국들은 생산능력 문제를 계속 협의하기로 했다. 시장이 글로벌 공급 과잉 가능성을 가늠하는 가운데 유가 선물은 혼조세로 마감했다.
+<a href="https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c">[WSJ]</a> <a href="https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300">[WSJ]</a></blockquote>
 
-<b>3. 미 옥수수 재배농 E15 연중 판매 허가 추진...정제업체 반발</b>
-<blockquote>미국 옥수수 재배업자들이 에탄올 15% 휘발유(E15) 연중 판매 승인을 의회에 촉구하고 있다. 농업 투입 비용 상승으로 수익성이 악화된 농가들이 생존을 위한 '생명줄'로 규제 완화를 요구하는 반면, 정유업계는 강하게 반대하고 나섰다.
-<a href="https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c">[FT]</a></blockquote>
+<b>3. 아르헨티나 500억 달러 LNG 프로젝트 승인...공급선 다변화 경쟁 가속</b>
+<blockquote>아르헨티나 YPF가 Eni, XRG와 함께 추진하는 500억 달러 규모 LNG 프로젝트를 승인했다. 초기 생산량은 연 1,200만t이며 최대 1,800만t까지 늘어날 수 있다. Eni가 세계 최대 부유식 LNG 설비를 짓는 이 사업은 향후 20년간 연 100억 달러가량의 수출 수입을 낼 것으로 FT는 전했다.
+<a href="https://www.wsj.com/business/energy-oil/argentinas-ypf-greenlights-50-billion-lng-project-with-eni-xrg-ee4609a8">[WSJ]</a> <a href="https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a">[FT]</a></blockquote>
 
-<b>4. 스페인 보수당 총선 승리...극우 연정 가능성에 유로 압력</b>
-<blockquote>스페인 총선에서 보수 국민당(PP)이 승리하며 극우 Vox당과 연정 구성 가능성이 높아졌다. 8년간 이어진 사회당 집권이 막을 내리고 극우 세력이 정부에 합류할 경우, 유럽 정치 리스크가 확대되며 유로존 통화정책에 악재로 작용할 전망이다.
-<a href="https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b">[WSJ]</a></blockquote>
+<b>4. 이스라엘, 트럼프 국제안정화군 가자 진입 허용...평화안 이행은 여전히 더뎌</b>
+<blockquote>이스라엘이 트럼프 대통령이 구상한 국제안정화군의 가자지구 진입을 받아들였다. Board of Peace는 수개월간 지연된 평화유지군이 이르면 1월 배치될 수 있다고 밝혔다. WSJ는 걸림돌 하나가 풀렸을 뿐 평화안 진전은 간헐적이라고 평가했다.
+<a href="https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9">[WSJ]</a> <a href="https://www.ft.com/content/cc0be51d-2da6-45fd-9e6e-0d31ef72e677">[FT]</a></blockquote>
 
-<b>5. 스페인 Sánchez 총리 패배 인정...극우, 의회 다수 확보 임박</b>
-<blockquote>스페인 사회당 Sánchez 총리가 선거 패배를 공식 인정했다. 보수 국민당과 극우 Vox당이 의회 과반을 확보할 것으로 예상되며, 극우 포퓰리즘 세력이 서유럽 주요국 정부에 진입하는 첫 사례가 될 가능성이 커졌다.
-<a href="https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d">[FT]</a></blockquote>
+<b>5. 김정은, 중국 국빈 방문...북중 경제·지정학 협력 심화 신호</b>
+<blockquote>김정은 북한 국무위원장이 시진핑 주석과 회담하기 위해 중국을 찾았다. 김정은의 첫 중국 국빈 방문으로, 미국과 러시아가 북한에 접근하는 시점에 이뤄졌다. 전문가들은 양국의 경제·지정학적 동반자 관계를 강화하려는 행보로 분석한다.
+<a href="https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706">[FT]</a> <a href="https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8">[WSJ]</a></blockquote>
 
-<b>6. 스페인 개표 종료...극우 Vox, 연정 소수 파트너 확실시</b>
-<blockquote>스페인 총선 개표가 마무리되며 극우 Vox당이 국민당 주도 연정의 소수 파트너로 참여할 것이 확실시됐다. 유럽 주요국 중 극우 세력이 집권 연합에 공식 합류하는 첫 사례로, 유로존 정치 불확실성이 한층 높아질 전망이다.
-<a href="https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8">[FT]</a></blockquote>
+<b>6. 미국, 자국 기업에 중국 사업 위험 '고조' 경고...보복 가능성도 거론</b>
+<blockquote>미국 정부가 중국의 사업 환경이 악화하고 있다며 자국 기업에 경고를 내놨다. 공급망과 외국법 준수에 관한 중국의 규정이 사업 환경을 근본적으로 바꿔 놓았다는 설명이다. 미국 기업이 보복에 직면할 수 있다는 언급도 나왔다.
+<a href="https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64">[FT]</a> <a href="https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67">[WSJ]</a></blockquote>
 
-<b>7. ECB 신임 총재 취임 초기 시험대...유로존 경기 불확실성 직면</b>
-<blockquote>Pablo Hernández de Cos ECB 신임 총재가 취임 초기부터 유로존 경기 둔화와 정치 리스크라는 이중 압박에 직면했다. 스페인 극우 연정 가능성과 독일 경기 침체 우려 속에서 통화정책 선회 여지가 제한되며, 조기 신뢰 구축이 관건이 될 전망이다.
-<a href="https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064">[FT]</a></blockquote>
+<b>7. 중국, 다리형 로봇 수출 통제...첨단 기술 분야 '목줄 쥐기' 확대</b>
+<blockquote>중국이 군사적으로 활용될 수 있는 다리형(legged) 로봇의 수출을 통제하기로 했다. 새 규정에는 일부 첨단 휴머노이드 로봇도 포함됐다. 베이징이 첨단 기술 분야에서 핵심 공급을 장악하려는 흐름의 연장선으로 읽힌다.
+<a href="https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19">[FT]</a></blockquote>
 
-<b>8. 유럽, '두려움 아닌 혁신' 선택해야...기술·산업 경쟁력 위기</b>
-<blockquote>유럽이 기술과 산업 혁신에서 중국과 미국에 뒤처지며 경쟁력 위기를 맞았다. 두 국가 모두 과감한 투자와 규제 완화로 신산업 주도권을 확보한 반면, 유럽은 보수적 규제와 위험 회피 성향으로 성장 기회를 놓치고 있다는 지적이 나온다.
-<a href="https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214">[FT]</a></blockquote>
+<b>8. 미국산 구리, 중국행 컨테이너 쇄도...지역 간 가격차 노린 트레이드 부상</b>
+<blockquote>트레이더들이 미국에서 구리를 컨테이너에 가득 채워 더 높은 값을 쳐주는 중국으로 실어 보내고 있다. WSJ는 이를 요즘 가장 뜨거운 트레이드로 소개했다.
+<a href="https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e">[WSJ]</a></blockquote>
 
-<b>9. Jensen Huang 의회 청문회 주목...AI 규제 본격화 신호</b>
-<blockquote>Nvidia CEO Jensen Huang이 이번 주 의회 청문회에 출석하며 워싱턴의 AI 우호 기조가 종료될 것이라는 전망이 나온다. 의회 감독과 규제 강화가 본격화되면서, 그간 완만했던 AI 산업 정책 환경이 엄격한 견제 국면으로 전환될 조짐이다.
-<a href="https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32">[WSJ]</a></blockquote>
+<b>9. 독일 11월 인플레 또 둔화...이란 전쟁發 에너지 비용에 물가 압력 재확대 우려</b>
+<blockquote>독일의 11월 물가 상승률이 10월의 큰 폭 하락에 이어 소폭 더 낮아졌다. 다만 이란 전쟁으로 에너지 비용이 높은 수준을 유지하고 있어, 앞으로 몇 달간은 물가 압력이 다시 커질 것으로 예상된다.
+<a href="https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3">[WSJ]</a></blockquote>
 
-<b>10. Huang 의회 출석 앞두고 Nvidia 거버넌스 재점화...BBC 사장도 의원 질의</b>
-<blockquote>Jensen Huang의 상원 청문회를 앞두고 Nvidia 거버넌스 이슈가 다시 주목받고 있다. 같은 주 영국에서는 BBC 사장이 의회 질의에 응답하며, 양측 모두 공공 감독 강화라는 공통 압박에 직면한 모습이다.
-<a href="https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20">[FT]</a></blockquote>
+<b>10. 11월 컨센서스, 2027년 Fed·BoE 금리 경로 상향...전망치 10월보다 높아져</b>
+<blockquote>FT가 집계한 11월 전문가 컨센서스에서 2027년 Federal Reserve와 Bank of England의 금리 경로 전망이 10월보다 높아졌다. 두 중앙은행 모두 금리가 더 높게 유지될 것으로 예상하는 쪽으로 기운 셈이다.
+<a href="https://www.ft.com/content/c02f0314-ed34-465e-a045-86b3c5cd7334">[FT]</a></blockquote>
 
-<b>11. AI 주가 변동성 급등...Nvidia 급락에 거버넌스 리스크 경고</b>
-<blockquote>AI 관련 주식의 급격한 등락이 이어지며 Nvidia 주가가 급락했다. 거버넌스 리스크와 규제 불확실성이 부각되면서, AI 섹터 전반에 대한 밸류에이션 재평가 압력이 가중되고 있다는 분석이다.
-<a href="https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f">[WSJ]</a></blockquote>
+<b>11. 캐나다 분기 성장률 2.2%...예상 웃돈 내수 탄탄함 확인</b>
+<blockquote>캐나다의 직전 분기 경제 성장률이 2.2%로 시장 예상을 웃돌았다. 가계 소비와 건설 투자가 수출 둔화와 기업 재고 감소 폭 확대를 상쇄했다.
+<a href="https://www.wsj.com/economy/central-banking/canadas-economy-grows-stronger-than-expected-2-2-1834d749">[WSJ]</a></blockquote>
 
-<b>12. 민주당, 테크 억만장자 세금 허점 차단 추진...Huang·Musk 겨냥</b>
-<blockquote>민주당이 테크 억만장자들이 애용하는 '양도자 보유 연금 신탁(GRAT)' 세금 허점을 폐쇄하려는 움직임을 보이고 있다. Jensen Huang, Elon Musk, Satya Nadella, Lisa Su 등이 활용해온 이 절세 수단이 정치권의 타깃이 되면서, 테크 업계에 새로운 정치 리스크로 부상했다.
-<a href="https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408">[FT]</a></blockquote>
+<b>12. 캐나다 에너지장관 "새 구매처 발굴"...대아시아 석유·가스 판매 확대 추진</b>
+<blockquote>캐나다 에너지장관은 자원 정책의 초점이 석유·가스의 아시아 판매 확대에 있으며 중국이 핵심 구매국이라고 밝혔다. 미국 시장에 대한 목재 의존도를 낮추기 위해 임업 구조도 바꿀 계획이다.
+<a href="https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9">[WSJ]</a></blockquote>
 
-<b>13. SpaceX·Tesla 합병 연말 전 성사 가능성...머스크 제국 통합 가속</b>
-<blockquote>SpaceX와 Tesla의 합병이 연말 이전에 성사될 가능성이 커졌다. 역대 최대 규모 M&A가 될 이번 거래는 Elon Musk의 기업 제국을 하나로 통합하는 전략의 일환으로, 자본시장과 규제 당국의 반응이 주목된다.
-<a href="https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e">[WSJ]</a></blockquote>
+<b>13. 한국 연간 수출 사상 첫 1조 달러 돌파...AI 반도체 수요가 견인</b>
+<blockquote>아시아 4위 경제국인 한국의 올해 수출이 사상 처음으로 1조 달러를 넘어섰다. 11월에도 인공지능용 반도체 수요가 강하게 이어지며 수출을 끌어올렸다.
+<a href="https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46">[WSJ]</a></blockquote>
 
-<b>14. 트럼프 크립토 토큰 50% 폭락...벤처 타격 가중</b>
-<blockquote>트럼프 진영의 World Liberty 크립토 토큰이 50% 폭락하며 벤처 사업에 타격을 입었다. USD1 스테이블코인도 일시적으로 94센트까지 하락해 달러 페그를 이탈했다가 회복했으나, 프로젝트 신뢰도에 의문이 제기되고 있다.
-<a href="https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0">[WSJ]</a></blockquote>
+<b>14. 뉴욕증시 AI 반등 지속...올해 최대 수준 기술주 변동성 뒤 상승</b>
+<blockquote>미국 증시가 올해 가장 큰 기술주 변동성 장세를 겪은 뒤 AI 반등세를 이어가며 상승했다. 나스닥이 상승을 주도했고 메모리·반도체 업체의 오름폭이 컸다. FT는 11월이 AI 트레이드에 대한 투자자 확신이 흔들리며 등락이 컸던 한 달이었다고 짚었다.
+<a href="https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d">[WSJ]</a> <a href="https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68">[WSJ]</a> <a href="https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a">[FT]</a></blockquote>
 
-<b>15. 트럼프 이민 단속 강화로 화이트칼라 인력 파이프라인 마비</b>
-<blockquote>트럼프 행정부의 이민 단속 강화로 화이트칼라 인력 공급 경로가 막히고 있다. 고학력 외국인 인재 유입이 급감하며 미국 기업들이 인력난을 겪고 있으며, 장기적으로 경제 성장에 역풍이 될 것이라는 우려가 커지고 있다.
-<a href="https://www.wsj.com/articles/trumps-immigration-crackdown-is-choking-off-a-white-collar-talent-pipeline-dbcd5729">[WSJ]</a></blockquote>
-
-<b>16. 일본, AI 사이버 공격 급증...1인당 피해율 미국 추월</b>
-<blockquote>일본 기업들이 AI 기반 사이버 공격 급증으로 수백 건의 데이터 유출을 겪으며 주요 앱과 웹사이트가 오프라인에 내몰렸다. 1인당 피해 발생률이 미국을 넘어서며, 일본의 사이버 보안 취약성이 심각한 수준임이 드러났다.
-<a href="https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084">[FT]</a></blockquote>
-
-<b>17. 대만 집권 여당 지방선거 선전...對중국 강경 노선 지지 확인</b>
-<blockquote>대만 집권 여당이 지방선거에서 예상보다 선전하며 중국과의 거리두기 노선에 대한 지지를 확인받았다. 중국과의 긴밀한 관계를 선호하는 야당이 후퇴하면서, 대만 정치 지형이 대중 강경 쪽으로 기울었다는 평가다.
-<a href="https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections">[Economist]</a></blockquote>
-
-<b>18. 이스라엘 거국 연정 협상 난항...Netanyahu·Eisenkot 회담 성과 없어</b>
-<blockquote>이스라엘 Benjamin Netanyahu와 Gadi Eisenkot의 일요일 회담이 아무런 합의 없이 끝났다. 경쟁 정당들이 의회 과반 확보를 위해 고군분투하는 가운데, 거국 연정 구성 전망은 여전히 불투명한 상태다.
-<a href="https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840">[FT]</a></blockquote>
-
-<b>19. 스위스, 무기 수출법 완화 국민투표 통과...54% 찬성</b>
-<blockquote>스위스 국민투표에서 54% 이상이 찬성하며 엄격한 무기 수출법이 완화됐다. 무기 판매 대상국 제한과 구매자의 사용처 규제가 완화되면서, 중립국 스위스의 방산 정책이 전환점을 맞았다.
-<a href="https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef">[FT]</a></blockquote>
+<b>15. 스페인 총선 중도우파 승리...Vox 이민 요구가 연정 협상 변수로</b>
+<blockquote>스페인 유권자들이 8년간 이어진 Pedro Sánchez 총리의 사회당 정부에 등을 돌렸고, 중도우파 연정이 정권 인수를 준비 중이다. 연정 협상은 극우 Vox의 이민 관련 요구가 관건으로, 대규모 추방을 내세운 Vox와 달리 국민당(People's Party)은 신중한 입장이다. FT는 스페인 경제의 호조가 연정 세력이 Vox의 극단적 성향을 제어할 유인이 될 것이라고 짚었다.
+<a href="https://www.wsj.com/podcasts/opinion-potomac-watch/voters-in-spain-reject-the-ruling-socialists-as-europeans-move-right/3598AFB5-932B-4FD8-BDDA-0BD0A06C5D58">[WSJ]</a> <a href="https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb">[FT]</a> <a href="https://www.ft.com/content/1411d8a6-5efa-45d2-967a-590204fd783d">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
