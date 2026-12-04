@@ -4,101 +4,97 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. Bessent·Katayama 엔화 전망 논의...달러당 160.6엔, 미일 공동 개입 기대 자극</b>
-<blockquote>Bessent 미 재무장관과 Katayama 일본 재무상이 엔화 전망을 놓고 의견을 나눴다. 엔·달러 환율이 160.6엔의 약세 수준에서 거래되는 가운데, 이번 회동은 엔화 방어를 위한 미일 공동 시장 개입 기대를 뒷받침할 수 있다는 평가가 나온다.
-<a href="https://www.wsj.com/economy/central-banking/treasurys-bessent-japan-finance-minister-katayama-discuss-yen-outlook-b9ab6d36">[WSJ]</a></blockquote>
+<b>1. 미 11월 고용 6,000명 감소...시장 예상 크게 밑돌며 연준 회의 앞두고 충격</b>
+<blockquote>미 노동부가 발표한 11월 비농업 고용은 6,000명 줄어 전문가 예상치를 크게 하회했다. 반면 실업률은 4.1% 유지 전망과 달리 4.0%로 떨어졌다. 다음 주 연방준비제도(Fed) 정책회의를 앞두고 나온 지표다.
+<a href="https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63">[WSJ]</a></blockquote>
 
-<b>2. 미 국채 금리 높은 수준서 보합...고용보고서·Fed 결정 앞두고 관망</b>
-<blockquote>미 국채 금리가 큰 변동 없이 높은 수준에서 안정세를 보였다. 투자자들은 11월 고용보고서 발표와 다음 주 Federal Reserve의 금리 결정을 기다리는 분위기다.
-<a href="https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0">[WSJ]</a></blockquote>
+<b>2. 고용 쇼크에 미국·유럽 국채금리 동반 하락...2년물 국채 강세 뚜렷</b>
+<blockquote>11월 미국 고용보고서가 예상을 크게 밑돌자 미 국채와 유럽 국채 수익률이 금요일 낙폭을 키웠다. 미 2년물 국채도 약한 고용 지표 이후 강세를 나타냈다.
+<a href="https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1">[WSJ]</a></blockquote>
 
-<b>3. 미 11월 ISM 서비스업 PMI 55.8...10월 54.5에서 확장 폭 확대</b>
-<blockquote>미국 공급관리협회(ISM)가 집계한 11월 서비스업 구매관리자지수(PMI)가 55.8로 10월(54.5)보다 높아졌다. 서비스업 경기가 확장 국면을 이어가는 모습이다.
-<a href="https://www.wsj.com/economy/central-banking/u-s-services-sector-activity-expands-again-in-november-3bbdef02">[WSJ]</a></blockquote>
+<b>3. OpenAI 매출 경고에 Nvidia 청문회 후폭풍...미 증시 AI 신뢰 위기 확산</b>
+<blockquote>OpenAI의 매출 성장 둔화 경고와 Nvidia CEO Jensen Huang의 미 상원 증언 논란이 겹치며 미국 증시가 큰 폭으로 하락했다. 기술주가 낙폭을 주도했고, WSJ는 OpenAI가 내부 매출 목표에 못 미치고 있다고 보도했다. AI 붐에 대한 시장의 신뢰 위기가 이어지는 모습이다.
+<a href="https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6">[WSJ]</a></blockquote>
 
-<b>4. 미 신규 실업수당 청구 18.1만 건...예상 밑돌며 고용 둔화 우려 완화</b>
-<blockquote>11월 28일로 끝난 주간 미국의 신규 실업수당 청구 건수는 18만 1,000건으로 집계됐다. 직전 주 수정치(19만 1,000건)보다 1만 건 줄었고, 시장 예상치 19만 6,000건도 밑돌았다.
-<a href="https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774">[WSJ]</a></blockquote>
+<b>4. Nvidia, 재무보고 내부통제 '중대한 미비' 공시...분기보고서 제출 기한 넘겨</b>
+<blockquote>Nvidia는 재무보고 내부통제에 중대한 미비점이 있다고 밝히고 분기보고서를 제때 제출하지 못했다. 지난 11월 17일 투자자들에게 수주 내 SEC 제출을 약속했던 사안이다. FT는 이사회의 Jensen Huang CEO 관련 조사가 확대되고 있다고 전했다.
+<a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">[WSJ]</a></blockquote>
 
-<b>5. 미 기업 11월 감원 계획 7만 5,321명...2022년 이후 11월 최고치</b>
-<blockquote>Challenger, Gray & Christmas에 따르면 미국 기업이 11월에 발표한 감원 규모는 7만 5,321명으로, 2022년 이후 같은 달 기준 가장 많았다. 실업수당 청구가 낮게 유지되는 가운데 나온 수치여서 노동시장 해석이 엇갈릴 수 있다.
-<a href="https://www.wsj.com/economy/jobs/u-s-employer-layoff-plans-surged-in-november-challenger-says-700959f9">[WSJ]</a></blockquote>
+<b>5. 트럼프, Huang 청문회 두고 "범죄 요소 없었다" 옹호...Nvidia 둘러싼 정치 공방 지속</b>
+<blockquote>트럼프 대통령은 약 3시간 동안 초당적 공세가 이어진 상원 청문회 이후 Jensen Huang에게서 "범죄적인 부분은 전혀 보지 못했다"고 말했다. 청문회에서 Huang은 신뢰도에 상당한 타격을 입은 것으로 평가된다.
+<a href="https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31">[WSJ]</a></blockquote>
 
-<b>6. 캐나다 11월 서비스업 PMI 47.7...6개월 연속 위축, 8월 이후 최대 낙폭</b>
-<blockquote>S&amp;P Global 캐나다 서비스업 PMI는 11월 47.7로 10월(48.1)보다 떨어졌다. 기준선인 50을 6개월째 밑돌았고, 위축 속도는 8월 이후 가장 가팔랐다.
-<a href="https://www.wsj.com/economy/central-banking/canada-services-pmi-weakens-to-47-7-in-november-a-sixth-month-running-in-contraction-79e1790f">[WSJ]</a></blockquote>
+<b>6. 비트코인 5만 달러 붕괴...AI의 암호화 보안 돌파 우려가 변수로</b>
+<blockquote>세계 최대 가상자산인 비트코인이 5만 달러 아래로 떨어졌다. AI가 비트코인의 보안 체계를 깰 수 있다는 우려가 번졌다. 의사결정 권한을 가진 단일 주체가 없는 구조여서 특히 취약하다는 시각이 나온다.
+<a href="https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac">[FT]</a></blockquote>
 
-<b>7. 프랑스 국채 랠리...우파 Lisnard 지지율 급등에 대선 결선 구도 변화 기대</b>
-<blockquote>우파 대선 주자 Lisnard의 여론조사 지지율이 오르면서 프랑스 국채가 강세를 보였다. 투자자들 사이에서 Le Pen과 Mélenchon의 결선 대결을 피할 수 있다는 기대가 커진 영향이다.
-<a href="https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50">[FT]</a></blockquote>
+<b>7. Fed, 수요일 정책 결정...시장은 추가 금리 인상 전면 반영</b>
+<blockquote>Fed가 수요일 통화정책을 발표하며, 시장은 또 한 차례 금리 인상을 이미 완전히 가격에 반영했다. 이번 주는 주요 중앙은행 결정이 몰린 한 주로, 외환·채권시장의 시선이 Fed에 쏠려 있다.
+<a href="https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad">[WSJ]</a></blockquote>
 
-<b>8. 미 증시 혼조...Nvidia 청문회 여파에 AI 대장주서 타 반도체로 자금 이동</b>
-<blockquote>미국 증시는 등락을 거듭한 끝에 혼조로 마감했다. 투자자들은 Nvidia의 곤경을 경쟁사에는 기회로 보고, AI 대장주에서 다른 반도체주로 자금을 옮겼다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470">[WSJ]</a></blockquote>
+<b>8. Fed·ECB, 12월 회의서 예고된 금리 인상 유력...이번 주 지표로는 기조 안 바뀐다</b>
+<blockquote>FT는 이번 주 발표된 경제지표가 Fed와 ECB의 12월 금리 인상 방침을 꺾지는 못할 것이라고 짚었다. 두 중앙은행 모두 인상 신호를 사전에 충분히 내보낸 만큼 결정 자체는 놀랍지 않다는 분석이다.
+<a href="https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a">[FT]</a></blockquote>
 
-<b>9. Jensen Huang, 상원 청문회서 AI 칩 밀수·국가안보 추궁...Nvidia 정치 리스크 부각</b>
-<blockquote>Nvidia의 Jensen Huang CEO는 중국 스파이로 의심받는 여성과의 관계, AI 칩 밀수 문제를 두고 상원 의원들의 거센 질타를 받았다. 3시간 넘게 이어진 증언에서 Huang은 칩 유용이나 기밀 공유를 부인했지만, 공화당 의원을 포함해 회의적인 시선이 많았다.
-<a href="https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3">[FT]</a> <a href="https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4">[WSJ]</a></blockquote>
+<b>9. 국제유가 이틀 연속 하락...공급 확대 전망이 지정학 랠리 제동</b>
+<blockquote>원유 선물이 2거래일 연속 내려 주간 기준으로는 보합권에서 마감했다. 글로벌 공급 증가 전망이 지정학 요인에 따른 유가 상승 시도를 억누르고 있다.
+<a href="https://www.wsj.com/business/energy-oil/oil-prices-extend-losses-as-global-supply-concerns-ease-0ede290f">[WSJ]</a></blockquote>
 
-<b>10. 비트코인 급락...NSA 암호 보안 경고에 가상자산 인프라 불안 확산</b>
-<blockquote>미 국가안보국(NSA)이 AI 기업들의 발견으로 암호 체계에 '상당한' 위험이 생겼다고 경고하자 비트코인이 떨어졌다. Circle, Coinbase, Strategy 주가도 급락했다. AI발 암호 해독 위협이 디지털 자산에 타격을 줄 것이라는 우려가 커지고 있다.
-<a href="https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015">[FT]</a> <a href="https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609">[WSJ]</a></blockquote>
+<b>10. 미 12월 소비자심리 상승세 지속...기업 여건·실업 기대 개선</b>
+<blockquote>12월 미국 소비자심리가 상승 흐름을 이어가고 있다. 기업 경기와 실업에 대한 소비자 기대가 계속 나아진 영향이다.
+<a href="https://www.wsj.com/economy/consumers/u-s-consumer-mood-continuing-to-climb-in-december-83de50dc">[WSJ]</a></blockquote>
 
-<b>11. 은행권, 사이버 보안 개편에 수십억 달러 부담...AI 위협 앞두고 규제당국 속도전 압박</b>
-<blockquote>규제당국이 AI의 빠른 발전으로 암호화 기술이 무력화되기 전에 대응 속도를 높이라고 은행들에 촉구했다. 은행권은 보안 체계 개편에 수십억 달러 규모의 비용이 들 것으로 보고 대비에 나섰다.
-<a href="https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b">[FT]</a></blockquote>
+<b>11. 캐나다 11월 실업률 6.4%로 하락...4개월 만의 최저</b>
+<blockquote>캐나다 11월 실업률이 6.4%로 떨어져 4개월 만에 최저치를 기록했다. 구직 활동 인구가 줄어든 데다 고용도 소폭 늘었다.
+<a href="https://www.wsj.com/economy/jobs/canada-unemployment-rate-drops-to-6-4-in-november-638e253c">[WSJ]</a></blockquote>
 
-<b>12. Rubio, NATO에 "러시아 평화 의지 없다"...Witkoff·Kushner 평가와 온도차</b>
-<blockquote>Marco Rubio 미 국무장관이 NATO 관계자들에게 러시아가 우크라이나 평화에 진지하지 않다는 판단을 전했다. 트럼프 특사인 Steve Witkoff, Jared Kushner의 시각과는 대비되는 평가다.
-<a href="https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14">[WSJ]</a></blockquote>
+<b>12. 유로존 10월 소매판매 반등...물가 상승세는 3년여 만에 최고 속도</b>
+<blockquote>유로존 10월 소매판매가 반등했다. 실업이 늘고 소비자물가가 3년여 만에 가장 빠르게 오르는 가운데서도 소비는 버틴 모습이다. 생활비 부담이 이어지는 상황에서 나온 지표다.
+<a href="https://www.wsj.com/business/retail/eurozone-retail-sales-rise-despite-cost-of-living-concerns-fd4605d0">[WSJ]</a></blockquote>
 
-<b>13. 러, 영·프 '통화 녹취' 두고 서방 위협...영·프 "위조" 반박해 긴장 고조</b>
-<blockquote>크렘린이 영국과 프랑스 간 통화 녹취라며 공개된 내용을 문제 삼아 서방에 위협을 가했다. 영국과 프랑스 당국자들은 해당 통화는 없었고 녹취록은 가짜라고 반박했다.
-<a href="https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c">[WSJ]</a></blockquote>
+<b>13. Christine Lagarde, WEF 차기 의장 선정...ECB 총재직 이임 후 행보 확정</b>
+<blockquote>세계경제포럼(WEF)이 퇴임을 앞둔 Christine Lagarde ECB 총재를 차기 의장으로 선정했다. 프랑스 정계 복귀설이 수개월간 이어진 끝에 나온 결정이다.
+<a href="https://www.wsj.com/world/europe/world-economic-forum-selects-christine-lagarde-as-next-chair-18b78f6c">[WSJ]</a></blockquote>
 
-<b>14. 러시아, Kaliningrad 놓고 수사 수위 높여...서방 국경 제한 강화에 반발</b>
-<blockquote>서방이 러시아와 유럽의 국경을 더욱 옥죄는 조치를 추진하자 모스크바가 격한 반응을 보이고 있다. Kaliningrad를 둘러싼 긴장이 높아지는 양상이다.
-<a href="https://www.ft.com/content/3b1d5269-2ed6-452b-9945-f52a70ff1828">[FT]</a></blockquote>
+<b>14. 독일 국방장관, 미국에 "푸틴 구상 수용 말라" 경고...NATO 동부전선 유지 천명</b>
+<blockquote>Boris Pistorius 독일 국방장관은 NATO가 동부 전선 병력을 축소하지 않을 것이라고 밝혔다. 우크라이나 전쟁 원인에 관한 러시아 측 논리를 받아들이지 말라고 미국 협상단에 당부했다.
+<a href="https://www.wsj.com/world/europe/german-defense-minister-warns-u-s-against-embracing-putins-vision-for-europe-d1ac6f53">[WSJ]</a></blockquote>
 
-<b>15. 러, 키이우 쇼핑센터 공습...민간 지역 겨냥 확대에 우크라 보복 압력 커져</b>
-<blockquote>러시아가 키이우의 쇼핑센터를 타격했다. 그동안 상대적으로 안전하던 수도 지역을 노린 대낮 공격이 늘고 있다. Economist는 러시아가 전선에서의 실패 때문에 도시 공습에 나서고 있다고 짚었으며, 우크라이나에 똑같이 대응하라는 압력도 커지고 있다고 전했다.
-<a href="https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de">[FT]</a> <a href="https://www.economist.com/europe/2026/12/03/russia-strikes-ukraines-cities-because-of-front-line-failures">[Economist]</a></blockquote>
+<b>15. 러시아, 영국·프랑스 대사 소환...가짜 정상 통화록 놓고 보복 위협</b>
+<blockquote>모스크바가 Macron 프랑스 대통령과 Burnham 영국 총리의 통화라며 유포된 문건을 이유로 영국·프랑스 대사를 불러들였다. 해당 문건은 '러시아 영토 압류'를 논의한 것처럼 꾸민 가짜 문자로, SNS와 러시아 국영 매체를 통해 퍼졌다. 러시아는 보복 조치도 경고했다.
+<a href="https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139">[FT]</a></blockquote>
 
-<b>16. 시리아 해군 수장, 사우디 군기지서 사망...후티 대응 군사협력 직후 변수</b>
-<blockquote>시리아 해군 사령관 등 군 장교 4명이 사우디아라비아 군기지에서 일어난 사건으로 숨졌다. 다마스쿠스가 예멘 후티 반군에 맞선 사우디와 군사협력을 시작한 지 몇 주 만이다. 사우디가 후티와의 전쟁을 위해 다른 국가들의 지지를 모으려는 상황에서 나왔다.
-<a href="https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139">[WSJ]</a> <a href="https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21">[FT]</a></blockquote>
+<b>16. 레바논 전역서 Hizbollah 시위...무장해제 추진 둘러싼 대치 격화</b>
+<blockquote>Hizbollah 지지 시위대가 레바논 곳곳에서 도로를 막고 보안군과 충돌했다. 정부가 무장조직 해체를 밀어붙이는 데 반발한 것으로, 양측의 대치가 갈수록 커지고 있다.
+<a href="https://www.ft.com/content/9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b">[FT]</a></blockquote>
 
-<b>17. 레바논 Hezbollah 시위 유혈 충돌...정부와의 대치 격화</b>
-<blockquote>이란이 후원하는 Hezbollah 지지자들이 폭발물 운송 혐의로 소속원들이 기소된 데 항의하는 시위를 벌이다 레바논 군과 충돌했다. 정부와 무장조직 간 대치가 폭력 사태로 번졌다.
-<a href="https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d">[WSJ]</a></blockquote>
+<b>17. Lula, 브라질 단독 무역협상 추진 선언...Mercosur 분열 가속</b>
+<blockquote>Lula 브라질 대통령이 Mercosur와 별개로 독자적인 무역협상에 나서겠다고 밝혔다. 남미 관세동맹의 장래를 둘러싼 아르헨티나와의 갈등이 한층 깊어졌다.
+<a href="https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e">[FT]</a></blockquote>
 
-<b>18. 미 의회, 연방 인허가 개혁안 통과...에너지 프로젝트 병목 해소 기대</b>
-<blockquote>미 의회가 연방 인허가 절차를 손보는 법안을 표결로 통과시켰다. 에너지 업계는 현행 절차 때문에 수백 건의 프로젝트가 지연되거나 무산됐다고 주장해 왔다. FT는 이번 법안 통과로 미국 전력 수요 중 실제 수요가 어느 정도인지가 쟁점이 됐다고 짚었다.
-<a href="https://www.wsj.com/business/energy-oil/what-the-bipartisan-permitting-overhaul-means-for-the-energy-economy-721107b0">[WSJ]</a> <a href="https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2">[FT]</a></blockquote>
+<b>18. 미 의회, 중국산 자동차 2042년까지 차단 추진...소규모 수입업체는 세관 단속 우려</b>
+<blockquote>미 의원들이 중국산 자동차의 미국 시장 진입을 2042년까지 막는 방안을 추진하고 있다. 한편 세관 단속 강화 조짐에 소규모 수입업체들 사이에서는 불안감이 커지고 있다.
+<a href="https://www.wsj.com/logistics-report/small-importers-worry-about-customs-crackdown-d65a6771">[WSJ]</a></blockquote>
 
-<b>19. 미 하원, 중국산 자동차 2042년까지 차단 법안 표결 예정...미중 통상 긴장 지속</b>
-<blockquote>미 하원이 다음 주 중국산 자동차의 수입·제조·판매를 금지하는 법안을 표결에 부친다. 법안이 통과되면 중국 차는 2042년까지 미국 시장에서 배제된다.
-<a href="https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046">[WSJ]</a></blockquote>
+<b>19. 인도, 해외 거래 세금 감면 제도 개편...Tiger Global 사건에 놀란 외국인 투자자 달래기</b>
+<blockquote>Narendra Modi 정부가 역외 거래에 대한 세금 감면 체계를 손봤다. 미국 투자사 Tiger Global 관련 사건으로 불안해진 해외 투자자들을 안심시키려는 조치다.
+<a href="https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087">[FT]</a></blockquote>
 
-<b>20. 캐나다 대형은행 배당 확대 행진...RBC·TD, 실적 개선에 자본 여력 과시</b>
-<blockquote>Royal Bank of Canada가 자본 비율이 견고한 가운데 이익이 늘자 배당을 올렸다. Toronto-Dominion Bank도 분기 이익이 늘면서 올해 두 번째로 배당을 인상했다. TD는 효율성 제고와 비용 절감, AI 활용을 확대하고 있다.
-<a href="https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a">[WSJ]</a> <a href="https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b">[WSJ]</a></blockquote>
+<b>20. EU 예산 둘러싼 회원국 갈등...안보·기술 vs 농업보조금 충돌</b>
+<blockquote>부유한 일부 EU 회원국은 역내 지출에 상한을 두고 재원을 안보와 기술 분야로 돌리자고 주장한다. 이에 맞서 반대 진영은 농업 보조금을 지키려 버티고 있어 예산 논의가 난항을 겪는 모습이다.
+<a href="https://www.wsj.com/world/europe/a-fight-over-money-is-pitting-europes-past-against-its-future-92f31b17">[WSJ]</a></blockquote>
 
-<b>21. BP, Deepwater Horizon 잔여 청구에 60억 달러 책정...사고 후유증 정리 나서</b>
-<blockquote>영국 석유 메이저 BP가 Deepwater Horizon 사고와 관련한 미해결 청구액에 대비해 60억 달러를 따로 떼어 놓았다. 업계 최악의 환경 재난 중 하나로 꼽히는 이 사고의 법적 부담에 선을 긋겠다는 취지다.
-<a href="https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40">[FT]</a></blockquote>
+<b>21. 트럼프, 레이건식 군비 증강 내세워 $1.5조 국방예산 설득...의회 계류 속 공화당 결집 시도</b>
+<blockquote>트럼프 대통령이 '힘을 통한 평화'를 앞세워 공화당 의원들에게 1조5,000억 달러 규모 국방예산 지지를 호소하고 있다. 일부 군사 전문가는 레이건 시대 군비 증강과 비교하는 것이 적절하냐고 의문을 제기한다. 예산안은 아직 의회에 계류 중이다.
+<a href="https://www.wsj.com/politics/national-security/trump-invokes-reagan-to-sell-1-5-trillion-military-plan-stuck-in-congress-0fcc8261">[WSJ]</a></blockquote>
 
-<b>22. 스페인 총선서 사회당 패배...유럽 우향우 흐름 이어져</b>
-<blockquote>열차 사고와 주택난에 지친 스페인 유권자들이 사회당 정권을 심판했다. Economist는 유럽의 우파 쏠림이 스페인으로 번졌다고 평가했다.
-<a href="https://www.economist.com/europe/2026/12/03/europe-is-moving-right-and-spain-is-the-latest-to-follow">[Economist]</a></blockquote>
+<b>22. 글로벌 해운 탄소세 논의 무기한 보류...미국의 해운국 압박 강화</b>
+<blockquote>국제해사기구(IMO) 협상이 해운 부문 배출 감축을 위한 글로벌 탄소세 안에 결론을 내지 못한 채 끝났다. 미국이 해운 관련국을 상대로 위협 수위를 높인 가운데 나온 결과다.
+<a href="https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220">[FT]</a></blockquote>
 
-<b>23. 올여름 유럽 이상기후 피해 1,200억 달러 넘어...기후 리스크 경제 비용 가시화</b>
-<blockquote>한 연구에 따르면 올해 여름 유럽을 덮친 폭염·가뭄·홍수로 인한 EU의 경제적 손실이 1,200억 달러를 넘었다. 기후 변화의 경제적 충격이 커지고 있지만 각국 정상은 지속 가능한 해법에 합의하지 못하고 있다.
-<a href="https://www.wsj.com/world/europe/eu-losses-from-2026s-extreme-summer-weather-top-120-billion-study-says-d7b76ce1">[WSJ]</a></blockquote>
-
-<b>24. 중국, 경제 법칙 거스르며 제조 확대...세계 공장 점유율 더 높아질 전망</b>
-<blockquote>Economist는 중국이 더 많은 제품을 만들어내며 경제 상식을 거스르고 있다고 분석했다. 향후 몇 년간 세계 제조업에서 중국이 차지하는 비중은 지금보다 더 커질 것으로 예상된다.
-<a href="https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more">[Economist]</a></blockquote>
+<b>23. NYSE·Nasdaq, 12월 6일 밤 미 주식 야간 거래 개시...24시간 거래 전환 신호탄</b>
+<blockquote>6일 밤부터 Nasdaq과 NYSE 계열 전자거래소 등이 미국 주식과 ETF를 대상으로 한 야간 거래 세션을 연다. WSJ는 이번 야간 거래 도입이 시작에 불과하다고 짚었다.
+<a href="https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1">[WSJ]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
