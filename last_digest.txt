@@ -4,97 +4,53 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 미 11월 고용 6,000명 감소...시장 예상 크게 밑돌며 연준 회의 앞두고 충격</b>
-<blockquote>미 노동부가 발표한 11월 비농업 고용은 6,000명 줄어 전문가 예상치를 크게 하회했다. 반면 실업률은 4.1% 유지 전망과 달리 4.0%로 떨어졌다. 다음 주 연방준비제도(Fed) 정책회의를 앞두고 나온 지표다.
-<a href="https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63">[WSJ]</a></blockquote>
+<b>1. 이란 인근 F-16 추락 아군 오인사격 여부 조사...호르무즈 긴장 속 사고 원인 촉각</b>
+<blockquote>미국 당국이 이란 인근에서 추락한 F-16 전투기가 아군 오인사격으로 격추됐는지 조사에 착수했다. 한편 이란은 미국인 조종사를 구조한 드론 보트를 자국이 회수했다고 주장하고 나서, 사고 경위를 둘러싼 양측 공방이 이어지고 있다.
+<a href="https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94">[WSJ]</a></blockquote>
 
-<b>2. 고용 쇼크에 미국·유럽 국채금리 동반 하락...2년물 국채 강세 뚜렷</b>
-<blockquote>11월 미국 고용보고서가 예상을 크게 밑돌자 미 국채와 유럽 국채 수익률이 금요일 낙폭을 키웠다. 미 2년물 국채도 약한 고용 지표 이후 강세를 나타냈다.
-<a href="https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1">[WSJ]</a></blockquote>
+<b>2. 호르무즈 해협 인근 F-16 추락, 조종사 구조...트럼프 격추 여부엔 확답 피해</b>
+<blockquote>미국 F-16 전투기가 호르무즈 해협 인근에서 추락했으나 조종사는 무사히 구조됐다. 트럼프 대통령은 사고 발생 사실은 확인했지만 기체가 격추된 것인지는 밝히지 않았다.
+<a href="https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148">[FT]</a></blockquote>
 
-<b>3. OpenAI 매출 경고에 Nvidia 청문회 후폭풍...미 증시 AI 신뢰 위기 확산</b>
-<blockquote>OpenAI의 매출 성장 둔화 경고와 Nvidia CEO Jensen Huang의 미 상원 증언 논란이 겹치며 미국 증시가 큰 폭으로 하락했다. 기술주가 낙폭을 주도했고, WSJ는 OpenAI가 내부 매출 목표에 못 미치고 있다고 보도했다. AI 붐에 대한 시장의 신뢰 위기가 이어지는 모습이다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6">[WSJ]</a></blockquote>
+<b>3. 이란 외무장관 "시위 재발 시 강경 진압"...체제 흔든 시위 1주년 앞두고 경고</b>
+<blockquote>Abbas Araghchi 이란 외무장관이 카타르에서 시위대가 다시 일어설 경우 강경하게 대응하겠다고 밝혔다. 정권의 통치 기반을 뒤흔들었던 시위 발생 1주년을 몇 주 앞두고 나온 발언이다.
+<a href="https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f">[WSJ]</a></blockquote>
 
-<b>4. Nvidia, 재무보고 내부통제 '중대한 미비' 공시...분기보고서 제출 기한 넘겨</b>
-<blockquote>Nvidia는 재무보고 내부통제에 중대한 미비점이 있다고 밝히고 분기보고서를 제때 제출하지 못했다. 지난 11월 17일 투자자들에게 수주 내 SEC 제출을 약속했던 사안이다. FT는 이사회의 Jensen Huang CEO 관련 조사가 확대되고 있다고 전했다.
-<a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">[WSJ]</a></blockquote>
+<b>4. 파키스탄 Barrick 금·구리 광산 무장 공격...외국인 포함 8명 사망, 광물 공급망 안전 경고등</b>
+<blockquote>파키스탄 발루치스탄 지역 분리주의 세력이 캐나다 Barrick이 운영하는 금·구리 시설을 공격해 외국인 3명을 포함한 8명이 숨졌다. 해당 세력은 이번 공격이 자신들의 소행이라고 주장했다.
+<a href="https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c">[WSJ]</a></blockquote>
 
-<b>5. 트럼프, Huang 청문회 두고 "범죄 요소 없었다" 옹호...Nvidia 둘러싼 정치 공방 지속</b>
-<blockquote>트럼프 대통령은 약 3시간 동안 초당적 공세가 이어진 상원 청문회 이후 Jensen Huang에게서 "범죄적인 부분은 전혀 보지 못했다"고 말했다. 청문회에서 Huang은 신뢰도에 상당한 타격을 입은 것으로 평가된다.
-<a href="https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31">[WSJ]</a></blockquote>
+<b>5. 파키스탄 Reko Diq 구리 광산 분리주의 세력 피습...외국인 인질 억류, 대형 구리 프로젝트 불안</b>
+<blockquote>Barrick이 지분 일부를 보유한 파키스탄 Reko Diq 구리 프로젝트가 분리주의 세력의 공격을 받아 최소 5명이 사망했다. 공격 이후 외국인들이 인질로 붙잡힌 상태로 전해졌다.
+<a href="https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98">[FT]</a></blockquote>
 
-<b>6. 비트코인 5만 달러 붕괴...AI의 암호화 보안 돌파 우려가 변수로</b>
-<blockquote>세계 최대 가상자산인 비트코인이 5만 달러 아래로 떨어졌다. AI가 비트코인의 보안 체계를 깰 수 있다는 우려가 번졌다. 의사결정 권한을 가진 단일 주체가 없는 구조여서 특히 취약하다는 시각이 나온다.
+<b>6. 베네수엘라 고급 리조트 소유권 분쟁 법정서 표류...미국 사법개혁 공언에도 정상화 더뎌</b>
+<blockquote>Paul Caswell은 베네수엘라의 회원제 섬 호텔에 수백만 달러를 투자했지만 소유권을 되찾지 못한 채 법정 다툼에 묶여 있다. 미국이 부패한 것으로 평가받는 베네수엘라 사법 체계를 개편하겠다고 약속했으나, 아직 이런 노력이 실질적 도움으로 이어지지 못하고 있다.
+<a href="https://www.wsj.com/world/americas/he-poured-millions-into-a-luxury-resort-in-venezuela-now-its-mired-in-court-5726d8f2">[WSJ]</a></blockquote>
+
+<b>7. Anthropic·OpenAI, 암호 연구 접근 제한...인터넷 암호 취약성 발견에 신규 표준 전환 속도</b>
+<blockquote>두 AI 기업은 인터넷 암호체계의 잠재적 취약점을 발견한 뒤 관련 연구에 대한 접근을 강화해 통제하고 있다. 새로운 암호 표준으로의 전환을 서두르는 한편, 미국 정부 당국자들과도 공조 중이다.
+<a href="https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a">[WSJ]</a></blockquote>
+
+<b>8. OpenAI·Anthropic, 2027년 상반기까지 양자내성암호 전환 추진...기존 암호체계 취약성 경고 여파</b>
+<blockquote>ChatGPT와 Claude를 만든 두 회사가 기존 암호 시스템의 약점을 경고한 데 이어, 포스트퀀텀 암호로의 전환 시점을 '2027년 상반기'까지로 앞당기기로 했다. 암호체계 전반을 손보겠다는 계획이다.
+<a href="https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac">[FT]</a></blockquote>
+
+<b>9. 비트코인 $42,000 아래로 급락...AI의 보안 해독 가능성에 취약성 부각</b>
+<blockquote>AI가 비트코인의 보안을 뚫을 수 있다는 우려가 번지면서 시가총액 기준 최대 암호화폐인 비트코인이 $42,000 아래로 떨어졌다. 의사결정 권한을 쥔 단일 주체나 단체가 없다는 구조 탓에 특히 취약하다는 시각이 나온다.
 <a href="https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac">[FT]</a></blockquote>
 
-<b>7. Fed, 수요일 정책 결정...시장은 추가 금리 인상 전면 반영</b>
-<blockquote>Fed가 수요일 통화정책을 발표하며, 시장은 또 한 차례 금리 인상을 이미 완전히 가격에 반영했다. 이번 주는 주요 중앙은행 결정이 몰린 한 주로, 외환·채권시장의 시선이 Fed에 쏠려 있다.
-<a href="https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad">[WSJ]</a></blockquote>
+<b>10. 민주당 신임 주지사들, 트럼프 행정부 단속 정책 협조 중단 모색...연방·주 정부 충돌 예고</b>
+<blockquote>새로 취임하는 민주당 소속 주지사들이 트럼프 행정부의 이민 단속 기조에 더는 협력하지 않을 방안을 찾고 있다. 민주당이 새로 장악한 주들을 중심으로 이민 단속을 제어하려는 구상이 구체화되는 모습이다.
+<a href="https://www.wsj.com/politics/policy/newly-blue-states-lay-plans-to-curb-immigration-crackdown-0bc04ab5">[WSJ]</a></blockquote>
 
-<b>8. Fed·ECB, 12월 회의서 예고된 금리 인상 유력...이번 주 지표로는 기조 안 바뀐다</b>
-<blockquote>FT는 이번 주 발표된 경제지표가 Fed와 ECB의 12월 금리 인상 방침을 꺾지는 못할 것이라고 짚었다. 두 중앙은행 모두 인상 신호를 사전에 충분히 내보낸 만큼 결정 자체는 놀랍지 않다는 분석이다.
-<a href="https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a">[FT]</a></blockquote>
+<b>11. 중간선거 민주당 압승 뒤 미국 총기 판매 급증...규제 강화 우려 vs 트럼프 행정부 규제 완화</b>
+<blockquote>민주당이 중간선거에서 압승하자 총기 규제가 강화될 수 있다는 우려가 커지며 미국 내 총기 판매가 급증했다. 트럼프 행정부가 수십 년간 유지돼 온 총기 관련 규제를 완화하는 와중에 나온 흐름이어서 총기 업계가 수혜를 입고 있다.
+<a href="https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f">[FT]</a></blockquote>
 
-<b>9. 국제유가 이틀 연속 하락...공급 확대 전망이 지정학 랠리 제동</b>
-<blockquote>원유 선물이 2거래일 연속 내려 주간 기준으로는 보합권에서 마감했다. 글로벌 공급 증가 전망이 지정학 요인에 따른 유가 상승 시도를 억누르고 있다.
-<a href="https://www.wsj.com/business/energy-oil/oil-prices-extend-losses-as-global-supply-concerns-ease-0ede290f">[WSJ]</a></blockquote>
-
-<b>10. 미 12월 소비자심리 상승세 지속...기업 여건·실업 기대 개선</b>
-<blockquote>12월 미국 소비자심리가 상승 흐름을 이어가고 있다. 기업 경기와 실업에 대한 소비자 기대가 계속 나아진 영향이다.
-<a href="https://www.wsj.com/economy/consumers/u-s-consumer-mood-continuing-to-climb-in-december-83de50dc">[WSJ]</a></blockquote>
-
-<b>11. 캐나다 11월 실업률 6.4%로 하락...4개월 만의 최저</b>
-<blockquote>캐나다 11월 실업률이 6.4%로 떨어져 4개월 만에 최저치를 기록했다. 구직 활동 인구가 줄어든 데다 고용도 소폭 늘었다.
-<a href="https://www.wsj.com/economy/jobs/canada-unemployment-rate-drops-to-6-4-in-november-638e253c">[WSJ]</a></blockquote>
-
-<b>12. 유로존 10월 소매판매 반등...물가 상승세는 3년여 만에 최고 속도</b>
-<blockquote>유로존 10월 소매판매가 반등했다. 실업이 늘고 소비자물가가 3년여 만에 가장 빠르게 오르는 가운데서도 소비는 버틴 모습이다. 생활비 부담이 이어지는 상황에서 나온 지표다.
-<a href="https://www.wsj.com/business/retail/eurozone-retail-sales-rise-despite-cost-of-living-concerns-fd4605d0">[WSJ]</a></blockquote>
-
-<b>13. Christine Lagarde, WEF 차기 의장 선정...ECB 총재직 이임 후 행보 확정</b>
-<blockquote>세계경제포럼(WEF)이 퇴임을 앞둔 Christine Lagarde ECB 총재를 차기 의장으로 선정했다. 프랑스 정계 복귀설이 수개월간 이어진 끝에 나온 결정이다.
-<a href="https://www.wsj.com/world/europe/world-economic-forum-selects-christine-lagarde-as-next-chair-18b78f6c">[WSJ]</a></blockquote>
-
-<b>14. 독일 국방장관, 미국에 "푸틴 구상 수용 말라" 경고...NATO 동부전선 유지 천명</b>
-<blockquote>Boris Pistorius 독일 국방장관은 NATO가 동부 전선 병력을 축소하지 않을 것이라고 밝혔다. 우크라이나 전쟁 원인에 관한 러시아 측 논리를 받아들이지 말라고 미국 협상단에 당부했다.
-<a href="https://www.wsj.com/world/europe/german-defense-minister-warns-u-s-against-embracing-putins-vision-for-europe-d1ac6f53">[WSJ]</a></blockquote>
-
-<b>15. 러시아, 영국·프랑스 대사 소환...가짜 정상 통화록 놓고 보복 위협</b>
-<blockquote>모스크바가 Macron 프랑스 대통령과 Burnham 영국 총리의 통화라며 유포된 문건을 이유로 영국·프랑스 대사를 불러들였다. 해당 문건은 '러시아 영토 압류'를 논의한 것처럼 꾸민 가짜 문자로, SNS와 러시아 국영 매체를 통해 퍼졌다. 러시아는 보복 조치도 경고했다.
-<a href="https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139">[FT]</a></blockquote>
-
-<b>16. 레바논 전역서 Hizbollah 시위...무장해제 추진 둘러싼 대치 격화</b>
-<blockquote>Hizbollah 지지 시위대가 레바논 곳곳에서 도로를 막고 보안군과 충돌했다. 정부가 무장조직 해체를 밀어붙이는 데 반발한 것으로, 양측의 대치가 갈수록 커지고 있다.
-<a href="https://www.ft.com/content/9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b">[FT]</a></blockquote>
-
-<b>17. Lula, 브라질 단독 무역협상 추진 선언...Mercosur 분열 가속</b>
-<blockquote>Lula 브라질 대통령이 Mercosur와 별개로 독자적인 무역협상에 나서겠다고 밝혔다. 남미 관세동맹의 장래를 둘러싼 아르헨티나와의 갈등이 한층 깊어졌다.
-<a href="https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e">[FT]</a></blockquote>
-
-<b>18. 미 의회, 중국산 자동차 2042년까지 차단 추진...소규모 수입업체는 세관 단속 우려</b>
-<blockquote>미 의원들이 중국산 자동차의 미국 시장 진입을 2042년까지 막는 방안을 추진하고 있다. 한편 세관 단속 강화 조짐에 소규모 수입업체들 사이에서는 불안감이 커지고 있다.
-<a href="https://www.wsj.com/logistics-report/small-importers-worry-about-customs-crackdown-d65a6771">[WSJ]</a></blockquote>
-
-<b>19. 인도, 해외 거래 세금 감면 제도 개편...Tiger Global 사건에 놀란 외국인 투자자 달래기</b>
-<blockquote>Narendra Modi 정부가 역외 거래에 대한 세금 감면 체계를 손봤다. 미국 투자사 Tiger Global 관련 사건으로 불안해진 해외 투자자들을 안심시키려는 조치다.
-<a href="https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087">[FT]</a></blockquote>
-
-<b>20. EU 예산 둘러싼 회원국 갈등...안보·기술 vs 농업보조금 충돌</b>
-<blockquote>부유한 일부 EU 회원국은 역내 지출에 상한을 두고 재원을 안보와 기술 분야로 돌리자고 주장한다. 이에 맞서 반대 진영은 농업 보조금을 지키려 버티고 있어 예산 논의가 난항을 겪는 모습이다.
-<a href="https://www.wsj.com/world/europe/a-fight-over-money-is-pitting-europes-past-against-its-future-92f31b17">[WSJ]</a></blockquote>
-
-<b>21. 트럼프, 레이건식 군비 증강 내세워 $1.5조 국방예산 설득...의회 계류 속 공화당 결집 시도</b>
-<blockquote>트럼프 대통령이 '힘을 통한 평화'를 앞세워 공화당 의원들에게 1조5,000억 달러 규모 국방예산 지지를 호소하고 있다. 일부 군사 전문가는 레이건 시대 군비 증강과 비교하는 것이 적절하냐고 의문을 제기한다. 예산안은 아직 의회에 계류 중이다.
-<a href="https://www.wsj.com/politics/national-security/trump-invokes-reagan-to-sell-1-5-trillion-military-plan-stuck-in-congress-0fcc8261">[WSJ]</a></blockquote>
-
-<b>22. 글로벌 해운 탄소세 논의 무기한 보류...미국의 해운국 압박 강화</b>
-<blockquote>국제해사기구(IMO) 협상이 해운 부문 배출 감축을 위한 글로벌 탄소세 안에 결론을 내지 못한 채 끝났다. 미국이 해운 관련국을 상대로 위협 수위를 높인 가운데 나온 결과다.
-<a href="https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220">[FT]</a></blockquote>
-
-<b>23. NYSE·Nasdaq, 12월 6일 밤 미 주식 야간 거래 개시...24시간 거래 전환 신호탄</b>
-<blockquote>6일 밤부터 Nasdaq과 NYSE 계열 전자거래소 등이 미국 주식과 ETF를 대상으로 한 야간 거래 세션을 연다. WSJ는 이번 야간 거래 도입이 시작에 불과하다고 짚었다.
-<a href="https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1">[WSJ]</a></blockquote>
+<b>12. 트럼프, Mike Waltz 유엔 대사를 백악관 대변인에 낙점...예상 밖 인선으로 백악관 복귀</b>
+<blockquote>트럼프 대통령이 Mike Waltz 유엔 대사를 차기 백악관 대변인으로 선택했다. Waltz가 예상치 못한 자리로 백악관에 돌아오게 됐다는 평가다.
+<a href="https://www.wsj.com/politics/five-things-to-know-about-mike-waltz-trumps-new-press-secretary-6820bb93">[WSJ]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
