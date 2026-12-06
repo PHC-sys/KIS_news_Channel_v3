@@ -4,53 +4,113 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 이란 인근 F-16 추락 아군 오인사격 여부 조사...호르무즈 긴장 속 사고 원인 촉각</b>
-<blockquote>미국 당국이 이란 인근에서 추락한 F-16 전투기가 아군 오인사격으로 격추됐는지 조사에 착수했다. 한편 이란은 미국인 조종사를 구조한 드론 보트를 자국이 회수했다고 주장하고 나서, 사고 경위를 둘러싼 양측 공방이 이어지고 있다.
+<b>1. 호르무즈 인근 F-16 격추는 아군 오인 사격...이란전 작전 리스크 부각</b>
+<blockquote>미 국방부는 호르무즈 해협 인근에서 F-16이 격추된 원인이 다른 미군 항공기의 '잘못된 표적 식별(incorrect targeting)'이라고 밝혔다. 적의 공격이 아니라 아군 사격으로 전투기를 잃은 것이다.
 <a href="https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94">[WSJ]</a></blockquote>
 
-<b>2. 호르무즈 해협 인근 F-16 추락, 조종사 구조...트럼프 격추 여부엔 확답 피해</b>
-<blockquote>미국 F-16 전투기가 호르무즈 해협 인근에서 추락했으나 조종사는 무사히 구조됐다. 트럼프 대통령은 사고 발생 사실은 확인했지만 기체가 격추된 것인지는 밝히지 않았다.
-<a href="https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148">[FT]</a></blockquote>
+<b>2. 격추 F-16, 미군기 오인 사격 확인...조종사 무사로 호르무즈 긴장 일단 진정</b>
+<blockquote>미군은 호르무즈 해협 상공에서 추락한 F-16이 미국 항공기의 실수로 격추됐다고 확인했다. 조종사는 건강 상태가 양호한 것으로 전해졌다.
+<a href="https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6">[FT]</a></blockquote>
 
-<b>3. 이란 외무장관 "시위 재발 시 강경 진압"...체제 흔든 시위 1주년 앞두고 경고</b>
-<blockquote>Abbas Araghchi 이란 외무장관이 카타르에서 시위대가 다시 일어설 경우 강경하게 대응하겠다고 밝혔다. 정권의 통치 기반을 뒤흔들었던 시위 발생 1주년을 몇 주 앞두고 나온 발언이다.
-<a href="https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f">[WSJ]</a></blockquote>
+<b>3. Houthi 드론, 리야드 Al Faisaliah Tower 타격...사우디 도심까지 번진 이란전</b>
+<blockquote>이란이 후원하는 Houthi가 발사한 드론이 사우디아라비아 수도 리야드 중심업무지구의 Al Faisaliah Tower에 떨어졌다. 이 건물은 리야드에 처음 들어선 고층 빌딩이다.
+<a href="https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73">[FT]</a></blockquote>
 
-<b>4. 파키스탄 Barrick 금·구리 광산 무장 공격...외국인 포함 8명 사망, 광물 공급망 안전 경고등</b>
-<blockquote>파키스탄 발루치스탄 지역 분리주의 세력이 캐나다 Barrick이 운영하는 금·구리 시설을 공격해 외국인 3명을 포함한 8명이 숨졌다. 해당 세력은 이번 공격이 자신들의 소행이라고 주장했다.
-<a href="https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c">[WSJ]</a></blockquote>
+<b>4. 트럼프 이란전 '시간 부족'...민주당, 전쟁 예산 차단 공언</b>
+<blockquote>새로 구성되는 의회에서 민주당 의원들이 전쟁 자금 집행을 막아 미군 철수를 강제할 수 있다고 FT가 짚었다. 트럼프 행정부의 이란전 수행 여건이 정치적으로 빠듯해지고 있다.
+<a href="https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6">[FT]</a></blockquote>
 
-<b>5. 파키스탄 Reko Diq 구리 광산 분리주의 세력 피습...외국인 인질 억류, 대형 구리 프로젝트 불안</b>
-<blockquote>Barrick이 지분 일부를 보유한 파키스탄 Reko Diq 구리 프로젝트가 분리주의 세력의 공격을 받아 최소 5명이 사망했다. 공격 이후 외국인들이 인질로 붙잡힌 상태로 전해졌다.
-<a href="https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98">[FT]</a></blockquote>
+<b>5. Eisenkot "Netanyahu 축출 정부 구성 성공"...이스라엘 정국 격변 예고</b>
+<blockquote>전 군 총장 Eisenkot이 Netanyahu 정권을 무너뜨릴 정부를 구성했다고 밝혔다. 이 구상은 Knesset 표결에 부쳐지며, 통과되면 Netanyahu의 장기 집권이 막을 내릴 수 있다.
+<a href="https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6">[FT]</a></blockquote>
 
-<b>6. 베네수엘라 고급 리조트 소유권 분쟁 법정서 표류...미국 사법개혁 공언에도 정상화 더뎌</b>
-<blockquote>Paul Caswell은 베네수엘라의 회원제 섬 호텔에 수백만 달러를 투자했지만 소유권을 되찾지 못한 채 법정 다툼에 묶여 있다. 미국이 부패한 것으로 평가받는 베네수엘라 사법 체계를 개편하겠다고 약속했으나, 아직 이런 노력이 실질적 도움으로 이어지지 못하고 있다.
-<a href="https://www.wsj.com/world/americas/he-poured-millions-into-a-luxury-resort-in-venezuela-now-its-mired-in-court-5726d8f2">[WSJ]</a></blockquote>
+<b>6. 이스라엘 야권, Netanyahu 대체 정부 구성 합의...Knesset 과반 확보는 변수</b>
+<blockquote>Eisenkot이 이끄는 다양한 성향의 연합은 Knesset 과반에 못 미친다. 그러나 의회 승인을 받을 만큼의 지지는 확보했다고 보고 있다.
+<a href="https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834">[WSJ]</a></blockquote>
 
-<b>7. Anthropic·OpenAI, 암호 연구 접근 제한...인터넷 암호 취약성 발견에 신규 표준 전환 속도</b>
-<blockquote>두 AI 기업은 인터넷 암호체계의 잠재적 취약점을 발견한 뒤 관련 연구에 대한 접근을 강화해 통제하고 있다. 새로운 암호 표준으로의 전환을 서두르는 한편, 미국 정부 당국자들과도 공조 중이다.
-<a href="https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a">[WSJ]</a></blockquote>
+<b>7. CIA 국장 "푸틴, 당분간 평화 원치 않아"...트럼프 종전 기대와 온도차</b>
+<blockquote>Ratcliffe CIA 국장은 Reagan Defense Forum에서 푸틴이 현재로서는 우크라이나 평화를 바라지 않는다고 평가했다. 이 자리에서 이란과 Nvidia 관련 논란도 언급했다.
+<a href="https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1">[WSJ]</a></blockquote>
 
-<b>8. OpenAI·Anthropic, 2027년 상반기까지 양자내성암호 전환 추진...기존 암호체계 취약성 경고 여파</b>
-<blockquote>ChatGPT와 Claude를 만든 두 회사가 기존 암호 시스템의 약점을 경고한 데 이어, 포스트퀀텀 암호로의 전환 시점을 '2027년 상반기'까지로 앞당기기로 했다. 암호체계 전반을 손보겠다는 계획이다.
-<a href="https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac">[FT]</a></blockquote>
+<b>8. PetroChina·Sinopec 올해 롤러코스터 장세...최근 강세 지속 여부가 관건</b>
+<blockquote>Economist는 중국 석유 대기업 PetroChina와 Sinopec이 올해 큰 등락을 겪은 끝에 최근 상승세를 타고 있다고 전했다. 다만 이 흐름이 이어질 수 있을지에는 물음표를 달았다.
+<a href="https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year">[Economist]</a></blockquote>
 
-<b>9. 비트코인 $42,000 아래로 급락...AI의 보안 해독 가능성에 취약성 부각</b>
-<blockquote>AI가 비트코인의 보안을 뚫을 수 있다는 우려가 번지면서 시가총액 기준 최대 암호화폐인 비트코인이 $42,000 아래로 떨어졌다. 의사결정 권한을 쥔 단일 주체나 단체가 없다는 구조 탓에 특히 취약하다는 시각이 나온다.
-<a href="https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac">[FT]</a></blockquote>
+<b>9. EQT "인허가 개혁이 파이프라인 건설 붐 부른다"...미국 가스 수요 확대 대응</b>
+<blockquote>미국 천연가스 기업 EQT의 CEO는 이번 개혁으로 늘어나는 수요에 맞춘 파이프라인 건설 러시가 일 수 있다고 내다봤다. 트럼프의 해상풍력 사업 차단 결정이 이번 인허가 관련 합의의 촉매가 됐다고 설명했다.
+<a href="https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b">[FT]</a></blockquote>
 
-<b>10. 민주당 신임 주지사들, 트럼프 행정부 단속 정책 협조 중단 모색...연방·주 정부 충돌 예고</b>
-<blockquote>새로 취임하는 민주당 소속 주지사들이 트럼프 행정부의 이민 단속 기조에 더는 협력하지 않을 방안을 찾고 있다. 민주당이 새로 장악한 주들을 중심으로 이민 단속을 제어하려는 구상이 구체화되는 모습이다.
-<a href="https://www.wsj.com/politics/policy/newly-blue-states-lay-plans-to-curb-immigration-crackdown-0bc04ab5">[WSJ]</a></blockquote>
+<b>10. Fed 금리 결정·셧다운 위협 한 주에 겹쳐...시선은 워싱턴으로</b>
+<blockquote>FT가 꼽은 이번 주 일정의 중심은 Fed의 금리 결정과 미 연방정부 셧다운 위협이다. 노벨상 시상과 GDP 관련 지표 발표도 예정돼 있다.
+<a href="https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae">[FT]</a></blockquote>
 
-<b>11. 중간선거 민주당 압승 뒤 미국 총기 판매 급증...규제 강화 우려 vs 트럼프 행정부 규제 완화</b>
-<blockquote>민주당이 중간선거에서 압승하자 총기 규제가 강화될 수 있다는 우려가 커지며 미국 내 총기 판매가 급증했다. 트럼프 행정부가 수십 년간 유지돼 온 총기 관련 규제를 완화하는 와중에 나온 흐름이어서 총기 업계가 수혜를 입고 있다.
-<a href="https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f">[FT]</a></blockquote>
+<b>11. Fed, 2027년 금리 경로 힌트 줄까...결정 앞두고 커진 관심</b>
+<blockquote>FT는 주간 전망 'Market Questions'에서 이번 주 Fed가 2027년 금리 경로에 관한 단서를 내놓을지를 핵심 질문으로 제시했다. 금리 결정과 함께 향후 방향성에 대한 발언이 시장의 관심사다.
+<a href="https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd">[FT]</a></blockquote>
 
-<b>12. 트럼프, Mike Waltz 유엔 대사를 백악관 대변인에 낙점...예상 밖 인선으로 백악관 복귀</b>
-<blockquote>트럼프 대통령이 Mike Waltz 유엔 대사를 차기 백악관 대변인으로 선택했다. Waltz가 예상치 못한 자리로 백악관에 돌아오게 됐다는 평가다.
-<a href="https://www.wsj.com/politics/five-things-to-know-about-mike-waltz-trumps-new-press-secretary-6820bb93">[WSJ]</a></blockquote>
+<b>12. FT "Fed, 인플레 대응 기조 흔들리면 안 돼"...시장 불안 자극은 경계</b>
+<blockquote>FT는 논평에서 Fed가 인플레이션 대응 기조를 굳건히 유지해야 한다고 주장했다. 다만 금리 결정권자들이 시장 혼란을 키울 가능성에는 갈수록 더 신경 써야 한다고 지적했다.
+<a href="https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8">[FT]</a></blockquote>
+
+<b>13. WSJ "SVB 사태는 Fed 감독 실패"...독립 조사로 불거진 규제 책임론</b>
+<blockquote>WSJ 논평은 독립 조사 결과가 Barr-Warren 체제의 감독이 얼마나 허술했는지 보여준다고 주장했다. Fed 규제 당국이 Silicon Valley Bank 사태를 막지 못했다는 비판이다.
+<a href="https://www.wsj.com/opinion/silicon-valley-bank-report-michelle-bowman-bdeed3fb">[WSJ]</a></blockquote>
+
+<b>14. 미국 소비자 "물가 부담" 토로하면서도 지갑은 열어...소비 회복력 재확인</b>
+<blockquote>Economist에 따르면 미국인들은 과거의 생활 수준이 더 나았다고 말한다. 그러나 실제 소비 행태는 이와 다른 그림을 보여준다.
+<a href="https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent">[Economist]</a></blockquote>
+
+<b>15. 미국 AI 경제의 승자는 경력직...고용시장 구조 변화 시사</b>
+<blockquote>WSJ는 숙련된 경력 근로자들이 미국의 AI 경제에서 유리한 위치에 서고 있다고 전했다. AI 확산이 노동시장에 미치는 영향을 가늠할 수 있는 대목이다.
+<a href="https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398">[WSJ]</a></blockquote>
+
+<b>16. 증시 가치 평가 갈수록 난해...급증한 이익이 기존 지표 교란</b>
+<blockquote>Economist는 기업 이익이 가파르게 늘면서 주가 수준을 판단하는 통상적 지표들이 제 기능을 하지 못하고 있다고 진단했다. 주식시장의 적정 가치를 가늠하기 어려워졌다는 지적이다.
+<a href="https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value">[Economist]</a></blockquote>
+
+<b>17. 주식형 펀드 연초 이후 7% 상승...4년 연속 두 자릿수 수익률은 불투명</b>
+<blockquote>연말이 다가오는 가운데 주식형 펀드의 올해 수익률은 7% 수준이다. 4년 연속 두 자릿수 연간 수익률 달성은 장담하기 어렵다. 30년 전 Greenspan의 '비이성적 과열(irrational exuberance)' 발언도 함께 되짚었다.
+<a href="https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871">[WSJ]</a></blockquote>
+
+<b>18. 트럼프 일가 $WLFI 코인...가족엔 수익, 투자자엔 손실 지적</b>
+<blockquote>WSJ 논평은 트럼프 일가가 발행한 $WLFI 코인이 일가에는 짭짤한 수익을 안겼지만 투자자들에게는 그렇지 못했다고 비판했다. 'Trump Crypto Crash'라는 제목으로 코인 투자자들의 손실을 짚었다.
+<a href="https://www.wsj.com/opinion/donald-trump-crypto-world-liberty-financial-2c6b8d84">[WSJ]</a></blockquote>
+
+<b>19. 민주당 주도 새 의회, 사회보장 재원 확충 '급여세 상한 폐지' 부상</b>
+<blockquote>새 의회가 사회보장 재정을 보강할 방안을 찾는 가운데, 급여세 부과 소득 상한을 올리거나 없애는 방안이 가장 유력하게 거론된다. 현재 상한은 내년 기준 소득 $192,300이다.
+<a href="https://www.wsj.com/politics/policy/social-security-payroll-tax-cap-24ca989d">[WSJ]</a></blockquote>
+
+<b>20. WSJ "트럼프 관세, 효과 없다"...무역적자 축소 목표 달성 못해</b>
+<blockquote>WSJ 논평은 트럼프의 관세가 내세웠던 목표인 무역적자 축소를 이루지 못했다고 평가했다. 관세 정책의 실효성을 정면으로 문제 삼은 것이다.
+<a href="https://www.wsj.com/opinion/trumps-tariffs-dont-work-8ca12115">[WSJ]</a></blockquote>
+
+<b>21. Marine Le Pen 집권 시 EU 마비 우려...프랑스 대선發 유럽 정치 리스크</b>
+<blockquote>Economist는 프랑스 포퓰리즘 우파를 이끄는 Marine Le Pen이 유럽을 독일의 도구로 여긴다고 짚었다. 그가 대통령이 되면 EU를 심각하게 흔들 수 있다고 진단했다.
+<a href="https://www.economist.com/europe/2026/12/06/why-a-president-marine-le-pen-could-cripple-the-eu">[Economist]</a></blockquote>
+
+<b>22. Le Pen, Meloni와 연대 모색...EU에 '새 방향' 제시 노려</b>
+<blockquote>프랑스 대선 선두 주자인 극우 성향의 Le Pen과 이탈리아 총리 Meloni가 유럽의 보수 기류 확산 속에서 공통분모를 찾고 있다. 두 사람은 EU에 '새로운 방향'을 제시하겠다는 구상이다.
+<a href="https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f">[FT]</a></blockquote>
+
+<b>23. 영국 총리, EU 연계 법안 방어 채비...Badenoch·Farage는 '백지수표' 반대</b>
+<blockquote>Burnham 총리가 일부 영국 법률을 EU 규정과 일치시키는 법안을 의회에서 방어할 준비에 나섰다. 보수당 대표 Kemi Badenoch와 Reform UK의 Nigel Farage는 이 법안을 '백지수표'라며 반대하고 있다.
+<a href="https://www.ft.com/content/e45b174a-d65c-48ef-9316-b0dee27bd7ef">[FT]</a></blockquote>
+
+<b>24. FT "미국, 칩 통제 칼끝 동맹 겨누면 안 돼"...ASML 보호 위한 유럽 공동 대응 촉구</b>
+<blockquote>FT는 미국에서 반도체 수출 제한을 더 강화하자는 목소리가 나오고 있다고 전했다. 유럽이 ASML을 지키기 위해 공동 대응하지 않으면 또 한 번의 대서양 균열로 이어질 수 있다고 경고했다.
+<a href="https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c">[FT]</a></blockquote>
+
+<b>25. 폴란드, 일본·영국 따라잡았다...경제 자유화가 떠받친 조용한 부상</b>
+<blockquote>FT는 폴란드가 경제 자유화를 발판으로 일본과 영국을 따라잡았다고 분석했다. 눈에 띄지 않게 이뤄진 폴란드의 경제적 도약을 조명했다.
+<a href="https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e">[FT]</a></blockquote>
+
+<b>26. 라틴아메리카, 데이터센터 반발 비켜가며 투자 유입...AI 인프라 신흥 거점 부상</b>
+<blockquote>데이터센터 건설을 둘러싼 반발이 거센 지역과 달리 라틴아메리카에서는 투자 물결이 이어지고 있다. WSJ는 이 지역이 글로벌 데이터센터 확충의 새로운 격전지로 바뀌고 있다고 전했다.
+<a href="https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308">[WSJ]</a></blockquote>
+
+<b>27. 영국 기업장관, 첨단 AI 모델 규제 요구 거부...출시 전 독립 검증 의무화는 '역효과'</b>
+<blockquote>Jonathan Reynolds 영국 기업장관은 기업이 AI 모델을 출시하기 전에 독립적인 테스트를 받도록 법으로 의무화하는 것은 '역효과'를 낳을 것이라고 밝혔다. 최첨단 AI 모델 규제를 요구하는 목소리를 일축한 것이다.
+<a href="https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
