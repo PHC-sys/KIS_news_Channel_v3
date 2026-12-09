@@ -4,149 +4,113 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 미국 "이란, 곧 원유 판매 길 막힌다"...봉쇄 압박으로 핵협상 끌어내기 노림수</b>
-<blockquote>트럼프 행정부 당국자들은 해상 봉쇄 여파로 이란이 조만간 원유를 한 방울도 팔 수 없게 될 것으로 내다봤다. 이들은 이란이 핵 개발 야욕을 접는 협상에 나서거나 체제 붕괴 위험을 감수해야 하는 처지에 몰릴 것이라고 주장했다.
-<a href="https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884">[WSJ]</a></blockquote>
+<b>1. Fed, 기준금리 25bp 인상...트럼프 인하 압박 뿌리치고 인플레 경계 유지</b>
+<blockquote>연방준비제도(Fed)가 기준금리를 0.25%p 올렸다. 트럼프 대통령이 며칠 전 연준 이사들에게 비공개로 금리 인하를 압박했지만 받아들이지 않았다. 내년 금리 전망치가 높아진 것은 인플레이션이 더 끈질기게 이어질 수 있다는 우려를 반영한 것으로 풀이된다.
+<a href="https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b">[WSJ]</a></blockquote>
 
-<b>2. 카타르, LNG 선박 피격 이란 지목...걸프 해운 리스크 확대</b>
-<blockquote>카타르는 LNG 운반선 공격의 배후로 이란을 지목하고 "심각한 확전"이라고 규정했다. 페르시아만에서 상선을 노린 공격이 계속되면서 역내 에너지 수출 회복세가 흔들릴 수 있다는 우려가 커지고 있다.
-<a href="https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b">[WSJ]</a></blockquote>
+<b>2. Fed, 만장일치 인상에 2027년 추가 인상 시사...올해만 두 번째 금리 인상</b>
+<blockquote>Fed가 올해 들어 두 번째로 금리를 인상했고, 결정은 만장일치였다. 함께 공개된 내년 전망은 매파적 색채가 강했으며 2027년에도 추가 긴축이 이어질 것임을 시사했다. 대통령의 대폭 인하 요구에도 연준이 정면으로 선을 그었다는 평가가 나온다.
+<a href="https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d">[FT]</a></blockquote>
 
-<b>3. Brent유 $90 재돌파...중동 수송 위협과 공급 과잉 전망 팽팽</b>
-<blockquote>국제유가가 반등하며 Brent유는 배럴당 $90선을 다시 웃돌았다. 중동발 에너지 수송 위협이 이어지는 가운데, 글로벌 공급 과잉이 커질 것이라는 전망이 상승폭을 제한하는 모습이다.
-<a href="https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac">[WSJ]</a></blockquote>
+<b>3. 백악관 측근 Natalie Harp, Fed에 금리 인하 요구 이메일...연준 독립성 논란 재점화</b>
+<blockquote>트럼프 대통령의 측근 Natalie Harp가 Fed 관계자들에게 이메일을 보내 금리 인하를 요구한 것으로 확인됐다. 연준의 독립성이 백악관의 압력으로 위협받고 있다는 우려가 다시 불붙을 것으로 보인다. 이번 FOMC 정책회의를 앞두고 나온 이례적인 직접 압박이다.
+<a href="https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36">[FT]</a></blockquote>
 
-<b>4. 원유 선물 3거래일 만에 반등...중동 공격 확대가 상승 견인</b>
-<blockquote>원유 선물이 3거래일 연속 하락세를 끊고 상승 마감했다. 중동 지역에서 공격이 잦아진 점이 가격을 끌어올렸다.
-<a href="https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc">[WSJ]</a></blockquote>
+<b>4. 美 증시 사실상 보합 마감...Fed 인상·내년 추가 인상 시사에도 방향성 제한</b>
+<blockquote>미 증시는 Fed가 Kevin Warsh 의장 임기 들어 두 번째 금리 인상을 단행하고 추가 인상 가능성까지 내비쳤지만 대체로 보합권에서 거래를 마쳤다. 시장은 인상 자체보다 이후 긴축 경로에 주목하는 분위기였다.
+<a href="https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992">[WSJ]</a></blockquote>
 
-<b>5. 미국 천연가스 3.7% 급등...날씨 전망 한파 쪽으로 선회</b>
-<blockquote>기상 전망이 더 추운 쪽으로 바뀌면서 천연가스 선물이 하루 종일 오름세를 보였다. 계약물은 3.7% 오른 mmBtu당 $3.607에 마감했다.
-<a href="https://www.wsj.com/finance/commodities-futures/natural-gas-bounces-on-short-covering-6e38c77d">[WSJ]</a></blockquote>
+<b>5. 美 국채금리 Fed 직후 출렁...상승 후 하락 전환, 추가 긴축 신호 속 방향 탐색</b>
+<blockquote>Fed가 예상대로 금리를 올리고 추가 긴축을 예고하자 국채금리는 잠시 올랐다가 다시 하락세로 돌아섰다. 정책 결정 직후 변동성이 커지며 뚜렷한 방향 없이 등락이 이어졌다.
+<a href="https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0">[WSJ]</a></blockquote>
 
-<b>6. Comex 금 5거래일 연속 상승...Fed 결정 앞두고 $3,771선 안착</b>
-<blockquote>Comex 금 선물은 0.34% 오른 $3,771.10에 마감하며 5거래일 연속 강세를 이어갔다. 은 가격도 함께 상승했다.
-<a href="https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-await-fed-policy-signals-9c6d9877">[WSJ]</a></blockquote>
+<b>6. 금 선물, Fed 결정 직후 1% 넘게 급락...낙폭 만회하며 근월물은 상승 마감</b>
+<blockquote>금 선물은 Fed의 금리 인상 발표 직후 하락 전환해 1% 넘게 떨어졌다. 이후 안정을 되찾았고 근월물은 결국 상승 마감했다. 정책 결정에 민감하게 반응하며 장중 변동성이 컸다.
+<a href="https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87">[WSJ]</a></blockquote>
 
-<b>7. 미국 디젤 가격 2027년에도 고공행진...이란 전쟁 여파에 물가 압력 지속</b>
-<blockquote>미국 디젤 가격은 전쟁 이전보다 25% 넘게 높은 수준이며, 2027년에도 높은 수준이 이어질 것으로 예상된다. 미국이 인플레이션을 잡는 데 애를 먹는 가운데 연료비 부담이 계속 걸림돌로 작용하고 있다.
-<a href="https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2">[FT]</a></blockquote>
+<b>7. WSJ 달러지수 0.10% 하락한 99.33...최근 사흘 중 이틀 약세</b>
+<blockquote>WSJ 달러지수가 0.10% 내린 99.33을 기록했다. 최근 사흘 거래일 가운데 이틀간 하락하며 Fed 결정을 앞두고 달러 상승폭이 제한되는 흐름이 이어졌다.
+<a href="https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4">[WSJ]</a></blockquote>
 
-<b>8. 항공사 연료비 2027년 사상 최대 $4,400억...업계 이익 3분의 1 이상 증발</b>
-<blockquote>내년 항공업계의 연료비 지출은 $4,400억으로 역대 최대치를 기록할 전망이다. 이란 사태 여파로 업계 전체 이익은 3분의 1 넘게 줄어든 $140억에 그칠 것으로 예상된다.
-<a href="https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59">[FT]</a></blockquote>
+<b>8. 美 기존주택 거래 연율 기준 16년 만에 최저...고금리에 주택시장 압박 가중</b>
+<blockquote>미국 기존주택 매매 건수가 연율 기준으로 2010년 이후 가장 낮은 수준까지 떨어졌다. 높은 차입비용이 거래를 짓누르고 있다는 분석이다. 이미 정체된 주택시장이 한층 더 약화되고 있음을 보여준다.
+<a href="https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73">[FT]</a></blockquote>
 
-<b>9. Trafigura, 트레이더에 $80억 배분...사상 최대 이익</b>
-<blockquote>스위스 원자재 트레이딩 업체 Trafigura의 이익이 사상 최대치로 불어났다. 중동 분쟁으로 에너지·금속 시장의 변동성이 커진 덕분이며, 회사는 트레이더들에게 $80억을 나눠줄 계획이다.
-<a href="https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711">[FT]</a></blockquote>
+<b>9. 캐나다 중앙은행, 관망 기조 시사...Macklem "정책금리 2.75% 적절"</b>
+<blockquote>Tiff Macklem 캐나다 중앙은행 총재는 2.75%의 정책금리가 "좋은 위치에 있다"고 밝혔다. 추가 조정을 서두르지 않겠다는 신호로 읽히면서 트레이더들은 금리 전망을 다시 조정했다.
+<a href="https://www.wsj.com/economy/central-banking/bank-of-canada-signals-wait-and-see-approach-to-rate-policy-84f4ff19">[WSJ]</a></blockquote>
 
-<b>10. 싱가포르 금융권, 원자재 거래 금융 지원에 여전히 미온적...트레이더들 불만 고조</b>
-<blockquote>원자재 트레이더들은 에너지·금속 시장이 극심한 압박을 받는 시기에 싱가포르 금융 생태계가 한발 물러서 있다고 비판했다. 잇단 스캔들 이후 원자재 거래 금융에 대한 싱가포르 금융권의 태도는 여전히 "미지근하다"는 평가다.
-<a href="https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b">[FT]</a></blockquote>
+<b>10. 美, 선주들에 호르무즈 원유 수송 확대 요청...이란 공격 속 공급 차질 우려 여전</b>
+<blockquote>미국 당국이 해운사들에 전략적 요충지인 호르무즈 해협을 통한 원유 수송량을 늘려달라고 요청했다. 이란의 공격이 이어지는 가운데서도 위험을 더 감수해 달라는 주문이다. 원유 공급 경로의 불안이 얼마나 심각한지 보여준다.
+<a href="https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f">[FT]</a></blockquote>
 
-<b>11. 美 국채금리 상승, 유로존은 하락...시장 시선은 Fed 인상 이후 경로로</b>
-<blockquote>미국 국채 금리가 상승 반전했다. 이번 주 Fed의 25bp 금리 인상은 시장이 거의 확실시하고 있어, 투자자들은 그 이후의 통화정책 경로를 가늠하는 데 집중하고 있다. 유로존 국채 금리는 하락했다.
-<a href="https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6">[WSJ]</a></blockquote>
+<b>11. 이란, 연료 절약 위해 공휴일 지정...전쟁·봉쇄로 에너지난 심화</b>
+<blockquote>이란 정부가 연료를 아끼기 위해 공휴일을 선포했다. 미국과의 전쟁과 봉쇄로 가스와 의약품 부족이 악화된 상황에서 추운 겨울이 겹치며 민생 부담이 커지고 있다.
+<a href="https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e">[FT]</a></blockquote>
 
-<b>12. 이코노미스트들 "Fed, 2회 연속 금리 인상 예상"...긴축 기조 연장 관측</b>
-<blockquote>FT는 이코노미스트들이 Fed가 금리를 잇달아 올릴 것으로 보고 있다고 전했다. 이번 주 Fed 결정을 앞두고 인상 사이클이 한 차례로 끝나지 않을 수 있다는 시각이 나온다.
-<a href="https://www.ft.com/content/084a131b-ddaf-4cc2-9105-fc43d66080fc">[FT]</a></blockquote>
+<b>12. 후티, 리야드 랜드마크 Kingdom Tower 타격...사우디 본토 겨냥 확전 우려</b>
+<blockquote>예멘 후티 반군이 사우디아라비아 수도 리야드의 랜드마크 빌딩 Kingdom Tower를 공격해 13명이 다쳤다. 이 건물은 사우디 대표 재벌이었던 Prince al-Waleed bin Talal 소유다. 사우디 핵심 도심이 직접 타격을 입으면서 역내 불안이 한층 커졌다.
+<a href="https://www.wsj.com/world/middle-east/houthis-strike-landmark-skyscraper-in-riyadh-wounding-13-efd0ad27">[WSJ]</a></blockquote>
 
-<b>13. Kevin Warsh 의장, 발언 줄이는 소통 전략...Fed 커뮤니케이션 변화 주목</b>
-<blockquote>WSJ은 Fed 의장 Kevin Warsh가 말을 아끼는 전략을 택하고 있다고 조명했다. 투자와 자산관리 업계 분석을 모은 코너에서 다뤄진 내용으로, 시장과의 소통 방식에 변화가 감지된다는 시각이다.
-<a href="https://www.wsj.com/finance/investing/fed-chairman-warshs-strategy-of-saying-less-7a8e73f2">[WSJ]</a></blockquote>
+<b>13. Rubio, Zelenskyy 향해 "배은망덕" 비난...우크라 조기 종전 회의론 확산</b>
+<blockquote>미국 국무장관 Rubio가 Zelenskyy 우크라이나 대통령을 "배은망덕하다"고 지적하며 평화 합의의 의미를 깎아내렸다. 러시아의 우크라이나 전쟁이 조기에 끝날 가능성에도 의문을 제기했다. FBI 국장이 모스크바를 방문한 지 며칠 만에 나온 발언이다.
+<a href="https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb">[FT]</a></blockquote>
 
-<b>14. Warsh, 시장 안전판 되어줄까...11월 고용 부진 속 Fed 역할론 부상</b>
-<blockquote>WSJ은 Kevin Warsh가 시장의 안전판 역할을 할지를 짚었다. 같은 코너에서는 11월 고용시장이 주춤했다는 점도 함께 다뤘다.
-<a href="https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec">[WSJ]</a></blockquote>
+<b>14. FBI 국장 Patel, 예고 없이 러시아 방문...미 정부 항공기 모스크바 착륙 포착</b>
+<blockquote>Kash가 아닌 FBI 국장 Patel이 사전 공지 없이 러시아를 찾은 것으로 확인됐다. 온라인 항적 추적자들이 미 정부 항공기가 모스크바에 착륙한 것을 포착하며 추측이 무성했던 사안이다. 미러 간 물밑 접촉의 성격에 관심이 쏠린다.
+<a href="https://www.wsj.com/us-news/law/fbi-director-patel-makes-unannounced-trip-to-russia-5e635299">[WSJ]</a></blockquote>
 
-<b>15. 한국은행 총재, AI 호황 속 금리 인상 옹호...7월 이후 세 차례 인상</b>
-<blockquote>한국은행은 7월 이후 기준금리를 세 차례 올렸고, 총재는 AI 호황 속에서도 인상 기조가 타당하다고 방어했다. 반도체 호황의 과실을 경제 전반으로 퍼뜨리려는 취지라는 설명이다.
-<a href="https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f">[FT]</a></blockquote>
+<b>15. EU, 中 수입품 겨냥 '킬 스위치' 준비...관세·무역장벽 신속 발동 길 연다</b>
+<blockquote>유럽연합(EU)이 중국산 수입품에 대응할 수 있도록 관세 등 무역장벽을 신속하게 부과할 수 있는 규정을 준비 중이다. 대중 무역 방어 수단을 한층 강화하려는 움직임이다.
+<a href="https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304">[WSJ]</a></blockquote>
 
-<b>16. 달러·파운드 관망세...Fed 금리 결정 앞두고 방향성 탐색</b>
-<blockquote>달러는 Fed의 다음 금리 결정을 기다리며 제자리걸음을 했다. 파운드화도 비교적 안정적인 흐름을 유지했다.
-<a href="https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335">[WSJ]</a></blockquote>
+<b>16. EU, 대중 무역갈등 장기화 대비 태세...Šefčovič "스스로 무장하는 중"</b>
+<blockquote>Maroš Šefčovič EU 통상담당 집행위원은 27개 회원국이 "준비하고 무장하고 있다"고 밝혔다. 중국과의 무역 분쟁이 장기전으로 흐를 수 있다는 판단을 반영한 발언이다.
+<a href="https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5">[FT]</a></blockquote>
 
-<b>17. 美 증시 상승 마감...Fed 결정·Nvidia 신호 기다리는 투자자들</b>
-<blockquote>수요일 Fed 결정을 앞두고 미국 증시가 올랐다. 투자자들은 중앙은행의 신호와 AI 대장주 Nvidia의 움직임을 주시하고 있다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5">[WSJ]</a></blockquote>
+<b>17. Nvidia, Megaspeed 관련 소환장 수령...10-Q 제출 지연으로 내부통제 우려 부상</b>
+<blockquote>Nvidia가 Megaspeed 건과 관련해 소환장을 받았다고 지연된 재무 보고서를 통해 공개했다. 앞서 CEO Jensen Huang의 사생활 관련 폭로 이후 '중대한 내부통제 취약점'을 지적하며 분기보고서(10-Q) 제출 기한을 넘긴 바 있다.
+<a href="https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c">[FT]</a></blockquote>
 
-<b>18. 美 증시 반등 동력 약화...Nvidia 추가 하락에 AI 트레이드 변동성 지속</b>
-<blockquote>월가의 반등세가 힘을 잃었고 지수 등락폭도 크지 않았다. Nvidia가 더 떨어지면서 최근 AI 관련 거래의 변동성이 다시 부각됐다.
-<a href="https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be">[FT]</a></blockquote>
+<b>18. Nvidia, Jensen Huang 연봉 1달러로 삭감...다른 임원엔 리텐션 보너스 지급</b>
+<blockquote>Nvidia가 지연됐던 분기 재무보고서를 제출하며 Jensen Huang의 보수를 1달러로 깎고 다른 임원들에게는 잔류 보너스를 주기로 했다고 밝혔다. 보고서에는 이 AI 반도체 업체를 둘러싸고 진행 중인 광범위한 조사 내용도 담겼다.
+<a href="https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899">[WSJ]</a></blockquote>
 
-<b>19. 美 10월 무역수지 적자 확대...수입 $4,516억, 전월 대비 5.8% 증가</b>
-<blockquote>10월 미국의 수입은 $4,516억으로 전월보다 5.8% 늘었고, 수출은 $3,314억으로 2.8% 증가했다. 수입 증가폭이 수출을 웃돌면서 무역적자가 확대됐다.
-<a href="https://www.wsj.com/economy/trade/u-s-trade-deficit-widens-in-october-c369d215">[WSJ]</a></blockquote>
+<b>19. Megaspeed, 中 임원의 Nvidia 칩 대중 우회 반출 승인 부인...수출통제 위반 기소 하루 만에</b>
+<blockquote>Megaspeed는 중국인 임원이 Nvidia 칩을 중국으로 빼돌리도록 승인한 적이 없다고 반박했다. 미 연방 당국이 Shuwei Shao를 미국 수출통제법 위반 혐의로 기소한 지 하루 만에 나온 입장이다. Alice Huang이 몸담았던 회사다.
+<a href="https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba">[WSJ]</a></blockquote>
 
-<b>20. 캐나다 10월 무역흑자 소폭 축소...항공기·금 대미 수출 감소</b>
-<blockquote>캐나다의 10월 대외 무역흑자가 소폭 줄었다. 미국으로 향하는 항공기와 금 수출이 감소한 영향이다.
-<a href="https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685">[WSJ]</a></blockquote>
+<b>20. Apollo의 Marc Rowan "Nvidia 혼란, AI 투자 붐 흔들 수 있다"...자본·연산 의존 리스크 경고</b>
+<blockquote>Marc Rowan Apollo 최고경영자는 Nvidia를 둘러싼 혼란이 AI 투자 열기를 훼손할 수 있다고 경고했다. 실리콘밸리가 컴퓨팅 능력뿐 아니라 자금 조달에서도 이 반도체 업체에 크게 기대고 있다는 점을 위험 요인으로 짚었다.
+<a href="https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93">[FT]</a></blockquote>
 
-<b>21. 美 인구 구조 전환점...순이민 마이너스가 노동공급·생산성·세수 압박</b>
-<blockquote>미국의 순이민이 마이너스로 돌아서면서 노동 공급과 생산성, 세수에 부담이 될 수 있다는 분석이 나왔다. FT는 이를 미국 인구 구조의 전환점으로 규정했다.
-<a href="https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241">[FT]</a></blockquote>
+<b>21. Broadcom, 200억달러 자사주 매입 승인...AI 수요에 분기 순이익 두 배 가까이 급증</b>
+<blockquote>Broadcom이 최대 200억달러 규모의 자사주 매입을 승인했다. 11월 1일 마감한 분기 순이익은 157억2천만 달러로, 1년 전 85억2천만 달러에서 크게 늘었다. AI 수요가 실적을 끌어올렸다.
+<a href="https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16">[WSJ]</a></blockquote>
 
-<b>22. AI가 바꾸는 경제 지형...효과는 가시화됐지만 '생산성 기적'은 아직</b>
-<blockquote>AI의 영향이 이제 경제 지표 곳곳에서 눈에 보이기 시작했다. 다만 아직은 생산성 급등으로 이어졌다고 말하기는 어렵다는 평가다.
-<a href="https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d">[FT]</a></blockquote>
+<b>22. 美 하원, 3월까지 임시예산안 통과...상원은 이란전 제한 포함 패키지 놓고 난항</b>
+<blockquote>미 하원이 정부 운영을 3월까지 유지하는 단기 예산안을 처리했다. 상원은 이란 전쟁에 대한 제한 조치가 담길 수 있는 패키지를 마련하는 데 어려움을 겪고 있다. 주말까지 정부 자금 시한을 맞춰야 하는 가운데, 농업법과 연례 국방정책법안 처리 전략을 두고도 의원들의 이견이 크다.
+<a href="https://www.wsj.com/politics/policy/house-moves-to-prevent-shutdown-as-senate-struggles-with-megabill-a8f63455">[WSJ]</a></blockquote>
 
-<b>23. 美 의회, 3월까지 정부 자금 연장 추진...국방예산·푸드스탬프 이견에 셧다운 임박</b>
-<blockquote>의원들은 정부 자금을 내년 3월까지 연장하려 하지만, 군사 예산과 푸드스탬프(SNAP)를 둘러싼 이견으로 협상이 지연되고 있다. 셧다운 시한까지 불과 며칠밖에 남지 않았다.
-<a href="https://www.wsj.com/politics/policy/congress-has-a-long-wishlist-and-just-days-to-go-until-shutdown-e7deb73b">[WSJ]</a></blockquote>
+<b>23. Lagarde "디지털 유로가 스테이블코인보다 훨씬 낫다"...회원국·유럽의회 합의 앞두고 강조</b>
+<blockquote>Lagarde ECB 총재가 디지털 유로가 스테이블코인보다 "훨씬 더 나을 것"이라고 말했다. 유로존에 디지털 통화가 필요하다는 점을 역설한 것으로, 회원국과 유럽의회의 합의가 임박한 시점에 나온 발언이다.
+<a href="https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21">[FT]</a></blockquote>
 
-<b>24. 트럼프·민주당 대치에 우크라이나 '볼모'...백악관-키이우 긴장 고조</b>
-<blockquote>백악관과 우크라이나 사이의 긴장이 커지고 있다. 트럼프 대통령과 민주당 의원들의 대립이 길어지면서 키이우가 부수적 피해를 입을 수 있다는 우려가 나온다.
-<a href="https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c">[WSJ]</a></blockquote>
+<b>24. 암호화폐 급락에 Trump 미디어그룹 25억달러 비트코인 베팅 타격</b>
+<blockquote>가상자산 시장이 급락하면서 트럼프 미디어그룹이 25억달러를 쏟아부은 비트코인 투자가 손실권에 빠졌다. FT 뉴스레터는 Polymarket의 자금 조달 난항도 함께 전했다.
+<a href="https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e">[FT]</a></blockquote>
 
-<b>25. 에스토니아 "NATO, 러시아 공습 1주일 버틸 뿐"...드론 요격 경제성 한계 경고</b>
-<blockquote>에스토니아의 Martin Herem 국방장관은 NATO 회원국들이 러시아의 공습을 일주일가량밖에 견디지 못할 것이라고 경고했다. 대공미사일로 드론을 격추하는 방식은 경제성이 떨어진다는 지적이다.
-<a href="https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29">[FT]</a></blockquote>
+<b>25. 이스라엘 Eisenkot, 초정통파 정당과 연정 합의...목요일 Netanyahu 축출 시도 탄력</b>
+<blockquote>전직 장군 출신 Eisenkot이 초정통파 정당과 핵심 연정 합의를 이끌어냈다. 목요일로 예정된 Benjamin Netanyahu 총리 축출 시도에 힘이 실리게 됐다.
+<a href="https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6">[FT]</a></blockquote>
 
-<b>26. 걸프 동맹국, 트럼프·민주당 모두에 분노...미국에 버림받을까 불안</b>
-<blockquote>걸프 지역 동맹국들은 미국에 격앙돼 있으면서도 동시에 방치될 것을 두려워하는 복합적 심리를 드러내고 있다. 트럼프 대통령은 물론 민주당에도 불만을 품고 있다는 것이 Economist의 분석이다.
-<a href="https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike">[Economist]</a></blockquote>
+<b>26. Mitsui, 식량·에너지 희소성 시대 대비...공급망 병목 대응 강화</b>
+<blockquote>Berkshire Hathaway가 지분을 보유한 일본 종합상사 Mitsui가 글로벌 공급망 병목 현상 심화에 대응하는 데 사업 초점을 맞추기로 했다. 식량과 에너지가 부족해지는 새로운 시대에 대비하겠다는 구상이다.
+<a href="https://www.ft.com/content/47b8021a-c71f-4108-bf00-c2b22c3c457f">[FT]</a></blockquote>
 
-<b>27. 美, Megaspeed 연루 중국 임원 기소...Nvidia 칩 우회 반출 혐의</b>
-<blockquote>미국 당국이 Megaspeed의 Nvidia 칩 우회 반출을 도운 혐의로 중국인 임원을 기소했다. Jensen Huang과 Alice Huang 관련 사안이 공개된 이후 처음 나온 칩 밀반출 기소다.
-<a href="https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1">[WSJ]</a></blockquote>
-
-<b>28. Megaspeed 칩 밀반출 의혹, Super Micro 임원으로 번져...수출통제 위반 공모 혐의</b>
-<blockquote>미 법무부는 중국인 사업가가 미국 수출 규정을 어기고 첨단 AI 칩을 반출하기로 공모했다고 밝혔다. 이번 기소 내용은 Megaspeed의 Nvidia 칩 밀반출 의혹과 Super Micro 임원을 연결 짓고 있다.
-<a href="https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122">[FT]</a></blockquote>
-
-<b>29. 중국 산업 투자 확대, 전 세계에 '비싼 군비경쟁' 부담...무역 긴장 부채질</b>
-<blockquote>중국 정부의 제조업 육성 드라이브가 무역 갈등을 키우고 있다. WSJ은 중국의 산업 투자가 모두에게 비용이 큰 군비경쟁 양상을 부르고 있다고 짚었다. 대만이 중국의 침공에 맞서 첨단 무기 군집 체계에 베팅하고 있다는 내용도 함께 다뤘다.
-<a href="https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546">[WSJ]</a></blockquote>
-
-<b>30. SEC, 중국발 '펌프 앤드 덤프' 연루 중개업자 사기 혐의 기소...시장 조작 감시 강화</b>
-<blockquote>미 증권거래위원회(SEC)가 중국과 연관된 '펌프 앤드 덤프' 의혹과 관련해 중개업자들을 사기 혐의로 기소했다. 월가 규제당국의 시장 조작 단속 수위가 한층 높아졌다는 평가가 나온다.
-<a href="https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf">[FT]</a></blockquote>
-
-<b>31. 美 규제당국, Citi 동의명령 유지...체질 개선 노력에 제동</b>
-<blockquote>미국 감독당국은 Citi가 징벌적 조치를 해제받을 만큼 충분한 개선을 하지 못했다고 통보했다. 동의명령이 유지되면서 은행의 turnaround 작업에도 차질이 불가피해졌다.
-<a href="https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f">[FT]</a></blockquote>
-
-<b>32. 美, 퇴직연금의 사모펀드 투자 허용 최종 규칙 발표...업계 기대엔 못 미쳐</b>
-<blockquote>트럼프 행정부가 퇴직연금 자금이 사모펀드 등 사모 자본에 투자할 수 있도록 하는 최종 규칙을 내놨다. 사모 자본 업계로서는 핵심적인 승리지만, 당초 기대했던 수준에는 미치지 못한다는 평가다.
-<a href="https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0">[FT]</a></blockquote>
-
-<b>33. 美 보험사의 복잡한 금융공학 거래에 감독당국 경계...규제 강도 높아지는 조짐</b>
-<blockquote>복잡한 금융공학에 대응하라는 압박이 커지면서 미국 규제당국이 보험사들을 더 엄격하게 들여다보는 신호가 나타나고 있다. 보험사들의 정교한 거래 방식이 감독 당국의 경계 대상이 되고 있다는 분석이다.
-<a href="https://www.ft.com/content/e471ce12-2bb0-43f9-aeee-5b2509a45fd9">[FT]</a></blockquote>
-
-<b>34. Volkswagen, 2026년 매출 전망 하향...감원 비용이 수익성 압박</b>
-<blockquote>Volkswagen은 올해 매출 전망치를 기존 가이던스보다 낮춘 약 $3,370억으로 조정했다. 회사는 인력 감축이 수익성에 부담을 줄 것이라고 밝혔다.
-<a href="https://www.wsj.com/business/autos/volkswagen-cuts-2026-view-10250e8f">[WSJ]</a></blockquote>
-
-<b>35. 마크롱, 유럽 최대 원전 부활 계획 공개...원자로 8기 추가 건설</b>
-<blockquote>프랑스는 앞으로 수십 년에 걸쳐 원자로 8기를 추가로 짓는다. 이미 건설이 진행 중인 6기에 더하는 규모로, 유럽에서 가장 큰 원전 확대 계획이다.
-<a href="https://www.ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd">[FT]</a></blockquote>
-
-<b>36. EU, 항공편 신규 탄소 부과 철회 방침...항공업계·회원국 반발 수용</b>
-<blockquote>EU 회원국들이 EU 출발 항공편에 탄소 배출 비용을 물리려던 계획을 폐기할 것으로 보인다. 이 계획은 항공사들은 물론 상당수 회원국의 반대에 부딪혀 왔다.
-<a href="https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978">[FT]</a></blockquote>
+<b>27. Healey 英 재무장관 "에너지 비용 EU 수준 도달에 10년 걸릴 수도"...가계 부담 완전 해소 어려워</b>
+<blockquote>Healey 영국 재무장관은 영국의 에너지 비용을 EU 수준으로 낮추는 데 10년가량 걸릴 수 있다고 밝혔다. 가계가 안고 있는 부담을 "완전히 없앨" 수는 없다는 점도 인정했다.
+<a href="https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
