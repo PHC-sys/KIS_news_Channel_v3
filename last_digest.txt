@@ -4,97 +4,77 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 연준 긴축 결정·매파 발언에 시장 흔들...산타 랠리 실종, 다음 주 중앙은행 회의 기조 좌우</b>
-<blockquote>연준의 긴축 결정과 매파적 어조가 다음 주 줄지어 열리는 주요 중앙은행 회의의 분위기를 정하게 됐다. FT는 AI 우려가 부각되고 있지만 지금 시장에 실제 타격을 주는 요인은 연준이라고 짚었다. 연말 증시 반등을 기대하던 투자자들의 계산이 어긋나고 있다는 분석이다.
-<a href="https://www.ft.com/content/425d9200-943d-491e-8b6e-c7b38194a3c3">[FT]</a> <a href="https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d">[FT]</a></blockquote>
+<b>1. 이란, 걸프 원유 수출 목조르기 확대...푸자이라 해상 선박 피격에 환적 체계 재검토</b>
+<blockquote>이란이 걸프 지역 원유 수출을 압박하는 공격의 범위를 넓히고 있다. 오만만 푸자이라 인근 해상에서 선박들이 잇따라 피격되면서 선주들이 기존 환적 방식을 다시 따져보기 시작했다. 걸프발 원유 물류 차질이 장기화할 수 있다는 우려가 커지고 있다.
+<a href="https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369">[FT]</a></blockquote>
 
-<b>2. 다음 주 BoE·ECB·BOJ 금리 결정 줄줄이...외환·채권시장 변동성 분수령</b>
-<blockquote>다음 주에는 다수 중앙은행이 금리 결정을 발표한다. 그중에서도 Bank of England, ECB, Bank of Japan(BOJ)의 결정이 가장 주목받는다. 주요 경제지표도 함께 쏟아져 외환·채권시장이 바쁜 한 주를 보낼 것으로 보인다.
-<a href="https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae">[WSJ]</a></blockquote>
+<b>2. 미국 소비자, 사재기·항공편 취소 확산...수 주째 이어진 전산 장애 여파</b>
+<blockquote>몇 주째 이어진 컴퓨터 시스템 장애로 미국 소비자들이 물품을 비축하고 여행 일정을 취소하고 있다. 기업들은 사재기성 구매와 항공편 취소 사례가 나타났다고 전했다. 전산 장애가 실물 소비 행태에까지 번진 모습이다.
+<a href="https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735">[FT]</a></blockquote>
 
-<b>3. Lisa Cook 연준 이사, 월요일 백악관 청문 불참 시사...공정성 논란 격화</b>
-<blockquote>Lisa Cook 연준 이사는 공정성에 대한 우려를 이유로 월요일 열리는 백악관 청문 절차에 참여하지 않겠다는 입장이다. 변호인은 이번 청문이 '기습(ambush)'이 될 수 있다고 주장했다. 연준 인사를 둘러싼 백악관과의 갈등이 이어지고 있다.
-<a href="https://www.wsj.com/politics/policy/lisa-cooks-lawyer-says-upcoming-white-house-hearing-could-be-an-ambush-1f26181a">[WSJ]</a></blockquote>
+<b>3. Virgin Atlantic도 데이터 유출 피해...항공 결제대행사 Apexx 해킹 파장 확산</b>
+<blockquote>Virgin Atlantic은 항공 결제 처리업체 Apexx에 대한 공격으로 자사 데이터 일부가 영향을 받았다고 밝혔다. 이번 사태로 앞서 Ryanair와 Jet2도 피해를 입은 바 있다. 항공업계 전반으로 사이버 공격 피해가 번지고 있다.
+<a href="https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674">[FT]</a></blockquote>
 
-<b>4. 뉴욕증시 혼조 마감...유가 급락이 AI 투자 위축 우려 상쇄, 주간 낙폭은 못 만회</b>
-<blockquote>미국 증시는 금요일 혼조세로 마감했다. 이번 주 큰 폭의 하락을 되돌리지는 못했다. AI 인프라 투자가 축소될 수 있다는 우려가 있었지만, 유가가 급락하면서 이를 상쇄했다. FT에 따르면 월가 주요 지수는 기술주 중심의 하락세가 유가 하락 덕에 멈추며 반등했다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f">[WSJ]</a> <a href="https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf">[FT]</a></blockquote>
+<b>4. 영국원자력청, 사이버 공격 피해...핵융합 사업 주도 기관까지 표적</b>
+<blockquote>영국 핵융합 연구를 이끄는 UK Atomic Energy Authority가 사이버 사고를 겪었다. 공격 의심 사례로는 가장 최근 피해 기관이다. 핵심 에너지 인프라 관련 기관이 잇따라 표적이 되고 있다는 점에서 주목된다.
+<a href="https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc">[FT]</a></blockquote>
 
-<b>5. 美 장기 국채금리 등락 끝 반등...주가 회복 속 항공주 급등</b>
-<blockquote>장기물 미국 국채 수익률이 오르내림을 거듭한 끝에 반등했다. 투자자들이 조심스럽게 위험자산으로 돌아온 영향이다. 앞서 국채금리는 한때 추가로 하락했고, 대폭 하락 후 안정을 찾은 증시에서는 항공주가 크게 올랐다.
-<a href="https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a">[WSJ]</a> <a href="https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056">[WSJ]</a></blockquote>
+<b>5. 미 상원, 단기 예산안 처리로 셧다운 모면...트럼프 서명, 내년까지 현 지출 수준 유지</b>
+<blockquote>미국 상원이 단기 예산안을 통과시켜 연방정부 셧다운을 피했다. Donald Trump 대통령이 법안에 서명하면서 정부 지출은 내년까지 현재 수준으로 유지된다. 본격적인 예산 협상은 새해로 넘어갔다.
+<a href="https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c">[FT]</a></blockquote>
 
-<b>6. Bessent 시장 개입 효과 빠르게 소멸...엔화 상승분 반납, 자사주 매입에도 국채 부진</b>
-<blockquote>개입으로 촉발된 엔화 강세가 거의 전부 되돌려졌다. 미 국채 바이바크(환매)도 국채 가격을 끌어올리지 못했다. 투자자들이 '하우스(당국)'에 맞서 반대 방향에 베팅하는 모습이다.
-<a href="https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada">[FT]</a></blockquote>
+<b>6. 공화당, 예산 공방서 내부 균열 노출...더 큰 싸움 예고, 민주당 우위 점할 듯</b>
+<blockquote>의회가 셧다운은 막았지만 예산을 둘러싼 논쟁 과정에서 공화당 내부의 깊은 분열이 드러났다. Economist는 앞으로 더 큰 예산 싸움이 기다리고 있으며 이 국면에서는 민주당이 유리한 고지에 설 것이라고 짚었다.
+<a href="https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans">[Economist]</a></blockquote>
 
-<b>7. AI 붐, 금리 상승·프로젝트 지연·부채 우려의 벽에 직면...투자 열기 변곡점 논란</b>
-<blockquote>AI 투자 열풍이 금리 상승, 지연되는 프로젝트, 부채 부담이라는 세 가지 장애물과 맞닥뜨렸다고 WSJ는 진단했다. 이번 주 증시에서 AI 인프라 투자 축소 우려가 부각된 배경과 맞닿아 있다.
-<a href="https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51">[WSJ]</a></blockquote>
+<b>7. Vance, 세계화 종언 선언...공화당 경제 정통론과 결별하는 포퓰리즘 승부수</b>
+<blockquote>JD Vance 부통령이 기업 경영진을 대상으로 한 연설에서 세계화의 종언을 선언할 예정이다. 수십 년간 이어져 온 공화당의 경제 정통 노선과 단절하겠다는 신호로 읽힌다. 포퓰리즘 색채를 한층 강화하는 행보다.
+<a href="https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3">[FT]</a></blockquote>
 
-<b>8. Brent 한때 7.1% 급락해 4개월 최저...네타냐후 퇴진·미군 개입 제한 결의안에 이란 평화 기대 확산</b>
-<blockquote>국제유가 Brent유는 한때 7.1%까지 떨어지며 4개월 만의 최저 수준으로 내려앉았다. Benjamin Netanyahu 이스라엘 총리가 물러나고, 미국의 군사 개입을 제한하자는 하원 결의안이 나온 점이 이란 평화 기대를 키웠다.
-<a href="https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018">[FT]</a></blockquote>
+<b>8. Vance, 공화당에 "포퓰리즘 외면하면 혁명" 경고...당내 노선 갈등 부각</b>
+<blockquote>Vance 부통령은 공화당이 포퓰리즘을 거부할 경우 '혁명'이 일어날 수 있다고 경고했다. 당의 향후 노선을 둘러싼 긴장이 공개적으로 드러난 발언이다.
+<a href="https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327">[WSJ]</a></blockquote>
 
-<b>9. WTI 주간 7.2% 급락한 $77.20 마감...연말 얇은 유동성에 공급 전망까지 겹쳐</b>
-<blockquote>원유 선물은 한 주 동안 7.2% 하락해 배럴당 $77.20에 거래를 마쳤다. 하락분 대부분이 금요일 하루 동안 나왔다. 시추기 수(rig count)가 평균을 웃도는 가운데 연말 거래 유동성이 얇아진 점과 공급 전망이 낙폭을 키운 것으로 풀이된다.
-<a href="https://www.wsj.com/business/energy-oil/oil-declines-robust-supply-expectations-likely-offset-mideast-conflict-68fef037">[WSJ]</a> <a href="https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0">[WSJ]</a></blockquote>
+<b>9. 트럼프, 젤렌스키에 모스크바행 압박...50분 통화서 평화 협상 방해 책임 추궁</b>
+<blockquote>Trump 대통령이 Volodymyr Zelenskyy 우크라이나 대통령과 50분간 긴장 속에 통화하며 평화 노력을 가로막고 있다고 비난했다. Vladimir Putin과의 직접 협상을 위해 모스크바를 방문하라고 압박한 것으로 전해졌다. 러-우 종전 협상의 불확실성이 커졌다.
+<a href="https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722">[FT]</a></blockquote>
 
-<b>10. 美 천연가스 주간 10.8% 급등...1월 한파 선반영 움직임</b>
-<blockquote>천연가스 선물은 이번 주 10.8% 올랐다. 금요일에는 0.1% 내리며 마감했다. 1월 한파 가능성에 앞서 포지션을 잡으려는 트레이더들의 움직임이 상승을 이끌었다.
-<a href="https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc">[WSJ]</a></blockquote>
+<b>10. 트럼프, G-20서 중앙아시아 구상 공개 예정...러시아·중국 영향력 견제 노림수</b>
+<blockquote>Trump 대통령이 G-20 회의에서 중앙아시아 평화와 교역을 촉진하는 계획을 발표할 예정이다. 러시아와 중국의 영향력을 약화시키는 데 목적이 있다. 이 기사는 WSJ 오피니언 지면에 실렸다.
+<a href="https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389">[WSJ]</a></blockquote>
 
-<b>11. Comex 금 주간 0.95% 하락한 $3,720.60...은도 이틀째 약세</b>
-<blockquote>금값은 금요일 소폭 내렸고 은은 1.4% 하락했다. 두 금속 모두 이틀 연속 내림세를 이어갔고, 주간 기준으로도 손실을 기록했다. Comex 금은 주간 0.95% 하락한 온스당 $3,720.60에 마감했다.
-<a href="https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd">[WSJ]</a></blockquote>
+<b>11. 베오그라드 인근 세르비아 무기공장 연쇄 폭발...사망 11명·부상 1,600명 넘어</b>
+<blockquote>베오그라드 외곽 폭발물 공장에서 잇단 폭발이 일어나 11명이 숨지고 1,600명 이상이 다쳤다. 공장 주변 주민들에게 대규모 대피령이 내려졌다. 이 공장은 우크라이나 무기 공급에 기여해 온 곳이다.
+<a href="https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f">[WSJ]</a></blockquote>
 
-<b>12. 트럼프 "러시아 성탄절 휴전" 발표...푸틴 통화 후 포로 교환도 합의</b>
-<blockquote>Donald Trump 대통령은 Vladimir Putin 대통령과의 통화 뒤 러시아 성탄절 기간 우크라이나 휴전을 발표했다. 러시아와 우크라이나가 포로 교환에도 합의했다고 밝혔다. FT에 따르면 Trump, Putin, Volodymyr Zelenskyy 모두 '휴전'에 동의했으며, Trump는 Putin과의 통화가 '생산적'이었다고 전했다.
-<a href="https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290">[WSJ]</a> <a href="https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73">[FT]</a></blockquote>
+<b>12. 세르비아 무기공장 폭발, 사보타주 가능성 조사...베오그라드 남서부 소도시 초토화</b>
+<blockquote>세르비아 무기 공장 폭발로 11명이 숨지고 1,700명 넘게 다쳤다. 당국은 사보타주 가능성을 포함해 사고 경위를 조사하고 있다. 베오그라드 남서쪽의 작은 도시가 큰 피해를 입었다.
+<a href="https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8">[FT]</a></blockquote>
 
-<b>13. Netanyahu 퇴진, 후임 Gadi Eisenkot...美 "가자 평화안 이행 기대", 前 총리는 사법 리스크 직면</b>
-<blockquote>FT에 따르면 Eisenkot은 Trump의 가자 평화안을 이행하고 아랍계 시민과 협력하겠다고 공언했고, 미국 당국자들은 낙관적인 반응을 보였다. 야당 대표가 되는 Netanyahu는 10·7 공격 조사, 부패 재판, 국제 체포영장 등 험난한 법적·정치적 길을 앞두고 있다.
-<a href="https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c">[FT]</a> <a href="https://www.wsj.com/world/middle-east/netanyahu-confronts-a-perilous-legal-and-political-path-as-he-leaves-top-office-2081b758">[WSJ]</a></blockquote>
+<b>13. 벨기에 정부 예산 위기에 붕괴...De Wever 총리 사임, 국왕 수리</b>
+<blockquote>Bart De Wever 벨기에 총리의 사임을 King Philippe가 받아들이면서 정부가 무너졌다. 예산 위기가 직접적인 배경이다. 유로존 회원국의 재정 불안과 정치 불확실성이 부각됐다.
+<a href="https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30">[FT]</a></blockquote>
 
-<b>14. 美, 사우디 원전 협정 보류 방침...이스라엘 관계 정상화 연계</b>
-<blockquote>미 고위 당국자는 사우디아라비아가 아브라함 협정(Abraham Accords)에 가입하지 않으면 수십억 달러 규모의 민간 원자력 기술 협정을 확정하지 않겠다고 밝혔다. 협정 체결을 이스라엘과의 관계 정상화 카드로 활용하는 모양새다.
-<a href="https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027">[WSJ]</a></blockquote>
+<b>14. Meloni, EU 탄소배출권거래제 확대 제동...이탈리아 총리 등 반대 진영 부상</b>
+<blockquote>Giorgia Meloni 이탈리아 총리가 EU 탄소배출권거래제(ETS) 확대 방안에 제동을 걸었다. 총리는 배출권 거래제 확대에 반대하는 국가 지도자 중 한 명이다. 탄소 규제 확대 논의가 난관에 부딪혔다.
+<a href="https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0">[FT]</a></blockquote>
 
-<b>15. 일본, 5년간 방위비 $4,110억 증액...2031년 GDP 3%, 美 요구엔 미달</b>
-<blockquote>Takaichi 총리는 향후 5년간 일본 방위비를 $4,110억 규모로 늘리겠다고 밝혔다. 2031년에는 GDP의 3% 수준에 이른다. 미국이 요구한 수준에는 못 미친다. 대만 관련 발언 이후 중국과의 긴장이 커지는 가운데 나온 결정이다.
-<a href="https://www.wsj.com/world/asia/caught-between-trump-and-china-japan-to-boost-defense-spending-c2fc09c6">[WSJ]</a> <a href="https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65">[FT]</a></blockquote>
+<b>15. 민족주의 연대 이면의 균열...Le Pen·Meloni, EU 핵심 현안서 정반대 입장</b>
+<blockquote>Marine Le Pen과 Giorgia Meloni는 민족주의라는 겉모습 아래 서로 공감대를 내세우지만, EU 핵심 현안에서는 정반대 입장에 서 있다는 분석이다. 유럽 극우·민족주의 진영이 하나로 묶이지 않는다는 점을 짚었다.
+<a href="https://www.ft.com/content/b8a8239e-0deb-4723-98f7-5a9ef1860a07">[FT]</a></blockquote>
 
-<b>16. Nvidia 칩 中 유출 파장 확산...의회 감독 칼날, 상무·재무 장관 책임 공방으로</b>
-<blockquote>여야 의원들은 반도체 수출 정책과 민감 정보 취급 문제를 놓고 정부 고위 당국자들을 압박하고 있다. Howard Lutnick 상무장관은 다음 주 상원 청문회를 앞두고 외부 자문단을 꾸렸으며, 책임을 Scott Bessent 재무장관 쪽으로 돌리려는 것으로 알려졌다. Nvidia는 이번 스캔들 이후 해외 사업을 재편 중이다.
-<a href="https://www.wsj.com/politics/national-security/capitol-hill-now-has-trump-administration-in-its-sights-over-nvidia-97833ac0">[WSJ]</a> <a href="https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc">[WSJ]</a> <a href="https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-reworks-overseas-business-after-scandal-bb9254e8">[WSJ]</a></blockquote>
+<b>16. 펩시코 이사회, Laguarta CEO 후임 물색...투자자 실적 압박 속 교체 검토</b>
+<blockquote>PepsiCo 이사회가 63세의 Ramon Laguarta CEO를 교체하는 방안을 검토하고 있다. 투자자들로부터 실적을 끌어올리라는 압력을 받아 온 가운데 나온 움직임이다.
+<a href="https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a">[WSJ]</a></blockquote>
 
-<b>17. 美 상원, 3월 19일까지 임시예산안 처리 막바지...서머타임 상시화 요구에 최종 표결 지연</b>
-<blockquote>상원은 정부 자금을 3월 19일까지 지원하는 임시 지출법안을 처리해 연휴 기간 셧다운을 막으려 하고 있다. 한 상원의원이 서머타임 영구화를 요구하면서 최종 표결이 지연됐다.
-<a href="https://www.wsj.com/politics/policy/senate-hits-speed-bump-in-passing-funding-bill-to-avert-shutdown-4b3a01c5">[WSJ]</a></blockquote>
+<b>17. 일리노이대 33억 달러 기금, 공격적 투자 도마 위...교수 문제 제기에 점검 지시</b>
+<blockquote>University of Illinois가 교수 두 명이 투자 전략에 의문을 제기하자 33억 달러 규모 기금에 대한 점검을 지시했다. 부진한 성과를 만회하려는 공격적인 베팅이 도마에 올랐다.
+<a href="https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023">[FT]</a></blockquote>
 
-<b>18. 브라질, '빅테크세' 지지...Meta·Google 등 부과 대상, 미국과 갈등 고조</b>
-<blockquote>브라질이 대형 IT 기업에 부과하는 '빅테크세'를 지지하고 나섰다. Meta, Google 등 10여 개 대형 기술기업이 과세 대상이 될 가능성이 높다. 미국과의 통상 긴장이 한층 커질 전망이다.
-<a href="https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6">[FT]</a></blockquote>
-
-<b>19. 남아공, G20 초청 노리고 대미 광물 양보·LNG $310억 구매 제안</b>
-<blockquote>Roelf Meyer 주미 남아공 대사는 Trump 행정부가 주최하는 G20 초청을 얻기 위해 대규모 광물 양허와 최대 $310억 상당의 LNG 구매를 제안했다. 자원을 앞세운 대미 협상 카드다.
-<a href="https://www.ft.com/content/3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70">[FT]</a></blockquote>
-
-<b>20. 중국 기업의 EU 신뢰 하락...응답 기업 72% "정치화 심화"</b>
-<blockquote>중국 기업 약 300곳을 대상으로 한 조사에서 응답자의 72%가 1년 전보다 유럽의 비즈니스 환경이 더 정치화됐다고 답했다. 중국 기업들 사이에서 EU에 대한 신뢰가 떨어지는 흐름이다.
-<a href="https://www.wsj.com/world/europe/chinese-companies-confidence-in-eu-declines-business-group-says-ee744796">[WSJ]</a></blockquote>
-
-<b>21. 스위스 의회, UBS 자본규제 표결 3월 이후로 연기...불확실성 장기화</b>
-<blockquote>스위스 의회가 UBS에 대한 핵심 자본규제 표결을 최소 3월까지 미뤘다. 결정이 늦어지면서 UBS를 둘러싼 불확실성이 길어지게 됐다.
-<a href="https://www.ft.com/content/2dfbad2c-d04b-46cf-a9a1-bece1dd2b144">[FT]</a></blockquote>
-
-<b>22. 영국 Burnham 10년 계획에 재계 "투자자에 독 될 수도"...노동당 내부서도 '졸속' 우려</b>
-<blockquote>기업인들은 Burnham의 10개년 계획이 투자자들에게 '독(toxic)'이 될 수 있다고 경고했다. 노동당 의원과 당국자들은 크리스마스 연휴 직전에 서둘러 내놓은 '졸속(rush job)'이 아니냐며 불안해하고 있다.
-<a href="https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6">[FT]</a></blockquote>
-
-<b>23. 美 차량 수리비 2020년 이후 57% 급등...물가상승률의 거의 두 배, 가계 고금리 부채로 내몰려</b>
-<blockquote>신차 구매가 어려운 소비자들이 낡은 차를 고치다 고금리 빚을 지는 사례가 늘고 있다. 차량 수리비는 2020년 이후 57% 올라 전체 물가상승률의 거의 두 배에 달한다.
-<a href="https://www.wsj.com/business/autos/cant-buy-a-new-car-fixing-your-old-one-is-pushing-you-into-high-interest-debt-8db6ae7b">[WSJ]</a></blockquote>
+<b>18. Coatue 공동 대표 퇴진...1,000억 달러 헤지펀드 조직 개편 불가피</b>
+<blockquote>Philippe Laffont이 이끄는 Coatue에서 공동 대표의 퇴진으로 운용 규모 1,000억 달러의 헤지펀드가 조직 개편에 들어갔다. 퇴진한 Peter Wallace는 Blackstone에서 30년 가까이 일한 뒤 Coatue에 합류한 인물이다.
+<a href="https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
