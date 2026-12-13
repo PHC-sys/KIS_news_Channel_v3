@@ -4,77 +4,57 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 이란, 걸프 원유 수출 목조르기 확대...푸자이라 해상 선박 피격에 환적 체계 재검토</b>
-<blockquote>이란이 걸프 지역 원유 수출을 압박하는 공격의 범위를 넓히고 있다. 오만만 푸자이라 인근 해상에서 선박들이 잇따라 피격되면서 선주들이 기존 환적 방식을 다시 따져보기 시작했다. 걸프발 원유 물류 차질이 장기화할 수 있다는 우려가 커지고 있다.
-<a href="https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369">[FT]</a></blockquote>
+<b>1. 트럼프 주최 마이애미 G20 정상회의 개막...화려한 무대에 낮은 기대감</b>
+<blockquote>플로리다 마이애미에서 G20 정상회의가 막을 올렸다. FT는 화려한 행사 분위기와 달리 뚜렷한 성과에 대한 기대는 낮다고 전했다. 회의 기간 중 Lutnick이 Nvidia 관련 사안으로 추궁받을 것으로 예상돼 칩 수출 문제가 쟁점으로 떠올랐다.
+<a href="https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e">[FT]</a> <a href="https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82">[FT]</a></blockquote>
 
-<b>2. 미국 소비자, 사재기·항공편 취소 확산...수 주째 이어진 전산 장애 여파</b>
-<blockquote>몇 주째 이어진 컴퓨터 시스템 장애로 미국 소비자들이 물품을 비축하고 여행 일정을 취소하고 있다. 기업들은 사재기성 구매와 항공편 취소 사례가 나타났다고 전했다. 전산 장애가 실물 소비 행태에까지 번진 모습이다.
-<a href="https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735">[FT]</a></blockquote>
+<b>2. 미중 AI 대화 교착...시진핑·트럼프 마이애미 회담 앞두고 칩 규제가 걸림돌</b>
+<blockquote>시진핑 국가주석과 트럼프 대통령의 마이애미 회동을 앞두고 미중 AI 대화가 멈춰 섰다. 미국의 칩 접근 제한 규정과 Nvidia 관련 스캔들이 협상을 복잡하게 만드는 요인으로 꼽힌다. 정상회담에서 이 문제를 어떻게 다룰지가 관건이다.
+<a href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06">[FT]</a></blockquote>
 
-<b>3. Virgin Atlantic도 데이터 유출 피해...항공 결제대행사 Apexx 해킹 파장 확산</b>
-<blockquote>Virgin Atlantic은 항공 결제 처리업체 Apexx에 대한 공격으로 자사 데이터 일부가 영향을 받았다고 밝혔다. 이번 사태로 앞서 Ryanair와 Jet2도 피해를 입은 바 있다. 항공업계 전반으로 사이버 공격 피해가 번지고 있다.
-<a href="https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674">[FT]</a></blockquote>
+<b>3. 미국, 중국 여행경보 격상 카드로 수감자 석방 압박...G20 미중 회동 앞두고 협상력 높이기</b>
+<blockquote>미국이 억류된 자국민 석방을 얻어내기 위해 중국에 대한 여행경보를 높일 수 있다고 경고했다. 이번 주 플로리다 G20에서 트럼프 대통령과 시진핑 주석이 만나기 전에 나온 움직임이다. 정상회담을 앞두고 미국이 외교적 압박 수위를 끌어올린 셈이다.
+<a href="https://www.wsj.com/politics/national-security/china-prisoner-release-us-travel-alert-58c10916">[WSJ]</a></blockquote>
 
-<b>4. 영국원자력청, 사이버 공격 피해...핵융합 사업 주도 기관까지 표적</b>
-<blockquote>영국 핵융합 연구를 이끄는 UK Atomic Energy Authority가 사이버 사고를 겪었다. 공격 의심 사례로는 가장 최근 피해 기관이다. 핵심 에너지 인프라 관련 기관이 잇따라 표적이 되고 있다는 점에서 주목된다.
-<a href="https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc">[FT]</a></blockquote>
+<b>4. Burnham 英 총리·von der Leyen, 푸틴 G20 화상연설 보이콧 안 한다...자리 지키며 침공 규탄</b>
+<blockquote>Burnham 영국 총리와 von der Leyen 유럽집행위원장은 푸틴 대통령이 참여하는 G20 화상 연결 세션에 불참하지 않기로 했다. 두 사람은 회의장에 남아 러시아의 우크라이나 전면 침공을 직접 비판하겠다는 방침이다.
+<a href="https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e">[FT]</a></blockquote>
 
-<b>5. 미 상원, 단기 예산안 처리로 셧다운 모면...트럼프 서명, 내년까지 현 지출 수준 유지</b>
-<blockquote>미국 상원이 단기 예산안을 통과시켜 연방정부 셧다운을 피했다. Donald Trump 대통령이 법안에 서명하면서 정부 지출은 내년까지 현재 수준으로 유지된다. 본격적인 예산 협상은 새해로 넘어갔다.
-<a href="https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c">[FT]</a></blockquote>
+<b>5. 세르비아 무기공장 연쇄 폭발...유럽 탄약 공급망 차질 우려, 사보타주 가능성도 배제 못 해</b>
+<blockquote>베오그라드 외곽 폭발물 공장에서 폭발이 이어져 13명이 숨지고 1,700명 넘게 다쳤다. 이 공장은 우크라이나 무기 조달에도 기여해온 곳으로, 주변 지역에서는 대규모 대피가 이뤄졌다. 당국은 사보타주 가능성을 배제하지 않은 채 원인을 조사하며 군·방산 시설 경비를 강화했다.
+<a href="https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f">[WSJ]</a> <a href="https://www.wsj.com/world/europe/serbia-tightens-security-at-arms-plants-after-deadly-explosions-12e0e8f3">[WSJ]</a> <a href="https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a">[FT]</a></blockquote>
 
-<b>6. 공화당, 예산 공방서 내부 균열 노출...더 큰 싸움 예고, 민주당 우위 점할 듯</b>
-<blockquote>의회가 셧다운은 막았지만 예산을 둘러싼 논쟁 과정에서 공화당 내부의 깊은 분열이 드러났다. Economist는 앞으로 더 큰 예산 싸움이 기다리고 있으며 이 국면에서는 민주당이 유리한 고지에 설 것이라고 짚었다.
-<a href="https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans">[Economist]</a></blockquote>
+<b>6. 영국, NATO에 방위비 인정 범위 확대 요구...2035년 목표에 방산업체 투자 포함 타진</b>
+<blockquote>영국 재무부가 군수 공급업체에 대한 국가 지원 투자를 NATO의 2035년 방위비 목표에 산입할 수 있는지 검토하고 있다. 영국은 이를 위해 NATO에 방위비 정의를 넓혀달라고 로비 중이다. 재정 부담을 덜면서 동맹 내 방위비 약속을 이행하려는 포석으로 풀이된다.
+<a href="https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704">[FT]</a></blockquote>
 
-<b>7. Vance, 세계화 종언 선언...공화당 경제 정통론과 결별하는 포퓰리즘 승부수</b>
-<blockquote>JD Vance 부통령이 기업 경영진을 대상으로 한 연설에서 세계화의 종언을 선언할 예정이다. 수십 년간 이어져 온 공화당의 경제 정통 노선과 단절하겠다는 신호로 읽힌다. 포퓰리즘 색채를 한층 강화하는 행보다.
-<a href="https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3">[FT]</a></blockquote>
+<b>7. 크렘린 후원 핀테크, Tether로 100억 달러 세탁...제재 우회 통로로 스테이블코인 부상</b>
+<blockquote>FT는 크렘린의 후원을 받는 핀테크 업체가 Tether를 활용해 100억 달러를 세탁했다고 보도했다. 러시아 관련 자금 흐름에 스테이블코인이 동원된 사례가 드러난 것이다.
+<a href="https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e">[FT]</a></blockquote>
 
-<b>8. Vance, 공화당에 "포퓰리즘 외면하면 혁명" 경고...당내 노선 갈등 부각</b>
-<blockquote>Vance 부통령은 공화당이 포퓰리즘을 거부할 경우 '혁명'이 일어날 수 있다고 경고했다. 당의 향후 노선을 둘러싼 긴장이 공개적으로 드러난 발언이다.
-<a href="https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327">[WSJ]</a></blockquote>
+<b>8. 트럼프, 이스라엘 신임 총리 Eisenkot 내주 Mar-a-Lago서 맞이...첫 해외 방문으로 외교 노선 재설정</b>
+<blockquote>트럼프 대통령이 다음 주 Mar-a-Lago에서 Gadi Eisenkot 이스라엘 총리를 맞을 준비를 하고 있다. 취임 후 첫 해외 방문인 이번 일정에서 Eisenkot 총리는 이스라엘의 대외 정책 접근법을 새로 짜겠다는 구상을 내놓을 것으로 보인다.
+<a href="https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1">[WSJ]</a></blockquote>
 
-<b>9. 트럼프, 젤렌스키에 모스크바행 압박...50분 통화서 평화 협상 방해 책임 추궁</b>
-<blockquote>Trump 대통령이 Volodymyr Zelenskyy 우크라이나 대통령과 50분간 긴장 속에 통화하며 평화 노력을 가로막고 있다고 비난했다. Vladimir Putin과의 직접 협상을 위해 모스크바를 방문하라고 압박한 것으로 전해졌다. 러-우 종전 협상의 불확실성이 커졌다.
-<a href="https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722">[FT]</a></blockquote>
+<b>9. Netanyahu, 텔아비브 집회로 정권 탈환 시동...Eisenkot 연정에 첫 시험대</b>
+<blockquote>토요일 밤 텔아비브에서 Netanyahu 전 총리의 호소에 응한 우파 지지자 수천 명이 모였고, 시위는 폭력 양상을 띠었다. Netanyahu는 권력 복귀 시도가 "이제 막 시작됐다"고 밝혔다. WSJ는 이번 시위가 Eisenkot 연정을 흔들려는 Netanyahu의 행보와 맞물려 새 정부에 닥칠 도전을 예고한다고 분석했다.
+<a href="https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68">[WSJ]</a> <a href="https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff">[FT]</a></blockquote>
 
-<b>10. 트럼프, G-20서 중앙아시아 구상 공개 예정...러시아·중국 영향력 견제 노림수</b>
-<blockquote>Trump 대통령이 G-20 회의에서 중앙아시아 평화와 교역을 촉진하는 계획을 발표할 예정이다. 러시아와 중국의 영향력을 약화시키는 데 목적이 있다. 이 기사는 WSJ 오피니언 지면에 실렸다.
-<a href="https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389">[WSJ]</a></blockquote>
+<b>10. 칩 담보 AI 부채 거래 2,000억 달러 돌파...데이터센터 부채 앞지를 신종 자산군, 감가상각 리스크 노출</b>
+<blockquote>반도체를 담보로 한 AI 관련 부채 거래 규모가 2,000억 달러를 넘어섰다. FT는 이 신종 자산군이 향후 몇 년 안에 데이터센터 부채를 능가할 것으로 내다봤다. 다만 칩의 가치 하락, 즉 감가상각 위험에 대출기관이 노출될 수 있다는 점이 부담이다.
+<a href="https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7">[FT]</a></blockquote>
 
-<b>11. 베오그라드 인근 세르비아 무기공장 연쇄 폭발...사망 11명·부상 1,600명 넘어</b>
-<blockquote>베오그라드 외곽 폭발물 공장에서 잇단 폭발이 일어나 11명이 숨지고 1,600명 이상이 다쳤다. 공장 주변 주민들에게 대규모 대피령이 내려졌다. 이 공장은 우크라이나 무기 공급에 기여해 온 곳이다.
-<a href="https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f">[WSJ]</a></blockquote>
+<b>11. Exxon, 450억 달러 규모 LNG 투자 승인 임박...중동 의존 줄이는 글로벌 가스 '파워하우스' 도약 선언</b>
+<blockquote>Exxon이 모잠비크와 파푸아뉴기니의 LNG 플랜트 투자를 승인할 예정이다. 두 사업을 포함한 투자 규모는 450억 달러에 달한다. 업계 전반이 생산 거점을 중동 밖으로 분산하는 흐름 속에서 나온 결정이다.
+<a href="https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf">[FT]</a></blockquote>
 
-<b>12. 세르비아 무기공장 폭발, 사보타주 가능성 조사...베오그라드 남서부 소도시 초토화</b>
-<blockquote>세르비아 무기 공장 폭발로 11명이 숨지고 1,700명 넘게 다쳤다. 당국은 사보타주 가능성을 포함해 사고 경위를 조사하고 있다. 베오그라드 남서쪽의 작은 도시가 큰 피해를 입었다.
-<a href="https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8">[FT]</a></blockquote>
+<b>12. 유럽 은행 합종연횡, 국가 단위에 머물러...대륙 규모 확보는 아직 먼 길</b>
+<blockquote>유럽 은행들은 대륙 차원의 규모를 갖추지 못했다는 평가를 받는다. 업계 통합이 진행 중이지만 국경 안에서만 이뤄지고 있다. Economist는 은행들이 몸집을 키울 수 있을지 짚었다.
+<a href="https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up">[Economist]</a></blockquote>
 
-<b>13. 벨기에 정부 예산 위기에 붕괴...De Wever 총리 사임, 국왕 수리</b>
-<blockquote>Bart De Wever 벨기에 총리의 사임을 King Philippe가 받아들이면서 정부가 무너졌다. 예산 위기가 직접적인 배경이다. 유로존 회원국의 재정 불안과 정치 불확실성이 부각됐다.
-<a href="https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30">[FT]</a></blockquote>
-
-<b>14. Meloni, EU 탄소배출권거래제 확대 제동...이탈리아 총리 등 반대 진영 부상</b>
-<blockquote>Giorgia Meloni 이탈리아 총리가 EU 탄소배출권거래제(ETS) 확대 방안에 제동을 걸었다. 총리는 배출권 거래제 확대에 반대하는 국가 지도자 중 한 명이다. 탄소 규제 확대 논의가 난관에 부딪혔다.
-<a href="https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0">[FT]</a></blockquote>
-
-<b>15. 민족주의 연대 이면의 균열...Le Pen·Meloni, EU 핵심 현안서 정반대 입장</b>
-<blockquote>Marine Le Pen과 Giorgia Meloni는 민족주의라는 겉모습 아래 서로 공감대를 내세우지만, EU 핵심 현안에서는 정반대 입장에 서 있다는 분석이다. 유럽 극우·민족주의 진영이 하나로 묶이지 않는다는 점을 짚었다.
-<a href="https://www.ft.com/content/b8a8239e-0deb-4723-98f7-5a9ef1860a07">[FT]</a></blockquote>
-
-<b>16. 펩시코 이사회, Laguarta CEO 후임 물색...투자자 실적 압박 속 교체 검토</b>
-<blockquote>PepsiCo 이사회가 63세의 Ramon Laguarta CEO를 교체하는 방안을 검토하고 있다. 투자자들로부터 실적을 끌어올리라는 압력을 받아 온 가운데 나온 움직임이다.
-<a href="https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a">[WSJ]</a></blockquote>
-
-<b>17. 일리노이대 33억 달러 기금, 공격적 투자 도마 위...교수 문제 제기에 점검 지시</b>
-<blockquote>University of Illinois가 교수 두 명이 투자 전략에 의문을 제기하자 33억 달러 규모 기금에 대한 점검을 지시했다. 부진한 성과를 만회하려는 공격적인 베팅이 도마에 올랐다.
-<a href="https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023">[FT]</a></blockquote>
-
-<b>18. Coatue 공동 대표 퇴진...1,000억 달러 헤지펀드 조직 개편 불가피</b>
-<blockquote>Philippe Laffont이 이끄는 Coatue에서 공동 대표의 퇴진으로 운용 규모 1,000억 달러의 헤지펀드가 조직 개편에 들어갔다. 퇴진한 Peter Wallace는 Blackstone에서 30년 가까이 일한 뒤 Coatue에 합류한 인물이다.
-<a href="https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b">[FT]</a></blockquote>
+<b>13. 프랑스 대선판 흔드는 David Lisnard 돌풍...자유시장 노선으로 Marine Le Pen에 도전</b>
+<blockquote>칸 시장 David Lisnard가 리옹 집회에서 스스로를 '상식'의 목소리로 내세우며 Marine Le Pen과 맞서는 자유시장주의 급진파로 부상했다. Economist는 이른바 'Lisnardmania'가 프랑스 중도 진영에 오랜만에 활기를 불어넣으며 대선 구도를 뒤흔들고 있다고 전했다.
+<a href="https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race">[Economist]</a> <a href="https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
