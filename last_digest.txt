@@ -4,57 +4,113 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 트럼프 주최 마이애미 G20 정상회의 개막...화려한 무대에 낮은 기대감</b>
-<blockquote>플로리다 마이애미에서 G20 정상회의가 막을 올렸다. FT는 화려한 행사 분위기와 달리 뚜렷한 성과에 대한 기대는 낮다고 전했다. 회의 기간 중 Lutnick이 Nvidia 관련 사안으로 추궁받을 것으로 예상돼 칩 수출 문제가 쟁점으로 떠올랐다.
-<a href="https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e">[FT]</a> <a href="https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82">[FT]</a></blockquote>
+<b>1. 미 증시 하락 마감...AI 트레이드 우려에 Fed 매파 선회 부담</b>
+<blockquote>미국 증시가 AI 관련 투자 우려가 이어지고 통화정책 당국이 매파적으로 돌아선 영향에 대체로 내림세로 마감했다. 기술주가 하락을 주도했다.
+<a href="https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa">[WSJ]</a></blockquote>
 
-<b>2. 미중 AI 대화 교착...시진핑·트럼프 마이애미 회담 앞두고 칩 규제가 걸림돌</b>
-<blockquote>시진핑 국가주석과 트럼프 대통령의 마이애미 회동을 앞두고 미중 AI 대화가 멈춰 섰다. 미국의 칩 접근 제한 규정과 Nvidia 관련 스캔들이 협상을 복잡하게 만드는 요인으로 꼽힌다. 정상회담에서 이 문제를 어떻게 다룰지가 관건이다.
-<a href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06">[FT]</a></blockquote>
+<b>2. 월가 '산타 랠리' 힘 잃어...연말 마지막 풀 거래주 초반 상승분 반납</b>
+<blockquote>2026년 마지막 풀 거래주 첫날 뉴욕 증시는 장 초반 오름세를 모두 반납하고 하락세로 돌아섰다. 연말 랠리 기대가 약해졌다.
+<a href="https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070">[FT]</a></blockquote>
 
-<b>3. 미국, 중국 여행경보 격상 카드로 수감자 석방 압박...G20 미중 회동 앞두고 협상력 높이기</b>
-<blockquote>미국이 억류된 자국민 석방을 얻어내기 위해 중국에 대한 여행경보를 높일 수 있다고 경고했다. 이번 주 플로리다 G20에서 트럼프 대통령과 시진핑 주석이 만나기 전에 나온 움직임이다. 정상회담을 앞두고 미국이 외교적 압박 수위를 끌어올린 셈이다.
-<a href="https://www.wsj.com/politics/national-security/china-prisoner-release-us-travel-alert-58c10916">[WSJ]</a></blockquote>
+<b>3. 미 국채 2·10년물 금리차 2년래 최저...추가 Fed 인상 전망에 성장 둔화 우려</b>
+<blockquote>끈질긴 인플레이션 탓에 Fed의 추가 금리 인상이 예상되면서, 투자자들이 성장에 미칠 충격을 걱정하고 있다. 국채 금리는 소폭 하락했고 2·10년물 스프레드는 2년 만의 최저 수준으로 좁혀졌다.
+<a href="https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f">[WSJ]</a></blockquote>
 
-<b>4. Burnham 英 총리·von der Leyen, 푸틴 G20 화상연설 보이콧 안 한다...자리 지키며 침공 규탄</b>
-<blockquote>Burnham 영국 총리와 von der Leyen 유럽집행위원장은 푸틴 대통령이 참여하는 G20 화상 연결 세션에 불참하지 않기로 했다. 두 사람은 회의장에 남아 러시아의 우크라이나 전면 침공을 직접 비판하겠다는 방침이다.
-<a href="https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e">[FT]</a></blockquote>
+<b>4. 금 선물 3거래일 연속 하락...Fed 금리 인상 · 달러 강세 이중 부담</b>
+<blockquote>Fed가 기준금리를 올리고 추가 인상 가능성까지 시사한 이후 금 선물이 사흘째 내렸다. 달러 강세도 하락 압력으로 작용했다.
+<a href="https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1">[WSJ]</a></blockquote>
 
-<b>5. 세르비아 무기공장 연쇄 폭발...유럽 탄약 공급망 차질 우려, 사보타주 가능성도 배제 못 해</b>
-<blockquote>베오그라드 외곽 폭발물 공장에서 폭발이 이어져 13명이 숨지고 1,700명 넘게 다쳤다. 이 공장은 우크라이나 무기 조달에도 기여해온 곳으로, 주변 지역에서는 대규모 대피가 이뤄졌다. 당국은 사보타주 가능성을 배제하지 않은 채 원인을 조사하며 군·방산 시설 경비를 강화했다.
-<a href="https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f">[WSJ]</a> <a href="https://www.wsj.com/world/europe/serbia-tightens-security-at-arms-plants-after-deadly-explosions-12e0e8f3">[WSJ]</a> <a href="https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a">[FT]</a></blockquote>
+<b>5. 국제유가 보합권...공급과잉 우려와 걸프 리스크 팽팽</b>
+<blockquote>유가 선물은 지난주 8월 이후 최저 수준까지 떨어졌다가 이날 거의 변동 없이 마감했다. 시장은 공급과잉 가능성과 중동 에너지 인프라·해상 운송에 대한 위협 확대를 함께 저울질하고 있다.
+<a href="https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10">[WSJ]</a></blockquote>
 
-<b>6. 영국, NATO에 방위비 인정 범위 확대 요구...2035년 목표에 방산업체 투자 포함 타진</b>
-<blockquote>영국 재무부가 군수 공급업체에 대한 국가 지원 투자를 NATO의 2035년 방위비 목표에 산입할 수 있는지 검토하고 있다. 영국은 이를 위해 NATO에 방위비 정의를 넓혀달라고 로비 중이다. 재정 부담을 덜면서 동맹 내 방위비 약속을 이행하려는 포석으로 풀이된다.
-<a href="https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704">[FT]</a></blockquote>
+<b>6. Lisa Cook 해임 심리, 백악관서 개최...당사자는 공정성 문제 들어 불참</b>
+<blockquote>트럼프 대통령의 Fed 이사 Lisa Cook 해임 시도가 백악관으로 무대를 옮겼다. 대통령이 임명한 인사들로 꾸려진 위원회가 해임 사유를 따지는 청문회를 열었다. Cook 이사는 공정성에 의문을 제기하며 참석하지 않았고, 행정부는 불참과 무관하게 청문회를 진행하겠다고 밝혔다.
+<a href="https://www.wsj.com/politics/policy/lisa-cook-fed-white-house-trump-hearing-797b262b">[WSJ]</a></blockquote>
 
-<b>7. 크렘린 후원 핀테크, Tether로 100억 달러 세탁...제재 우회 통로로 스테이블코인 부상</b>
-<blockquote>FT는 크렘린의 후원을 받는 핀테크 업체가 Tether를 활용해 100억 달러를 세탁했다고 보도했다. 러시아 관련 자금 흐름에 스테이블코인이 동원된 사례가 드러난 것이다.
-<a href="https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e">[FT]</a></blockquote>
+<b>7. 영국 10년물 금리 5% 아래로...유가 하락에 길트 강세</b>
+<blockquote>에너지 가격 하락과 부진한 경제지표가 겹치면서 트레이더들이 영국 중앙은행의 금리 인상 베팅을 줄였다. 영국 국채 10년물 금리는 5% 밑으로 내려갔다.
+<a href="https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13">[FT]</a></blockquote>
 
-<b>8. 트럼프, 이스라엘 신임 총리 Eisenkot 내주 Mar-a-Lago서 맞이...첫 해외 방문으로 외교 노선 재설정</b>
-<blockquote>트럼프 대통령이 다음 주 Mar-a-Lago에서 Gadi Eisenkot 이스라엘 총리를 맞을 준비를 하고 있다. 취임 후 첫 해외 방문인 이번 일정에서 Eisenkot 총리는 이스라엘의 대외 정책 접근법을 새로 짜겠다는 구상을 내놓을 것으로 보인다.
-<a href="https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1">[WSJ]</a></blockquote>
+<b>8. 캐나다 11월 CPI 2.4%...휘발유 가격 하락에 물가 둔화</b>
+<blockquote>지난달 휘발유 가격이 내리면서 캐나다 인플레이션율이 2.4%로 낮아졌다. 높아진 비용이 가계로 전가되는 조짐은 거의 나타나지 않았다.
+<a href="https://www.wsj.com/economy/central-banking/canada-inflation-cools-to-2-4-in-november-6a99997c">[WSJ]</a></blockquote>
 
-<b>9. Netanyahu, 텔아비브 집회로 정권 탈환 시동...Eisenkot 연정에 첫 시험대</b>
-<blockquote>토요일 밤 텔아비브에서 Netanyahu 전 총리의 호소에 응한 우파 지지자 수천 명이 모였고, 시위는 폭력 양상을 띠었다. Netanyahu는 권력 복귀 시도가 "이제 막 시작됐다"고 밝혔다. WSJ는 이번 시위가 Eisenkot 연정을 흔들려는 Netanyahu의 행보와 맞물려 새 정부에 닥칠 도전을 예고한다고 분석했다.
-<a href="https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68">[WSJ]</a> <a href="https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff">[FT]</a></blockquote>
+<b>9. Ifo, 독일 성장률 전망 하향...이란 전쟁발 고물가가 발목</b>
+<blockquote>Ifo 연구소가 분기 보고서에서 독일 경제가 기존 예상보다 더디게 성장할 것으로 내다봤다. 이란 전쟁에서 비롯된 높은 인플레이션이 성장을 짓누른다는 진단이다.
+<a href="https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c">[WSJ]</a></blockquote>
 
-<b>10. 칩 담보 AI 부채 거래 2,000억 달러 돌파...데이터센터 부채 앞지를 신종 자산군, 감가상각 리스크 노출</b>
-<blockquote>반도체를 담보로 한 AI 관련 부채 거래 규모가 2,000억 달러를 넘어섰다. FT는 이 신종 자산군이 향후 몇 년 안에 데이터센터 부채를 능가할 것으로 내다봤다. 다만 칩의 가치 하락, 즉 감가상각 위험에 대출기관이 노출될 수 있다는 점이 부담이다.
+<b>10. 사우디 11월 원유 생산 12% 가까이 급감...걸프 선박 공격·후티 타격 확대</b>
+<blockquote>페르시아만에서 선박을 겨냥한 공격이 격화하고 예멘 후티 반군의 공습까지 이어지면서 사우디 원유 생산량이 지난달 12% 가까이 줄었다. 수출길이 위협받고 있다.
+<a href="https://www.wsj.com/business/energy-oil/saudi-crude-output-falls-in-november-amid-escalating-attacks-451f865e">[WSJ]</a></blockquote>
+
+<b>11. OPEC "중동 주요 산유국 생산, 전쟁 이전 수준 회복"...선박 공격 지속에도 증산</b>
+<blockquote>OPEC에 따르면 사우디, UAE, 이라크가 해상 운송을 겨냥한 공격이 계속되는 가운데에서도 원유 생산을 늘렸다. 이들 3국의 생산량은 전쟁 이전 수준으로 돌아왔다.
+<a href="https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1">[FT]</a></blockquote>
+
+<b>12. 후티 위협에 흔들리는 사우디...Muhammad Bin Salman 가시권 밖, 대응책도 안 보여</b>
+<blockquote>Economist는 사우디아라비아가 후티 반군의 위협에 직면해 있지만 이를 제압할 구체적 계획이 없다고 짚었다. Muhammad Bin Salman이 공개 석상에서 보이지 않는 점도 조명했다.
+<a href="https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-nowhere-to-be-seen">[Economist]</a></blockquote>
+
+<b>13. G20서 Putin 강경 발언 논란...트럼프 마이애미 정상회의 압도</b>
+<blockquote>Vladimir Putin 러시아 대통령이 G20에 모습을 드러내 강경한 발언을 쏟아냈고, 유럽 정상들이 이를 비판했다. 정작 트럼프 대통령이 주최한 마이애미 회의의 의제는 뒷전으로 밀렸다.
+<a href="https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c">[FT]</a></blockquote>
+
+<b>14. 유럽 정상 vs Putin, G20서 설전...Sanae Takaichi 식품 소비세 감세 강행</b>
+<blockquote>FirstFT는 G20에서 유럽 정상들과 Putin이 서로 날 선 공방을 주고받았다고 전했다. 일본 Sanae Takaichi 총리가 식품 세금 인하를 관철시켰고, Nvidia의 중국 내 핵심 파트너가 칩 구매용 금융 지원을 줄였다는 소식도 함께 다뤘다.
+<a href="https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088">[FT]</a></blockquote>
+
+<b>15. 트럼프 "미국·튀르키예, F-35 거래 합의"...Putin은 제재·키이우 지도부 정조준</b>
+<blockquote>트럼프 대통령이 튀르키예와 F-35 전투기를 둘러싼 합의에 도달했다고 밝혔다. 같은 자리에서 여러 정상이 러시아의 우크라이나 침공을 규탄했고, Putin은 대러 제재와 키이우 지도부를 겨냥한 발언으로 맞섰다.
+<a href="https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08">[FT]</a></blockquote>
+
+<b>16. 미국, 중국 수감자 석방 압박 위해 여행경보 격상 경고...트럼프, 이스라엘 신임 총리 마러라고 초청 예정</b>
+<blockquote>미국이 수감자 석방을 얻어내려고 중국에 대한 여행경보 수위를 올릴 수 있다고 압박하고 나섰다. 트럼프 대통령은 이스라엘 신임 총리를 마러라고로 초청할 계획이다. Putin은 G20 정상회의에 화상으로 참여했다.
+<a href="https://www.wsj.com/politics/putin-to-dial-in-to-g-20-as-trumps-foreign-policy-faces-a-huge-test-0280cbdc">[WSJ]</a></blockquote>
+
+<b>17. 영국, 러시아의 에너지 부문 사이버공격 공개 비난...유럽 내 대러 긴장 한층 고조</b>
+<blockquote>영국이 러시아의 자국 에너지 부문 대상 사이버공격을 공개적으로 지목했다. 우크라이나 전쟁이 길어지면서 러시아의 공세가 갈수록 공격적으로 변하고 있고, 영국은 이를 비판한 유럽 국가 중 가장 최근 사례가 됐다.
+<a href="https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0">[WSJ]</a></blockquote>
+
+<b>18. 이스라엘 Eisenkot 신정부, Netanyahu와 선 긋기 속도...대외 위상 회복 시동</b>
+<blockquote>Gadi Eisenkot 총리가 이끄는 새 정부가 Netanyahu의 극우 행정부 시절 훼손된 국제적 입지와 내부 분열을 수습하기 위해 서두르고 있다. 정책 기조를 빠르게 바꾸는 모습이다.
+<a href="https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c">[WSJ]</a></blockquote>
+
+<b>19. EU, 세르비아 무기공장 폭발에 '테러' 수사 촉구...유럽 방위산업 공급 차질</b>
+<blockquote>베오그라드 남서쪽 Prva Iskra 폭발물 공장이 파괴되면서 유럽 방위산업이 쓸 수 있는 물량이 줄었다. EU는 이번 사건을 테러 혐의로 수사해야 한다고 요구했다.
+<a href="https://www.ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0">[FT]</a></blockquote>
+
+<b>20. 美 의회 중국 반도체 규제 입법 추진...네덜란드 "우리 이익까지 침해" 반발</b>
+<blockquote>미 의회가 중국 반도체 제조사를 약화시키려는 새 법안을 추진 중이다. 유럽과 아시아 공급업체도 직접 타격을 입을 수 있어 네덜란드가 불만을 터뜨리고 있다.
+<a href="https://www.wsj.com/tech/the-dutch-are-mad-at-the-u-s-for-policing-their-china-chip-interests-b420e4e3">[WSJ]</a></blockquote>
+
+<b>21. Burnham, EU·영국 전력시장 연계 추진...EU "등록금 협상 타결이 전제"</b>
+<blockquote>Burnham 영국 총리가 EU와의 협력 강화를 위한 다음 우선 과제로 양측 전력시장 연계를 제시했다. 브뤼셀은 등록금 협상 타결이 먼저 이뤄져야 진전이 가능하다고 선을 그었다.
+<a href="https://www.ft.com/content/929aca67-5a53-4a4e-bc45-3dff216b0421">[FT]</a></blockquote>
+
+<b>22. Oracle, 클라우드 매출 급증·텍사스 데이터센터 완공...2030 회계연도 투자 자금 확보</b>
+<blockquote>Oracle은 2030 회계연도까지의 투자 계획에 필요한 자금을 이미 모두 마련했고 추가 자본 조달은 필요 없다고 밝혔다. 클라우드 부문의 가파른 성장세와 텍사스 데이터센터 완공 소식도 함께 전했다.
+<a href="https://www.wsj.com/business/earnings/oracle-reports-surging-cloud-growth-completes-texas-data-center-87684998">[WSJ]</a></blockquote>
+
+<b>23. Oracle, OpenAI용 대형 데이터센터 조기 완공...분기 매출 예상 상회</b>
+<blockquote>Oracle은 OpenAI 전용 대형 데이터센터를 예정보다 일찍 완공했다고 밝혔다. 이번 분기 매출은 시장 예상치를 웃돌았다.
+<a href="https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d">[FT]</a></blockquote>
+
+<b>24. AI 칩 담보 부채 거래 2000억 달러 돌파...데이터센터 부채 규모 넘어설 신자산군</b>
+<blockquote>AI 칩을 담보로 한 대출 거래가 2000억 달러를 넘어섰다. 앞으로 데이터센터 부채를 앞지를 새로운 자산군으로 커질 것으로 보이지만, 칩의 감가상각 위험이 대출 기관에는 부담이다.
 <a href="https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7">[FT]</a></blockquote>
 
-<b>11. Exxon, 450억 달러 규모 LNG 투자 승인 임박...중동 의존 줄이는 글로벌 가스 '파워하우스' 도약 선언</b>
-<blockquote>Exxon이 모잠비크와 파푸아뉴기니의 LNG 플랜트 투자를 승인할 예정이다. 두 사업을 포함한 투자 규모는 450억 달러에 달한다. 업계 전반이 생산 거점을 중동 밖으로 분산하는 흐름 속에서 나온 결정이다.
-<a href="https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf">[FT]</a></blockquote>
+<b>25. 월가, Anthropic 커버리지 개시...50곳 중 46곳 '매수' 의견</b>
+<blockquote>조용기간이 끝나면서 50개 금융사·리서치 기관 가운데 46곳이 매수 의견으로 분석을 시작했다.
+<a href="https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491">[FT]</a></blockquote>
 
-<b>12. 유럽 은행 합종연횡, 국가 단위에 머물러...대륙 규모 확보는 아직 먼 길</b>
-<blockquote>유럽 은행들은 대륙 차원의 규모를 갖추지 못했다는 평가를 받는다. 업계 통합이 진행 중이지만 국경 안에서만 이뤄지고 있다. Economist는 은행들이 몸집을 키울 수 있을지 짚었다.
-<a href="https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up">[Economist]</a></blockquote>
+<b>26. Stellantis, 북미 9개 공장 가동 중단...재고 조정에 나선다</b>
+<blockquote>크라이슬러·지프·마세라티 제조사인 Stellantis가 재고를 줄이고 효율을 끌어올리기 위해 북미 공장 9곳의 가동을 멈추기로 했다.
+<a href="https://www.wsj.com/business/stellantis-will-idle-nine-plants-to-realign-north-american-inventory-b55e2b1a">[WSJ]</a></blockquote>
 
-<b>13. 프랑스 대선판 흔드는 David Lisnard 돌풍...자유시장 노선으로 Marine Le Pen에 도전</b>
-<blockquote>칸 시장 David Lisnard가 리옹 집회에서 스스로를 '상식'의 목소리로 내세우며 Marine Le Pen과 맞서는 자유시장주의 급진파로 부상했다. Economist는 이른바 'Lisnardmania'가 프랑스 중도 진영에 오랜만에 활기를 불어넣으며 대선 구도를 뒤흔들고 있다고 전했다.
-<a href="https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race">[Economist]</a> <a href="https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305">[FT]</a></blockquote>
+<b>27. 대형 M&A 열기, 2027년에도 식지 않을 듯...딜 시장 낙관론 지속</b>
+<blockquote>올해 대형 M&A 흐름이 2027년에도 이어질 것이라는 관측이 나왔다. 월가의 투자자 Carl Icahn이 무너져 가는 자신의 제국을 지키려 분투하고 있다는 내용도 함께 다뤘다.
+<a href="https://www.wsj.com/cfo-journal/this-years-wave-of-big-m-a-shows-no-signs-of-slowing-in-2027-980d4e08">[WSJ]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
