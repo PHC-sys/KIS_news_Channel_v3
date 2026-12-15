@@ -4,113 +4,93 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 미 증시 하락 마감...AI 트레이드 우려에 Fed 매파 선회 부담</b>
-<blockquote>미국 증시가 AI 관련 투자 우려가 이어지고 통화정책 당국이 매파적으로 돌아선 영향에 대체로 내림세로 마감했다. 기술주가 하락을 주도했다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa">[WSJ]</a></blockquote>
+<b>1. NY Fed John Williams "내년 추가 긴축 적절할 듯"...인플레 추세 아직 목표 방향 아냐</b>
+<blockquote>John Williams 뉴욕 연은 총재는 최근 지표를 보면 인플레이션의 기저 흐름이 아직 원하는 방향으로 움직이지 않고 있다고 진단했다. 이에 따라 내년에 추가 긴축이 적절해질 가능성이 높다고 밝혔다.
+<a href="https://www.wsj.com/economy/central-banking/new-york-feds-williams-further-tightening-will-likely-be-appropriate-next-year-bcf4577a">[WSJ]</a></blockquote>
 
-<b>2. 월가 '산타 랠리' 힘 잃어...연말 마지막 풀 거래주 초반 상승분 반납</b>
-<blockquote>2026년 마지막 풀 거래주 첫날 뉴욕 증시는 장 초반 오름세를 모두 반납하고 하락세로 돌아섰다. 연말 랠리 기대가 약해졌다.
-<a href="https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070">[FT]</a></blockquote>
+<b>2. Bank of Canada 총재 "연료비 하락으로 물가 위험 줄었다"...11월 CPI 환영</b>
+<blockquote>Tiff Macklem 총재는 11월 소비자물가지수(CPI) 보고서를 반가운 소식이라고 평가했다. 연료 가격이 내려가면서 인플레이션 위험이 낮아졌다는 설명이다.
+<a href="https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820">[WSJ]</a></blockquote>
 
-<b>3. 미 국채 2·10년물 금리차 2년래 최저...추가 Fed 인상 전망에 성장 둔화 우려</b>
-<blockquote>끈질긴 인플레이션 탓에 Fed의 추가 금리 인상이 예상되면서, 투자자들이 성장에 미칠 충격을 걱정하고 있다. 국채 금리는 소폭 하락했고 2·10년물 스프레드는 2년 만의 최저 수준으로 좁혀졌다.
-<a href="https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f">[WSJ]</a></blockquote>
+<b>3. Dow·Nasdaq, 연초 이후 상승분 반납...AI·인플레 불안에 Fed 우려까지</b>
+<blockquote>뉴욕증시가 하락 마감하면서 Dow와 Nasdaq이 올해 쌓은 상승분을 모두 내줬다. 투자자들이 연말을 앞두고 인공지능(AI)과 인플레이션을 둘러싼 불안감을 떨치지 못한 모습이다. Dow는 Fed 관련 우려까지 겹치며 2026년 수익률이 마이너스로 돌아섰다.
+<a href="https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8">[WSJ]</a> <a href="https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0">[WSJ]</a></blockquote>
 
-<b>4. 금 선물 3거래일 연속 하락...Fed 금리 인상 · 달러 강세 이중 부담</b>
-<blockquote>Fed가 기준금리를 올리고 추가 인상 가능성까지 시사한 이후 금 선물이 사흘째 내렸다. 달러 강세도 하락 압력으로 작용했다.
-<a href="https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1">[WSJ]</a></blockquote>
+<b>4. Oracle 호실적에도 증시 반등 불발...부채 증가가 AI 투자 부담 부각</b>
+<blockquote>Oracle의 강력한 실적 발표에도 시장 전반의 분위기는 살아나지 못했고, 미 증시는 하락 마감했다. Oracle의 부채가 늘고 있다는 점이 함께 거론되면서 AI 투자 경쟁의 부담이 다시 주목받고 있다. OpenAI는 새 모델을 공개했다.
+<a href="https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6">[WSJ]</a> <a href="https://www.wsj.com/tech/ai/the-ai-spending-spree-is-biting-back-2198dbbd">[WSJ]</a></blockquote>
 
-<b>5. 국제유가 보합권...공급과잉 우려와 걸프 리스크 팽팽</b>
-<blockquote>유가 선물은 지난주 8월 이후 최저 수준까지 떨어졌다가 이날 거의 변동 없이 마감했다. 시장은 공급과잉 가능성과 중동 에너지 인프라·해상 운송에 대한 위협 확대를 함께 저울질하고 있다.
-<a href="https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10">[WSJ]</a></blockquote>
+<b>5. 미 은행주 8월 고점 대비 22% 급락...고금리·사이버 리스크에 '골디락스' 흔들</b>
+<blockquote>미국 대형 은행주를 대표하는 벤치마크 지수가 8월 고점 이후 22% 하락했다. 차입 비용 상승이 경기를 식힐 수 있다는 우려가 커진 데다, 고금리와 사이버 리스크가 이른바 '골디락스' 국면을 위협하고 있다는 분석이다.
+<a href="https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e">[FT]</a></blockquote>
 
-<b>6. Lisa Cook 해임 심리, 백악관서 개최...당사자는 공정성 문제 들어 불참</b>
-<blockquote>트럼프 대통령의 Fed 이사 Lisa Cook 해임 시도가 백악관으로 무대를 옮겼다. 대통령이 임명한 인사들로 꾸려진 위원회가 해임 사유를 따지는 청문회를 열었다. Cook 이사는 공정성에 의문을 제기하며 참석하지 않았고, 행정부는 불참과 무관하게 청문회를 진행하겠다고 밝혔다.
-<a href="https://www.wsj.com/politics/policy/lisa-cook-fed-white-house-trump-hearing-797b262b">[WSJ]</a></blockquote>
+<b>6. 유가 이틀째 하락...2027년 공급과잉 전망이 호르무즈 리스크 압도</b>
+<blockquote>국제유가 선물이 내림세를 이어갔다. 시장은 내년 글로벌 공급과잉을 예상하며 중동 확전 가능성에는 낮은 확률을 부여하고 있다. 중동에서 선박과 에너지 인프라에 대한 공격이 확산될 수 있다는 우려도 하락세를 막지는 못했다.
+<a href="https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d">[WSJ]</a> <a href="https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28">[WSJ]</a></blockquote>
 
-<b>7. 영국 10년물 금리 5% 아래로...유가 하락에 길트 강세</b>
-<blockquote>에너지 가격 하락과 부진한 경제지표가 겹치면서 트레이더들이 영국 중앙은행의 금리 인상 베팅을 줄였다. 영국 국채 10년물 금리는 5% 밑으로 내려갔다.
-<a href="https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13">[FT]</a></blockquote>
+<b>7. 미국 천연가스 선물 3거래일 연속 하락...월말 온화한 날씨 예보</b>
+<blockquote>미국 천연가스 선물이 3거래일째 약세를 이어갔다. 이달 말로 갈수록 날씨가 포근해질 것이라는 예보가 나온 영향이다.
+<a href="https://www.wsj.com/finance/commodities-futures/european-gas-prices-down-10-on-week-amid-ample-lng-supplies-096f30cd">[WSJ]</a></blockquote>
 
-<b>8. 캐나다 11월 CPI 2.4%...휘발유 가격 하락에 물가 둔화</b>
-<blockquote>지난달 휘발유 가격이 내리면서 캐나다 인플레이션율이 2.4%로 낮아졌다. 높아진 비용이 가계로 전가되는 조짐은 거의 나타나지 않았다.
-<a href="https://www.wsj.com/economy/central-banking/canada-inflation-cools-to-2-4-in-november-6a99997c">[WSJ]</a></blockquote>
+<b>8. BP, 조정 부채비율 목표 달성 시 자사주 매입 재개...석유 생산은 축소</b>
+<blockquote>BP는 조정 부채비율(gearing)이 목표 범위인 15~25%에 들어오면 연간 최소 $20억 규모의 자사주 매입을 재개하겠다고 밝혔다. O'Neill CEO는 전략 개편의 일환으로 석유 생산량을 줄여 투자자 신뢰를 회복하겠다는 구상을 내놨다.
+<a href="https://www.wsj.com/business/energy-oil/bp-to-cut-costs-boost-shareholder-returns-under-updated-strategy-07cce471">[WSJ]</a> <a href="https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d">[FT]</a></blockquote>
 
-<b>9. Ifo, 독일 성장률 전망 하향...이란 전쟁발 고물가가 발목</b>
-<blockquote>Ifo 연구소가 분기 보고서에서 독일 경제가 기존 예상보다 더디게 성장할 것으로 내다봤다. 이란 전쟁에서 비롯된 높은 인플레이션이 성장을 짓누른다는 진단이다.
-<a href="https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c">[WSJ]</a></blockquote>
+<b>9. 트럼프 정부 나포 유조선, 관리 비용 천문학적...'붙잡는 것은 쉬운 일'</b>
+<blockquote>Economist는 트럼프 행정부가 압류한 유조선을 유지·관리하는 데 터무니없이 많은 비용이 든다고 짚었다. 선박을 나포하는 일은 오히려 가장 쉬운 부분이었다는 지적이다.
+<a href="https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly">[Economist]</a></blockquote>
 
-<b>10. 사우디 11월 원유 생산 12% 가까이 급감...걸프 선박 공격·후티 타격 확대</b>
-<blockquote>페르시아만에서 선박을 겨냥한 공격이 격화하고 예멘 후티 반군의 공습까지 이어지면서 사우디 원유 생산량이 지난달 12% 가까이 줄었다. 수출길이 위협받고 있다.
-<a href="https://www.wsj.com/business/energy-oil/saudi-crude-output-falls-in-november-amid-escalating-attacks-451f865e">[WSJ]</a></blockquote>
+<b>10. Mercuria, 호르무즈 손실 소송서 패소...Baltic Exchange 상대 청구 기각</b>
+<blockquote>영국 High Court 판사가 원자재 트레이딩 하우스 Mercuria가 '해운업계의 다우존스'로 불리는 Baltic Exchange를 상대로 낸 소송을 기각했다. 호르무즈 해협 관련 손실 책임을 묻는 소송이다. 다만 판사는 항소할 여지가 '현실적으로 따져볼 만하다'고 밝혔다.
+<a href="https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45">[FT]</a></blockquote>
 
-<b>11. OPEC "중동 주요 산유국 생산, 전쟁 이전 수준 회복"...선박 공격 지속에도 증산</b>
-<blockquote>OPEC에 따르면 사우디, UAE, 이라크가 해상 운송을 겨냥한 공격이 계속되는 가운데에서도 원유 생산을 늘렸다. 이들 3국의 생산량은 전쟁 이전 수준으로 돌아왔다.
-<a href="https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1">[FT]</a></blockquote>
+<b>11. 트럼프·시진핑, G20서 올해 네 번째 회동...화려한 의전 뒤 실질 성과는 빈약</b>
+<blockquote>트럼프 대통령과 시진핑 주석이 G20 정상회의를 마무리하며 올해 네 번째 만남을 가졌다. 12개월 사이 네 차례 회담은 전례 없는 일이지만, FT는 의전은 화려했으나 실질 내용은 부족했고 미중 간 깊은 긴장은 그대로라고 평가했다.
+<a href="https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972">[FT]</a> <a href="https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079">[FT]</a></blockquote>
 
-<b>12. 후티 위협에 흔들리는 사우디...Muhammad Bin Salman 가시권 밖, 대응책도 안 보여</b>
-<blockquote>Economist는 사우디아라비아가 후티 반군의 위협에 직면해 있지만 이를 제압할 구체적 계획이 없다고 짚었다. Muhammad Bin Salman이 공개 석상에서 보이지 않는 점도 조명했다.
-<a href="https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-nowhere-to-be-seen">[Economist]</a></blockquote>
+<b>12. 트럼프, G20 기자회견서 AI '일부 규제' 도입 가능성 언급</b>
+<blockquote>트럼프 대통령은 G20 정상회의 폐막 기자회견에서 인공지능 산업에 '어느 정도의 규제'를 도입할 용의가 있다는 신호를 보냈다.
+<a href="https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af">[FT]</a></blockquote>
 
-<b>13. G20서 Putin 강경 발언 논란...트럼프 마이애미 정상회의 압도</b>
-<blockquote>Vladimir Putin 러시아 대통령이 G20에 모습을 드러내 강경한 발언을 쏟아냈고, 유럽 정상들이 이를 비판했다. 정작 트럼프 대통령이 주최한 마이애미 회의의 의제는 뒷전으로 밀렸다.
-<a href="https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c">[FT]</a></blockquote>
+<b>13. 트럼프 정부 핵심 인사들, G20 칵테일 파티서 Lavrov와 환담...유럽은 외면</b>
+<blockquote>JD Vance 부통령, Rubio 국무장관, Elon Musk, Witkoff 등이 러시아 외무장관 Lavrov와 칵테일 파티에서 화기애애하게 대화를 나눈 장면이 G20의 화제가 됐다. 유럽 정상들이 Lavrov를 기피해온 것과 대조를 이룬다.
+<a href="https://www.wsj.com/politics/policy/top-trump-officials-schmoozing-with-lavrov-is-the-g-20s-viral-moment-3a870833">[WSJ]</a></blockquote>
 
-<b>14. 유럽 정상 vs Putin, G20서 설전...Sanae Takaichi 식품 소비세 감세 강행</b>
-<blockquote>FirstFT는 G20에서 유럽 정상들과 Putin이 서로 날 선 공방을 주고받았다고 전했다. 일본 Sanae Takaichi 총리가 식품 세금 인하를 관철시켰고, Nvidia의 중국 내 핵심 파트너가 칩 구매용 금융 지원을 줄였다는 소식도 함께 다뤘다.
-<a href="https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088">[FT]</a></blockquote>
+<b>14. IMF, 우크라이나에 $16억 신규 대출 승인 추진...국제사회 지원 약속 확보</b>
+<blockquote>IMF가 우크라이나의 국제 파트너들로부터 충분한 지원 약속을 확보해 신규 대출 $16억 집행 절차를 밟게 됐다. 이번 승인으로 키이우에 대한 자금 지원이 이어질 수 있게 됐다.
+<a href="https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6">[FT]</a></blockquote>
 
-<b>15. 트럼프 "미국·튀르키예, F-35 거래 합의"...Putin은 제재·키이우 지도부 정조준</b>
-<blockquote>트럼프 대통령이 튀르키예와 F-35 전투기를 둘러싼 합의에 도달했다고 밝혔다. 같은 자리에서 여러 정상이 러시아의 우크라이나 침공을 규탄했고, Putin은 대러 제재와 키이우 지도부를 겨냥한 발언으로 맞섰다.
-<a href="https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08">[FT]</a></blockquote>
+<b>15. 캐나다·멕시코·브라질 정상, 美 의존 줄이기 모색...트럼프 안방서 경제·안보 협력 논의</b>
+<blockquote>무역 등 여러 사안에서 미국과 갈등을 빚어온 세 나라 정상이 경제·안보 관계를 한층 심화하는 방안을 탐색하기로 했다. 트럼프 대통령의 홈그라운드에서 미국 의존도를 낮추겠다는 뜻을 분명히 한 셈이다.
+<a href="https://www.wsj.com/world/americas/on-trumps-own-turf-canada-mexico-and-brazil-seek-to-reduce-reliance-on-u-s-f4d805a4">[WSJ]</a></blockquote>
 
-<b>16. 미국, 중국 수감자 석방 압박 위해 여행경보 격상 경고...트럼프, 이스라엘 신임 총리 마러라고 초청 예정</b>
-<blockquote>미국이 수감자 석방을 얻어내려고 중국에 대한 여행경보 수위를 올릴 수 있다고 압박하고 나섰다. 트럼프 대통령은 이스라엘 신임 총리를 마러라고로 초청할 계획이다. Putin은 G20 정상회의에 화상으로 참여했다.
-<a href="https://www.wsj.com/politics/putin-to-dial-in-to-g-20-as-trumps-foreign-policy-faces-a-huge-test-0280cbdc">[WSJ]</a></blockquote>
+<b>16. 베네수엘라, 정치범 사면 단행...미국 압박 속 권위주의 완화 신호</b>
+<blockquote>베네수엘라가 활동가와 전직 군 장교들을 석방했다. 미국의 압박 아래 권위주의적 조치를 완화하는 움직임이 이어지는 가운데 나온 최근 사례다. 현지에서는 민주주의로 가는 문이 열릴 수 있다는 기대가 나온다.
+<a href="https://www.wsj.com/world/americas/venezuelans-sense-a-democratic-opening-with-political-prisoner-amnesty-dd303cd6">[WSJ]</a></blockquote>
 
-<b>17. 영국, 러시아의 에너지 부문 사이버공격 공개 비난...유럽 내 대러 긴장 한층 고조</b>
-<blockquote>영국이 러시아의 자국 에너지 부문 대상 사이버공격을 공개적으로 지목했다. 우크라이나 전쟁이 길어지면서 러시아의 공세가 갈수록 공격적으로 변하고 있고, 영국은 이를 비판한 유럽 국가 중 가장 최근 사례가 됐다.
-<a href="https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0">[WSJ]</a></blockquote>
+<b>17. 중국 경제, 첨단기술 성과에도 2027년 고전...무역전쟁·고용 부진 겹쳐</b>
+<blockquote>Economist는 중국이 하이테크 분야에서 성과를 내고 있음에도 2027년 경제가 어려움을 겪을 것으로 내다봤다. 무역전쟁과 고용 부진이 맞물리며 비관적 분위기를 키우고 있다는 분석이다.
+<a href="https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027">[Economist]</a></blockquote>
 
-<b>18. 이스라엘 Eisenkot 신정부, Netanyahu와 선 긋기 속도...대외 위상 회복 시동</b>
-<blockquote>Gadi Eisenkot 총리가 이끄는 새 정부가 Netanyahu의 극우 행정부 시절 훼손된 국제적 입지와 내부 분열을 수습하기 위해 서두르고 있다. 정책 기조를 빠르게 바꾸는 모습이다.
-<a href="https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c">[WSJ]</a></blockquote>
+<b>18. 유로존 산업생산 2개월 연속 증가...아일랜드·프랑스가 독일 부진 상쇄</b>
+<blockquote>유로존 산업생산이 두 달 연속 늘었다. 아일랜드와 프랑스의 생산이 크게 뛰면서, 전통적인 성장 엔진인 독일의 위축을 만회했다.
+<a href="https://www.wsj.com/economy/eurozone-industrial-production-rises-on-jump-in-irish-output-fdb5b9ac">[WSJ]</a></blockquote>
 
-<b>19. EU, 세르비아 무기공장 폭발에 '테러' 수사 촉구...유럽 방위산업 공급 차질</b>
-<blockquote>베오그라드 남서쪽 Prva Iskra 폭발물 공장이 파괴되면서 유럽 방위산업이 쓸 수 있는 물량이 줄었다. EU는 이번 사건을 테러 혐의로 수사해야 한다고 요구했다.
-<a href="https://www.ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0">[FT]</a></blockquote>
+<b>19. 캐나다 11월 주택착공 6.2% 증가...추세는 여전히 횡보</b>
+<blockquote>캐나다의 11월 주택착공 건수는 계절조정 연율 기준 25만8,438채로 전월보다 6.2% 늘었다. 다만 전반적인 추세는 평평한 흐름을 벗어나지 못했다.
+<a href="https://www.wsj.com/economy/housing/canada-housing-starts-rise-in-november-but-trend-remains-flat-38c1b66a">[WSJ]</a></blockquote>
 
-<b>20. 美 의회 중국 반도체 규제 입법 추진...네덜란드 "우리 이익까지 침해" 반발</b>
-<blockquote>미 의회가 중국 반도체 제조사를 약화시키려는 새 법안을 추진 중이다. 유럽과 아시아 공급업체도 직접 타격을 입을 수 있어 네덜란드가 불만을 터뜨리고 있다.
-<a href="https://www.wsj.com/tech/the-dutch-are-mad-at-the-u-s-for-policing-their-china-chip-interests-b420e4e3">[WSJ]</a></blockquote>
+<b>20. 영국 ONS 임금 통계 오류 가능성...내년 4월 국가연금 인상폭 연 £26 낮아질 수도</b>
+<blockquote>영국 통계청(ONS)은 최근 임금 상승률이 '소폭 과소 추정'됐을 수 있다고 공개했다. 이 경우 내년 4월 국가연금 인상분이 본래보다 연 £26 적게 책정될 수 있다.
+<a href="https://www.ft.com/content/b6ecc1ef-71db-4ef8-8a90-401f9779d58a">[FT]</a></blockquote>
 
-<b>21. Burnham, EU·영국 전력시장 연계 추진...EU "등록금 협상 타결이 전제"</b>
-<blockquote>Burnham 영국 총리가 EU와의 협력 강화를 위한 다음 우선 과제로 양측 전력시장 연계를 제시했다. 브뤼셀은 등록금 협상 타결이 먼저 이뤄져야 진전이 가능하다고 선을 그었다.
-<a href="https://www.ft.com/content/929aca67-5a53-4a4e-bc45-3dff216b0421">[FT]</a></blockquote>
+<b>21. 영국 FCA, £91억 자동차 금융 보상안 폐기...법적 이의 제기 방어 포기</b>
+<blockquote>영국 금융행위감독청(FCA)이 논란을 빚어온 £91억 규모 자동차 금융 보상제도를 접기로 했다. 이 제도를 둘러싼 법적 이의 제기에도 더는 맞서지 않겠다는 입장이다.
+<a href="https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71">[FT]</a></blockquote>
 
-<b>22. Oracle, 클라우드 매출 급증·텍사스 데이터센터 완공...2030 회계연도 투자 자금 확보</b>
-<blockquote>Oracle은 2030 회계연도까지의 투자 계획에 필요한 자금을 이미 모두 마련했고 추가 자본 조달은 필요 없다고 밝혔다. 클라우드 부문의 가파른 성장세와 텍사스 데이터센터 완공 소식도 함께 전했다.
-<a href="https://www.wsj.com/business/earnings/oracle-reports-surging-cloud-growth-completes-texas-data-center-87684998">[WSJ]</a></blockquote>
-
-<b>23. Oracle, OpenAI용 대형 데이터센터 조기 완공...분기 매출 예상 상회</b>
-<blockquote>Oracle은 OpenAI 전용 대형 데이터센터를 예정보다 일찍 완공했다고 밝혔다. 이번 분기 매출은 시장 예상치를 웃돌았다.
-<a href="https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d">[FT]</a></blockquote>
-
-<b>24. AI 칩 담보 부채 거래 2000억 달러 돌파...데이터센터 부채 규모 넘어설 신자산군</b>
-<blockquote>AI 칩을 담보로 한 대출 거래가 2000억 달러를 넘어섰다. 앞으로 데이터센터 부채를 앞지를 새로운 자산군으로 커질 것으로 보이지만, 칩의 감가상각 위험이 대출 기관에는 부담이다.
-<a href="https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7">[FT]</a></blockquote>
-
-<b>25. 월가, Anthropic 커버리지 개시...50곳 중 46곳 '매수' 의견</b>
-<blockquote>조용기간이 끝나면서 50개 금융사·리서치 기관 가운데 46곳이 매수 의견으로 분석을 시작했다.
-<a href="https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491">[FT]</a></blockquote>
-
-<b>26. Stellantis, 북미 9개 공장 가동 중단...재고 조정에 나선다</b>
-<blockquote>크라이슬러·지프·마세라티 제조사인 Stellantis가 재고를 줄이고 효율을 끌어올리기 위해 북미 공장 9곳의 가동을 멈추기로 했다.
-<a href="https://www.wsj.com/business/stellantis-will-idle-nine-plants-to-realign-north-american-inventory-b55e2b1a">[WSJ]</a></blockquote>
-
-<b>27. 대형 M&A 열기, 2027년에도 식지 않을 듯...딜 시장 낙관론 지속</b>
-<blockquote>올해 대형 M&A 흐름이 2027년에도 이어질 것이라는 관측이 나왔다. 월가의 투자자 Carl Icahn이 무너져 가는 자신의 제국을 지키려 분투하고 있다는 내용도 함께 다뤘다.
-<a href="https://www.wsj.com/cfo-journal/this-years-wave-of-big-m-a-shows-no-signs-of-slowing-in-2027-980d4e08">[WSJ]</a></blockquote>
+<b>22. 미 정부, 식품·농산물 업체 가격 급등 조사 착수...실효성엔 회의론</b>
+<blockquote>미국 정부가 가격이 치솟은 식품·농산물 생산업체들을 조사하고 있다. 공화당은 식료품 가격을 낮추라는 압박을 받고 있지만, 이번 조치가 실제 효과를 낼 것으로 보는 시각은 많지 않다.
+<a href="https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
