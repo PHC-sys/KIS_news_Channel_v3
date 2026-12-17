@@ -4,109 +4,89 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. Fed Michelle Bowman, 물가 상방 리스크에 무게...인플레 끈질기다 진단</b>
-<blockquote>Michelle Bowman 연준 이사는 노동시장이 지난해보다 개선됐다고 평가했다. 다만 인플레이션은 여전히 높은 수준이며 예상보다 끈질기게 이어지고 있다고 짚었다. 그러면서 물가 상방 리스크에 더 초점을 맞추고 있다고 밝혔다.
-<a href="https://www.wsj.com/economy/central-banking/feds-bowman-i-am-more-focused-on-upside-risks-to-inflation-4ae085d0">[WSJ]</a></blockquote>
+<b>1. ECB, 기준금리 25bp 인상한 2.75%...인플레 전망 상향에도 인상 사이클 막바지 관측</b>
+<blockquote>ECB가 기준금리를 0.25%p 올려 2.75%로 결정했다. 에너지 가격이 크게 떨어졌는데도 내년 인플레이션 전망은 끌어올렸다. 시장 예상에 부합한 결정으로, 정책금리는 '다소 긴축적' 영역에 들어섰다. WSJ는 이번 인상을 이번 사이클의 마지막으로 보는 시각이 많다고 짚었다.
+<a href="https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a">[FT]</a> <a href="https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd">[FT]</a> <a href="https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c">[WSJ]</a></blockquote>
 
-<b>2. 연준 금융감독 담당 부의장, AI 붐 금융안정 위협 경고...데이터센터 자금조달 불투명</b>
-<blockquote>연준의 금융감독 담당 부의장이 AI 붐이 금융안정을 해칠 수 있다고 경고했다. 데이터센터 구축을 뒷받침하는 자금조달 구조가 갈수록 불투명해지고 있다는 점이 우려의 핵심이다.
-<a href="https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e">[FT]</a></blockquote>
+<b>2. BOE, 기준금리 4% 동결...MPC 5대4 표결 팽팽, 시장 예측 빗나가</b>
+<blockquote>Bank of England가 통화정책위원회(MPC) 표결에서 5대4로 기준금리를 4%로 유지했다. 최근 유가 하락이 동결 결정의 배경으로 거론된다. FT는 시장 참여자 대부분이 이번 결정을 잘못 예상했다고 평가했다. 유럽 주요 중앙은행이 인상 속도 조절 쪽으로 기우는 모습이다.
+<a href="https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb">[FT]</a> <a href="https://www.ft.com/content/4a2a1123-6958-4606-8aaf-a4dd8a191033">[FT]</a></blockquote>
 
-<b>3. 영국 11월 물가 3.6%...파운드 하락, BOE 인상 폭 기대에 의문</b>
-<blockquote>영국의 11월 물가 상승률이 3.6%로 집계되자 파운드화가 하락했다. 이번 주 열릴 BOE 통화정책 결정을 앞두고 금리 인상 폭에 대한 시장의 의구심이 커졌다.
-<a href="https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e">[FT]</a></blockquote>
+<b>3. 미 국채·유럽 채권금리 동반 상승...BOE·ECB 결정 뒤 안전자산 수요 약화</b>
+<blockquote>미 국채 금리가 증시 투자심리 개선으로 안전자산 수요가 줄면서 뛰었다. 유럽 채권 금리도 BOE와 ECB의 금리 결정 이후 추가로 올랐다.
+<a href="https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49">[WSJ]</a></blockquote>
 
-<b>4. BOJ 12월 18일 회의 앞두고 프리뷰...관전 포인트 점검</b>
-<blockquote>FT가 12월 18일 열리는 BOJ 12월 회의에서 주목할 대목을 정리한 프리뷰를 내놨다. 회의 결과를 앞두고 시장의 시선이 일본 통화정책으로 향하고 있다.
-<a href="https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87">[FT]</a></blockquote>
+<b>4. Nasdaq 4.1% 폭등...AI 낙관론 재점화에 올해 최고의 이틀 장세</b>
+<blockquote>Nasdaq이 하루 만에 4.1% 급등하면서 올해 들어 가장 좋은 이틀 연속 상승 흐름을 마무리했다. AI 산업의 수요가 견조하고 규제 우려도 누그러질 것이라는 기대가 커진 영향이다. 몇 주간 변동성이 컸던 Nvidia가 상승을 이끌었고, 유가도 올랐다.
+<a href="https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9">[WSJ]</a> <a href="https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584">[FT]</a></blockquote>
 
-<b>5. 미 기업, 2027년에도 가격 대폭 인상 계획...연준 금리 인상에도 인플레 압력 지속</b>
-<blockquote>미국 기업 최고재무책임자(CFO)들은 연준이 금리를 올렸음에도 강한 인플레이션 압력이 이어질 것으로 보고 있다. 이에 따라 내년에도 제품·서비스 가격을 다시 크게 올릴 계획이다.
-<a href="https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83">[FT]</a></blockquote>
+<b>5. 미 신규 실업수당 청구 18.1만 건...예상보다 큰 폭 감소, 고용 견조</b>
+<blockquote>12월 12일로 끝난 주간 미국의 신규 실업수당 청구 건수가 18만 1천 건으로 줄었다. 감소폭은 이코노미스트 예상을 웃돌았다.
+<a href="https://www.wsj.com/economy/jobs/u-s-jobless-claims-drop-2752b601">[WSJ]</a></blockquote>
 
-<b>6. 미 11월 소매판매 7,487억 달러 보합...휘발유 하락에 가려진 소비</b>
-<blockquote>11월 미국 소매판매는 7,487억 달러로 10월과 같은 수준을 나타냈다. 10월은 9월보다 0.3% 증가한 것으로 수정됐으며, 보합 흐름은 경제학자들의 예상과 일치했다. 휘발유 가격 하락이 전체 판매 증가를 가린 것으로 분석됐다.
-<a href="https://www.wsj.com/business/retail/u-s-retail-sales-remained-stable-in-november-51bd0ac8">[WSJ]</a></blockquote>
+<b>6. 미 11월 수입물가 0.8% 상승...10월 1.1%에 이어 오름세 지속</b>
+<blockquote>미 노동통계국(BLS)에 따르면 11월 수입물가가 전월보다 0.8% 올랐다. 10월에는 1.1% 상승했다.
+<a href="https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d">[WSJ]</a></blockquote>
 
-<b>7. 글로벌 기업 설문, 미국·유럽 부진 속 아시아 선방...에너지 비용 부담에 회복력 약화</b>
-<blockquote>기업 설문조사에서 에너지 가격 상승에도 버텨온 미국과 유럽 경제의 회복력이 약해지는 조짐이 나타났다. 반면 아시아는 AI 관련 투자에 힘입어 경기가 계속 뒷받침되고 있다.
-<a href="https://www.wsj.com/economy/global/europe-falters-as-asia-prospers-business-surveys-show-b7bf1176">[WSJ]</a></blockquote>
+<b>7. 미 11월 주택착공 7.1% 급감...예상 밑돌며 주택 경기 부진 확인</b>
+<blockquote>11월 미국 주택착공 건수가 7.1% 줄어 119만 1천 건을 기록했다. 이코노미스트 전망보다 감소폭이 컸다. 전년 같은 달과 비교하면 9.7% 줄어든 수치다.
+<a href="https://www.wsj.com/economy/housing/u-s-housing-starts-fall-more-than-expected-650e200c">[WSJ]</a></blockquote>
 
-<b>8. Lennar 4분기 순이익 1,400만 달러로 급감...주택시장 부진 확인</b>
-<blockquote>미국 주택건설업체 Lennar의 4분기 순이익은 1,400만 달러로 1년 전 4억 9,020만 달러에서 크게 줄었다. 매출도 감소했으며, 회사는 약한 주택시장을 부진의 배경으로 꼽았다.
-<a href="https://www.wsj.com/business/earnings/lennar-fourth-quarter-profit-revenue-fall-on-weak-housing-market-091c5d39">[WSJ]</a></blockquote>
+<b>8. 캐나다 11월 생산자물가 2.9% 급락...예상 0.1% 하락 크게 밑돌아</b>
+<blockquote>캐나다 제조업 제품 가격이 11월 한 달간 2.9% 떨어졌다. 시장에서는 0.1% 하락을 예상했으나 실제 낙폭은 이보다 훨씬 컸다.
+<a href="https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb">[WSJ]</a></blockquote>
 
-<b>9. 달러, 약 2년 만의 최고 수준...AI 투자 붐이 이끄는 '칩달러' 랠리</b>
-<blockquote>미국 달러가 거의 2년 만에 가장 높은 수준까지 올랐다. WSJ은 AI 투자 열기가 달러 강세를 이끌고 있다며 이를 '칩달러(chipdollar)'라고 불렀다.
-<a href="https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b">[WSJ]</a></blockquote>
+<b>9. 미국 인구 증가율 1세기 만에 최저...이민 급감에 출생만 성장 동력</b>
+<blockquote>미국 인구 증가 속도가 100여 년 만에 가장 느린 수준으로 떨어졌다. 백악관 정책에 따른 이민 유입 감소로 출생이 사실상 유일한 증가 요인이 됐다.
+<a href="https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0">[WSJ]</a></blockquote>
 
-<b>10. 뉴욕증시 상승 마감...기술주 빅딜에 AI 우려 일부 진정</b>
-<blockquote>미국 증시는 기술업계의 긍정적인 움직임이 AI에 대한 전반적 우려를 누그러뜨리면서 상승 마감했다. 이번 주 초 내줬던 낙폭 일부도 되돌렸다. 3대 지수가 모두 올랐고 Nasdaq이 상승을 주도했다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2">[WSJ]</a></blockquote>
+<b>10. 금 선물 하루 만에 반등...달러 약세 속 금리 상승 부담 딛어</b>
+<blockquote>금 선물이 전 거래일 하락분을 만회했다. 금리가 오르는 가운데서도 달러가 약해지면서 반등 흐름을 탔다.
+<a href="https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a">[WSJ]</a></blockquote>
 
-<b>11. Nvidia 주가, 10월 사상 최고가 대비 반토막...시총 2.9조 달러 증발</b>
-<blockquote>Nvidia 주가가 10월 기록한 사상 최고치에서 절반 수준으로 떨어졌다. 시가총액은 약 2조 9,000억 달러 줄었다. AI 하드웨어 투자에 대한 경계감과 미중 경쟁 우려가 커진 영향이다.
-<a href="https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867">[FT]</a></blockquote>
+<b>11. Brent 4개월 저점...시장이 공급 충격 가능성을 과소평가했을 수도</b>
+<blockquote>Brent유가 4개월 만에 가장 낮은 수준까지 떨어졌다. FT는 트레이더들이 또 한 번의 공급 충격 가능성을 과소평가하고 있을 수 있다고 분석했다. 유가 약세가 인플레이션 전망에 미치는 영향에도 시선이 쏠린다.
+<a href="https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2">[FT]</a></blockquote>
 
-<b>12. Nvidia, Anthropic에 170억 달러 칩 판매 임박...월가 자금조달 구조 가동</b>
-<blockquote>Nvidia가 Anthropic에 170억 달러 규모의 칩을 판매하는 계약을 눈앞에 뒀다. 이는 Jensen Huang이 Apollo Global, Blackstone, Goldman Sachs 등과 맺은 합의의 첫 번째 단계가 될 것으로 보인다.
-<a href="https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e">[FT]</a></blockquote>
+<b>12. 동아프리카 해상서 사우디 선박 피격...상선 위험 해역 확대</b>
+<blockquote>동아프리카 인근 해상에서 사우디 소유 선박이 공격을 받아 선원 최소 4명이 실종됐다. 이번 사건으로 이 해역의 상업용 선박 운항 위험 구역이 한층 넓어졌다.
+<a href="https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b">[WSJ]</a></blockquote>
 
-<b>13. 이란, 호르무즈 해협 유조선 공격 강화...전쟁 발발 이후 최악 수준의 한 주</b>
-<blockquote>이란이 호르무즈 해협 일대에서 유조선 공격 수위를 높여 원유 교역을 압박하고 있다. 미국과 이스라엘이 이번 전쟁을 시작한 이후 선박 피해가 가장 컸던 주간 중 하나로 꼽힌다.
-<a href="https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6">[FT]</a></blockquote>
+<b>13. 이스라엘 신정부, 공습·정착촌 확대 지속...Gadi Eisenkot 체제서도 강경 기조 유지</b>
+<blockquote>이스라엘이 Gadi Eisenkot 정부 출범 이후 대외 발언 기조는 바뀌었지만, 가자지구와 인접국에 대한 공습은 계속하고 있다. 정착촌 확대도 밀어붙이는 중이어서 중동 정세 불안이 쉽게 가라앉지 않을 수 있다.
+<a href="https://www.ft.com/content/d24b3dab-4e81-4000-acb9-06745fdebfae">[FT]</a></blockquote>
 
-<b>14. 국제유가 반등...페르시아만 공격 확대·미 재고 감소가 지지</b>
-<blockquote>국제유가가 전 거래일 하락분을 만회하며 올랐다. 페르시아만에서 공격이 확대된 데다 미국 원유 재고가 줄어든 점이 가격을 받쳤다.
-<a href="https://www.wsj.com/business/energy-oil/oil-rebounds-after-tuesdays-losses-amid-gulf-shipping-threats-da659859">[WSJ]</a></blockquote>
+<b>14. Lutnick 상무장관, Nvidia 칩 중국 유출 청문회서 초당적 질타...책임 공방 격화</b>
+<blockquote>Howard Lutnick 상무장관이 상원 청문회에서 AI 칩 중국 밀반출과 수출통제 대응, 이해충돌 의혹을 놓고 여야 의원들의 집중 추궁을 받았다. Lutnick은 방어에 나서는 한편 칩 밀반출 방지 실패의 책임을 다른 인사들에게 돌렸다. 이에 Bessent 등 트럼프 행정부 인사를 향한 책임 공방도 불거졌다. 미 법무장관은 Lutnick이 곧 기소될 것이라고 밝힌 용의자 Alice Huang 건에 의문을 제기했다.
+<a href="https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7">[WSJ]</a> <a href="https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f">[FT]</a> <a href="https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579">[FT]</a></blockquote>
 
-<b>15. 미 원유 재고 210만 배럴 감소...시장 예상 120만 배럴 증가 뒤집어</b>
-<blockquote>지난주 미국 상업용 원유 재고는 210만 배럴 줄었다. 애널리스트들은 120만 배럴 늘어날 것으로 예상했으나 반대 결과가 나왔다.
-<a href="https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c">[WSJ]</a></blockquote>
+<b>15. 미 의회, 중국산 자동차 금지법안 통과...자국 완성차 산업 보호 명분</b>
+<blockquote>미 의회가 중국산 자동차를 막는 법안을 통과시켰다. 의원들은 미국 자동차 산업이 '멸종'하는 사태를 막기 위한 조치라고 주장했다.
+<a href="https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1">[FT]</a></blockquote>
 
-<b>16. 캐나다 "미 영사관 총격, 이란 수법 특징"...이란 정보기관 연계 작전 차단</b>
-<blockquote>캐나다 정보기관 수장은 미국 영사관 총격 사건에 '이란식 공작의 특징'이 나타난다고 밝혔다. 이란 정보기관과 연계된 것으로 의심되는 치명적 작전을 사전에 차단했다고도 설명했다.
-<a href="https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9">[WSJ]</a></blockquote>
+<b>16. EU·중국 하이브리드차 수입 합의...Economist "일회성 타결 가능성 커"</b>
+<blockquote>Economist는 EU가 중국에 무역 양보를 이끌어낼 수 있다는 기대가 있지만, 하이브리드차 수입을 둘러싼 EU·중국 합의는 한 번으로 끝날 공산이 크다고 짚었다.
+<a href="https://www.economist.com/europe/2026/12/17/europe-dreams-of-forcing-china-to-compromise-on-trade">[Economist]</a></blockquote>
 
-<b>17. Tenaris, 미 셰일 인프라에 100억 달러 베팅...美産 강관 수요 확대 겨냥</b>
-<blockquote>강관 제조업체 Tenaris가 미국 석유산업과 미국산 금속에 대한 투자를 늘리고 있다. 약 100억 달러가 투입된 이 베팅은 셰일 붐 속에서 큰 성과를 내고 있는 것으로 평가된다.
-<a href="https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531">[WSJ]</a></blockquote>
+<b>17. Andy Burnham 10개년 구상, 재정 현실 시험대...긴축 재정 속 '공공 통제' 확대 논란</b>
+<blockquote>Andy Burnham 총리의 10개년 계획은 여러 분야에서 '공공 통제'를 약속했지만, 이코노미스트들은 빠듯한 영국 재정 여건을 지적한다. FT는 이번 구상이 시간과 증세를 요청하며 더 큰 국가를 주장하는 내용이라고 분석했다.
+<a href="https://www.ft.com/content/f135bd81-fec0-419c-9016-01ff09da88ea">[FT]</a> <a href="https://www.ft.com/content/32254b5b-fd87-4578-a5ed-f9bc2f54007a">[FT]</a></blockquote>
 
-<b>18. EU 탄소시장 개혁 세부 조율 난항...녹색 산업 의제 합의 지연</b>
-<blockquote>EU가 녹색 산업 의제의 세부 사항을 두고 회원국 간 합의에 어려움을 겪고 있다. 유럽 탄소시장이 중대 고비를 맞았다는 평가다.
-<a href="https://www.ft.com/content/0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388">[FT]</a></blockquote>
+<b>18. Micron, 자사주 매입 한도 $36 billion 증액...메모리 실적 급증 확인</b>
+<blockquote>Micron Technology가 회계 1분기에 $47.21 billion의 순이익을 냈다고 밝혔다. 매출도 큰 폭으로 늘었다. 이사회는 자사주 매입 프로그램을 $36 billion 늘리기로 승인했다.
+<a href="https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e">[WSJ]</a></blockquote>
 
-<b>19. 프랑스, 친환경차 산업 계획 놓고 이탈리아 정면 비판...탄소시장 개혁안 무산 여파</b>
-<blockquote>Giorgia Meloni 총리와 동조 세력이 탄소시장 개혁안 합의를 무산시킨 뒤 프랑스와 이탈리아 사이에 공방이 벌어졌다. 프랑스는 EU의 친환경차 산업 계획을 둘러싸고 이탈리아에 문제를 제기했다.
-<a href="https://www.ft.com/content/2c10b243-8a6e-48ac-978a-173e7d61d0ee">[FT]</a></blockquote>
+<b>19. Accenture, AI·사이버보안 수요에 실적 개선...전 지역·업종서 고른 증가</b>
+<blockquote>Accenture는 최근 분기 이익과 매출이 모두 늘었다고 발표했다. 지역과 고객 업종 전반에서 수요가 이어졌고, AI와 사이버보안 수요가 실적을 끌어올렸다. 사이버 방어 부문은 회사에서 가장 빠르게 성장하는 사업 중 하나다.
+<a href="https://www.wsj.com/business/earnings/accenture-posts-higher-revenue-as-bookings-climb-a143cd9b">[WSJ]</a> <a href="https://www.ft.com/content/2258c8e5-acc1-43cb-8792-c5692f715272">[FT]</a></blockquote>
 
-<b>20. 미 특사, 우크라이나 전쟁 이후 최대 포로 교환 감독...종전 협상 진전 신호 주장</b>
-<blockquote>Jared Kushner와 Steve Witkoff는 벨라루스와 우크라이나를 방문해 개전 이후 최대 규모의 포로 교환을 지켜봤다. 미국 특사들은 이번 교환이 우크라이나 전쟁을 끝내기 위한 협상이 진전되고 있다는 신호라고 밝혔다.
-<a href="https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226">[WSJ]</a></blockquote>
+<b>20. Nike, 매출·이익 동반 감소...구조조정 효과 나오려면 수 분기 더 필요</b>
+<blockquote>Nike가 회계 2분기에 $543 million의 순이익을 냈지만 매출과 이익은 모두 줄었다. 경영진은 조직 정비 작업이 성과로 이어지기까지 몇 분기가 더 걸릴 것으로 내다봤다.
+<a href="https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5">[WSJ]</a></blockquote>
 
-<b>21. 트럼프·시진핑 개인적 친밀감 속 양국 정치권은 거리 확대...미중 관계 이중 구조</b>
-<blockquote>두 정상은 깊은 개인적 유대를 쌓았지만, 정치적 요인들이 양국 사이를 점점 벌려놓고 있다. WSJ은 정상 간 친밀감과 별개로 미중이 오히려 멀어지고 있다고 분석했다.
-<a href="https://www.wsj.com/world/china/as-trump-and-xi-draw-closer-the-u-s-and-china-are-drifting-farther-apart-17af0887">[WSJ]</a></blockquote>
-
-<b>22. Howard Lutnick 상무장관, 의회 출석 예정...Nvidia 첨단 칩 중국 유입 경위 추궁</b>
-<blockquote>Howard Lutnick 상무장관이 첨단 AI 칩이 중국 구매자들에게 흘러간 경위를 두고 의원들의 질의를 받는다. FT는 Lutnick 장관이 Nvidia 문제로 곤혹스러운 자리에 서게 됐다고 전했다.
-<a href="https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b">[FT]</a></blockquote>
-
-<b>23. EU·인도, '모든 거래의 어머니' 무역협정 서명...대다수 품목 관세 인하·철폐</b>
-<blockquote>EU와 인도가 무역협정에 서명했다. 협정이 발효되면 양측 간 교역되는 대다수 품목의 관세가 낮아지거나 없어진다. 다만 유럽의회의 동의 절차가 남아 있다.
-<a href="https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5">[WSJ]</a></blockquote>
-
-<b>24. 튀르키예, EU '메이드 인 유럽' 규정에 보복 시사...자국 산업 타격 우려</b>
-<blockquote>Erdoğan 대통령은 Merz 독일 총리, Macron 프랑스 대통령에게 EU의 '메이드 인 유럽' 계획이 튀르키예 산업에 심각한 피해를 줄 수 있다는 우려를 전달했다. 보복 가능성도 경고했다.
-<a href="https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232">[FT]</a></blockquote>
-
-<b>25. 중국 소비 위축, '재미 단속'이 원인으로 지목...내수 회복에 걸림돌</b>
-<blockquote>The Economist는 중국 당국의 이른바 '재미 단속'이 소비를 짓누르며 경제에 부담을 주고 있다고 진단했다. 내수 부진이 중국 경제의 약한 고리로 부각되고 있다.
-<a href="https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending">[Economist]</a></blockquote>
-
-<b>26. 아르헨티나, 2027년 예비선거 취소...Milei, 시장 불안 차단 나서</b>
-<blockquote>아르헨티나 의회가 2027년 예비선거를 취소했다. 자유시장주의 성향의 Milei 대통령이 10월 대선을 앞두고 시장 혼란을 피하려 한다는 분석이 나온다.
-<a href="https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec">[FT]</a></blockquote>
+<b>21. 캐나다 은행감독당국, 대형 은행 추가 자본 요구 안 해...손실 흡수·대출 여력 충분</b>
+<blockquote>캐나다 은행 규제당국이 대형 은행들에 자본 완충 확대를 요구하지 않기로 했다. 스트레스 상황에서도 손실을 흡수하고 대출을 이어갈 여력이 충분하다는 판단이다.
+<a href="https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48">[WSJ]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
