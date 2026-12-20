@@ -4,21 +4,49 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 이란 대치에 국방 법안 처리 차질...65년 만에 처음 맞은 입법 위기</b>
-<blockquote>Donald Trump의 이란 군사행동을 제한하려는 민주당과 이를 막으려는 쪽이 팽팽히 맞서면서 의회가 교착에 빠졌다. 이 때문에 국방 법안(NDAA) 처리가 65년 만에 처음으로 무산될 수 있다는 우려가 나온다. 이란을 둘러싼 전쟁 수행 권한 논쟁이 국방 예산 처리 일정으로 번진 셈이다.
-<a href="https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b">[FT]</a></blockquote>
+<b>1. OpenAI, 대주단 요구 수위 상승...적자·지출 급증에 대출 조건 강화</b>
+<blockquote>ChatGPT 개발사 OpenAI가 대주단으로부터 한층 엄격한 대출 조건을 제시받고 있다고 FT가 전했다. 손실과 지출이 빠르게 불어나면서 OpenAI의 미래를 둘러싼 의구심이 커진 것이 배경이다.
+<a href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f">[FT]</a></blockquote>
 
-<b>2. 마약선 타격 생존자 3명 구조·금광 이권 의혹·마두로 포획 베팅...베네수엘라發 논란 확산</b>
-<blockquote>미군이 마약 운반 의심 선박을 타격한 뒤 생존자 3명이 구조돼 콜롬비아로 이송 중이다. Trump 행정부의 치명적인 선박 공격 작전에 대해 이들이 드문 직접 증언을 내놓을 수 있다. 한편 베네수엘라의 한 금광을 두고 한 광산업체가 Trump 행정부가 UAE 왕족과 연계된 기업에 유리하게 움직이고 있다고 주장했다. 이 기업은 Trump 일가의 UAE 사업 파트너이며, 해당 광산에는 1,000억 달러가 넘는 금이 매장돼 있을 가능성이 있다. 베네수엘라 급습 작전 당시 Maduro 포획에 베팅한 미 특수부대 요원은 Polymarket 거래로 40만 달러 이상을 벌어 유죄 판결을 받았다.
-<a href="https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2">[WSJ]</a> <a href="https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e">[WSJ]</a> <a href="https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27">[FT]</a></blockquote>
+<b>2. 기술주 매도세 끝났나...FT, 다음 주 시장 핵심 질문으로 제기</b>
+<blockquote>FT는 주간 전망 코너 'Market Questions'에서 기술주 매도세가 마무리 국면에 들어섰는지를 짚었다. 한 주를 앞두고 투자자들이 던질 핵심 물음으로 이 문제를 꼽았다.
+<a href="https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07">[FT]</a></blockquote>
 
-<b>3. 의회 권력 구도 재편 신호...민주당 주도 의회서 AI 규제 논의 본격화</b>
-<blockquote>Congressional Black Caucus는 새해 역대 최대 규모로 출범하며, 소속 의원 중 한 명이 차기 하원의장에 오를 예정이다. 의회 권력의 무게중심이 이동하는 가운데, 이번 주 AI 규제를 둘러싼 움직임은 민주당이 주도하는 의회에서 펼쳐질 모습을 미리 보여줬다는 평가다. 빅테크를 겨냥한 연방 차원의 AI 규제 요구도 비로소 힘을 얻는 분위기다.
-<a href="https://www.wsj.com/politics/faces-of-power-black-lawmakers-wield-unprecedented-influence-in-new-congress-c3ee5459">[WSJ]</a> <a href="https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927">[WSJ]</a></blockquote>
+<b>3. 미국·영국 GDP 발표에 조기 폐장 겹쳐...세르비아 대선도 12월 27일</b>
+<blockquote>FT는 이번 주 일정으로 발칸반도 선거, 연말 조기 폐장, 미국과 영국의 GDP 관련 발표를 짚었다. 세르비아에서는 크리스마스 직후인 27일 대통령 선거가 치러진다.
+<a href="https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382">[FT]</a></blockquote>
 
-<b>4. JD Vance, 보수 집회서 야유 세례...공화당 분열 속 2028 대선 레이스 가열</b>
-<blockquote>JD Vance 부통령이 연례 Turning Point 콘퍼런스 기조연설 도중 참석자들의 방해와 야유로 여러 차례 끊겼다. 공화당의 미래를 둘러싼 뿌리 깊은 분열이 드러난 장면이다. FT는 이번 냉담한 반응이 대권 도전을 저울질하는 Vance와 Marco Rubio 두 사람 모두에게 과제를 안겼다고 짚었다.
-<a href="https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5">[WSJ]</a> <a href="https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e">[FT]</a></blockquote>
+<b>4. Economist 선정 2026년 최우수 경제는...GDP·증시·물가·고용 종합 평가</b>
+<blockquote>Economist가 매년 발표하는 '올해의 경제' 순위를 공개했다. 평가 지표는 GDP, 증시 수익률, 인플레이션, 고용 등 네 가지다.
+<a href="https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026">[Economist]</a></blockquote>
+
+<b>5. 베이루트 도심 Hizbollah 지지자 결집...정부와 대치 심화</b>
+<blockquote>Hizbollah 지지자들이 베이루트 중심가에 집결하면서 레바논 정부와의 대치 국면이 깊어졌다. 이란이 후원하는 이 무장조직의 지지자들을 향해 한 무장괴한이 총격을 가해 1명이 숨졌다.
+<a href="https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a">[FT]</a></blockquote>
+
+<b>6. 이스라엘 친Netanyahu 시위 아수라장...폭력 악순환 우려 고조</b>
+<blockquote>토요일 열린 시위는 Gadi Eisenkot 신정부 출범 이후 최대 규모였다. 무질서한 상황 속에 경찰관 수십 명이 부상을 입으면서 이스라엘 정국이 폭력의 악순환에 빠질 수 있다는 우려가 커지고 있다.
+<a href="https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb">[WSJ]</a></blockquote>
+
+<b>7. 세르비아 폭발 참사, 미 정보당국 러시아 배후 지목...대선 앞두고 파장</b>
+<blockquote>미국 정보당국이 인명 피해가 컸던 세르비아 폭발 사건의 배후로 러시아를 지목했다. 베오그라드는 전통적 우방인 모스크바를 탓하기를 꺼리는 분위기다. 12월 27일 대통령 선거를 앞두고 있어 정치적 파장이 주목된다.
+<a href="https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562">[FT]</a></blockquote>
+
+<b>8. 트럼프 평화 구상 논란...러시아 새 세력권 형성 우려 부상</b>
+<blockquote>트럼프 대통령의 평화 구상이 러시아에 새로운 세력권을 허용하는 결과로 이어질 수 있다는 우려가 제기됐다. WSJ는 관련 흐름을 투자 섹션 뉴스레터에서 비중 있게 다뤘다.
+<a href="https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4">[WSJ]</a></blockquote>
+
+<b>9. 미 Virtus Minerals, 콩고 구리·코발트 광산 가동 준비...무허가 노동자 이주가 관건</b>
+<blockquote>Virtus Minerals는 새 구리·코발트 광산을 안전하게 가동하기 위해 무허가 노동자들의 이주를 추진 중이다. 이를 위해 '대화'라는 새로운 방식을 택했다고 WSJ는 전했다.
+<a href="https://www.wsj.com/business/first-dont-bury-anyone-aliveu-s-firm-gets-to-grips-with-its-new-congo-mine-33fcecac">[WSJ]</a></blockquote>
+
+<b>10. 美 상원, 1.1조 달러 국방정책법안 처리 불발...65년 연속 통과 기록 깨져</b>
+<blockquote>상원이 막판에 1조 1,000억 달러 규모의 국방정책법안 처리를 시도했으나 무산됐다. 의원들이 연휴를 맞아 워싱턴을 떠나면서 법안 처리는 해를 넘기게 됐다.
+<a href="https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b">[WSJ]</a></blockquote>
+
+<b>11. 中 민간기업, 일대일로 전면에...시진핑 대표 프로젝트 확장 주도</b>
+<blockquote>비국유 기업들이 시진핑 주석의 대표 정책인 '일대일로'를 해외로 넓히는 역할을 맡고 있다. Economist는 민간 기업이 중국 글로벌 프로젝트의 얼굴로 부상하고 있다고 짚었다.
+<a href="https://www.economist.com/china/2026/12/20/private-firms-are-becoming-the-face-of-chinas-global-project">[Economist]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
