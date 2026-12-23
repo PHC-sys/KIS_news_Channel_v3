@@ -4,113 +4,89 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 걸프 전역으로 번지는 공습...이라크·쿠웨이트까지 타격 확대</b>
-<blockquote>이라크 당국은 드론 공격으로 이란이 지원하는 민병대 지휘관 1명이 숨졌다고 밝혔다. 이란은 쿠웨이트를 겨냥해 미사일을 발사했다. 페르시아만 일대로 공격 범위가 넓어지는 양상이다.
-<a href="https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d">[WSJ]</a></blockquote>
+<b>1. 11월 PCE 예상 웃돌고 근원물가 3년 만에 최고...Fed 추가 인상 기조 굳어져</b>
+<blockquote>11월 전체 물가 상승세는 전월보다 둔화했지만 시장 예상치는 웃돌았다. 근원 인플레이션은 3년 만에 최고 수준으로, Federal Reserve가 목표로 하는 2%와 여전히 거리가 멀다. 근원 물가가 견조해 Fed의 추가 금리 인상 경로가 유지될 것이라는 분석이다.
+<a href="https://www.wsj.com/economy/central-banking/key-inflation-measure-hits-3-year-high-259a9994">[WSJ]</a> <a href="https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446">[FT]</a></blockquote>
 
-<b>2. 이라크 드론 공습에 이란인 3명 사망...이란, 미국 배후 지목하며 긴장 고조</b>
-<blockquote>이라크에서 발생한 드론 공격으로 이란인 3명이 목숨을 잃었다. 테헤란은 미국이 공격 배후에 있다고 주장하고 있다. 중동 전역의 긴장이 한층 높아지는 모습이다.
-<a href="https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f">[FT]</a></blockquote>
+<b>2. PCE 발표 직후 美 10년물 5.03% 터치...Bund 금리도 동반 상승</b>
+<blockquote>PCE 지표가 나온 직후 미 10년물 국채 금리가 5.032%까지 올랐다가 상승폭을 반납했다. 독일 10년물 Bund 금리도 발표 전 3.252%에서 3.260%로 올라 유럽 채권시장도 영향을 받았다.
+<a href="https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a">[WSJ]</a></blockquote>
 
-<b>3. 중동 에너지 시설·상선 공격 확대...유가, 연휴 앞 한산한 장에서 상승</b>
-<blockquote>이란과 그 동조 세력이 에너지 시설과 상업용 선박을 겨냥한 공격을 키우면서 국제유가가 올랐다. 연휴를 앞두고 거래가 한산했지만 중동발 수출 차질 우려가 가격을 끌어올렸다.
-<a href="https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13">[WSJ]</a></blockquote>
+<b>3. 달러, PCE 예상 상회에 강세...인플레 재확인에 반응</b>
+<blockquote>11월 개인소비지출(PCE) 지표가 예상치를 웃돌자 달러가 상승했다. 물가 지표가 시장 전망보다 강하게 나온 데 따른 즉각적인 반응이다.
+<a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a">[WSJ]</a></blockquote>
 
-<b>4. 원유 선물 상승 마감...중동 인프라·해운 공격 잇따라 물동량 우려 부각</b>
-<blockquote>원유 선물이 상승 마감했다. 중동의 인프라와 해운을 노린 공격이 늘면서 이 지역에서 반출되는 원유 흐름에 차질이 생길 수 있다는 우려가 커졌다.
-<a href="https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f">[WSJ]</a></blockquote>
+<b>4. 금 선물, PCE 충격 딛고 상승 마감...달러·금리 강세 속 낙폭 만회</b>
+<blockquote>금 선물은 예상치를 웃돈 PCE 발표 직후 약세를 보였지만 이를 만회하고 상승 마감했다. 달러와 국채 금리가 함께 오른 상황에서도 매수세가 유입된 점이 눈에 띈다.
+<a href="https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae">[WSJ]</a></blockquote>
 
-<b>5. 민주당, Hegseth 대(對)이란전 청문 예고...전략·사상자·전비 추궁 예고</b>
-<blockquote>차기 상임위원장인 Jack Reed 상원의원은 이란전에 관한 행정부의 전략과 작전 비용을 상세히 따져 묻겠다는 입장이다. 민주당은 군사 전략과 사상자 규모, 불어나는 전비에 대한 답변을 Hegseth에게 요구할 방침이다.
-<a href="https://www.wsj.com/politics/national-security/hegseth-called-to-testify-on-iran-war-as-democrats-prepare-to-take-senate-control-77eac695">[WSJ]</a></blockquote>
+<b>5. 미중, 무역휴전 6개월 연장...Busan Agreement 시한 7월로</b>
+<blockquote>미국과 중국이 무역휴전을 6개월 연장하기로 했다. Scott Bessent 재무장관은 양국이 Busan Agreement 만료 시점을 7월로 늦추기로 합의했다고 밝혔다. 연장 시점은 트럼프 대통령이 대중 반도체 규제 법안에 서명할지 거부권을 행사할지 저울질하는 때와 맞물렸다.
+<a href="https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309">[WSJ]</a> <a href="https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5">[FT]</a></blockquote>
 
-<b>6. Eisenkot 이스라엘 신임 총리, 첫 해외 방문지로 Mar-a-Lago...트럼프와 관계 복원 시도</b>
-<blockquote>이스라엘의 새 총리 Eisenkot이 취임 후 첫 해외 일정으로 플로리다 Mar-a-Lago에서 트럼프 대통령과 만난다. 이번 회담으로 워싱턴과의 틀어진 관계를 되돌리겠다는 구상이다.
-<a href="https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52">[FT]</a></blockquote>
+<b>6. 트럼프, 對中 반도체 수출통제 법안 회의적...서명·거부권 향방에 칩주 출렁</b>
+<blockquote>트럼프 대통령은 첨단 반도체와 제조장비의 중국 등 적대국 수출을 제한하는 법안이 미국 반도체 산업에 타격을 줄 수 있다며 유보적 입장을 보였다. 이 법안은 이번 주 의회를 만장일치로 통과했다. 거부권 행사 여부를 둘러싼 불확실성으로 반도체주가 오르내렸다.
+<a href="https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a">[WSJ]</a> <a href="https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004">[WSJ]</a></blockquote>
 
-<b>7. 미 증시 하락...AI·전쟁 우려 재부각에 최근 상승분 반납</b>
-<blockquote>인공지능(AI)에 대한 불안이 다시 고개를 들고 호르무즈 해협을 둘러싼 긴장까지 겹치며 미국 증시가 내렸다. 최근 이어온 오름세가 한풀 꺾였다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384">[WSJ]</a></blockquote>
+<b>7. 美 증시 상승 마감...금리·물가 우려 접고 AI 베팅 복귀</b>
+<blockquote>뉴욕증시는 투자자들이 금리와 인플레이션 우려를 뒤로하고 인공지능(AI) 관련 투자에 다시 나서면서 올랐다. 주요 지수는 트럼프 대통령의 반도체 수출 제한 법안 서명 여부가 불투명한 가운데 소폭 상승했다.
+<a href="https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd">[WSJ]</a> <a href="https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572">[WSJ]</a></blockquote>
 
-<b>8. 트럼프, 의회 통과 반도체 수출 제한법에 회의론...미 칩 산업 타격 가능성 거론</b>
-<blockquote>의회가 이번 주 만장일치로 처리한 법안은 첨단 반도체와 제조장비를 중국 등 적대국에 수출하지 못하도록 제한하는 내용이다. 트럼프 대통령은 이 법안이 미국 반도체 산업에 해가 될 수 있다며 의구심을 나타냈다.
-<a href="https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a">[WSJ]</a></blockquote>
+<b>8. 美 3분기 GDP 연율 4.3% 유지...속보치 3.4%보다 크게 상향</b>
+<blockquote>Commerce Department는 3분기 미국 실질 GDP 성장률을 연율 4.3%로 발표했다. 2차 추정치와 같은 수준이며, 10월 발표된 속보치 3.4%에서는 크게 올랐다.
+<a href="https://www.wsj.com/economy/central-banking/third-quarter-u-s-gdp-grew-at-4-3-in-third-estimate-91ffdc1a">[WSJ]</a></blockquote>
 
-<b>9. 반도체주 하락...미 수출 규제법에 미중 무역갈등 재점화 우려</b>
-<blockquote>월요일 의회를 통과한 반도체 수출 규제 법안의 여파로 반도체 관련주가 내렸다. 이 법안이 워싱턴과 베이징 사이의 무역 긴장을 다시 끌어올릴 수 있다는 지적이 나온다.
-<a href="https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215">[FT]</a></blockquote>
+<b>9. 美 신규 실업수당 청구 18.1만 건 동결...예상치 19만 건 밑돌며 고용 견조</b>
+<blockquote>12월 19일로 끝난 주간 신규 실업수당 청구 건수는 18만 1천 건으로 전주와 같았다. WSJ 조사 이코노미스트들은 19만 건으로 늘 것으로 예상했으나 이를 밑돌았다. 노동시장이 여전히 탄탄하다는 점을 보여준다.
+<a href="https://www.wsj.com/economy/jobs/u-s-jobless-claims-were-unchanged-last-week-09da0e4e">[WSJ]</a></blockquote>
 
-<b>10. 중국·일본·네덜란드, 미 반도체 수출통제법에 일제히 반발...동맹·적대국 한목소리</b>
-<blockquote>중국과 일본, 네덜란드는 이 법이 업계에 타격을 주고 각국의 주권을 침해한다고 주장했다. 미국의 우방과 경쟁국이 같은 목소리로 수출통제 강화에 반대하고 나선 셈이다.
-<a href="https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6">[WSJ]</a></blockquote>
+<b>10. 美 11월 내구재 주문 예상보다 큰 폭 감소...제조업 수요 약화 신호</b>
+<blockquote>Commerce Department 발표에 따르면 11월 미국 내구재 수요는 시장 예상보다 더 크게 줄었다. 같은 날 나온 GDP·고용 지표와 엇갈리는 모습이다.
+<a href="https://www.wsj.com/economy/u-s-durable-goods-orders-fall-more-than-expected-in-november-233c664e">[WSJ]</a></blockquote>
 
-<b>11. 미 의회, 대중 AI 칩 단속 강화...Export Controls Modernization Act of 2026 통과</b>
-<blockquote>미국 의회가 중국으로 향하는 미국산 AI 칩 단속을 강화하는 Export Controls Modernization Act of 2026을 통과시켰다. WSJ는 이 법안의 핵심 쟁점을 정리해 보도했다.
-<a href="https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790">[WSJ]</a></blockquote>
+<b>11. 美 신규주택 판매 4년 만에 최저...높은 모기지 금리가 주택시장 압박</b>
+<blockquote>미국 신규주택 판매가 4년 만의 최저 수준으로 떨어졌다. 구매 감소는 높은 모기지 금리가 주택시장에 부담을 주고 있음을 보여주는 최근 신호로 꼽힌다.
+<a href="https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd">[FT]</a></blockquote>
 
-<b>12. Nvidia 강등·칩 규제 겹악재...기술주 추가 하락</b>
-<blockquote>첨단 반도체 수출을 더 엄격히 제한하는 방안이 승인되면서 약세였던 미국 증시는 S&P Global Ratings가 Nvidia 채권 등급을 한 단계 내리자 낙폭을 키웠다.
-<a href="https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926">[WSJ]</a></blockquote>
+<b>12. Bank of Canada 12월 금리 인상 의사록...경기 호조에 비용 전가 우려</b>
+<blockquote>Bank of Canada 위원들은 이달 정책금리 동결 대신 인상을 택했다고 의사록에서 밝혔다. 경제 성과가 예상보다 강했고, 기업들이 높아진 비용을 만회하려고 제품 가격을 올릴 수 있다는 우려가 작용했다.
+<a href="https://www.wsj.com/economy/central-banking/bank-of-canada-officials-opted-for-rate-boost-over-hold-minutes-say-0cf73c18">[WSJ]</a></blockquote>
 
-<b>13. S&P, Nvidia 신용등급 하향...내부통제 조사가 부담으로 작용</b>
-<blockquote>S&P는 Nvidia의 신용등급을 한 단계 낮췄다. 신용평가사는 이 반도체 업체의 내부통제를 둘러싼 조사를 강등 배경으로 들었다.
-<a href="https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54">[WSJ]</a></blockquote>
+<b>13. 캐나다 10월 GDP 0.2% 반등...11월 선행치는 0.1% 감소로 둔화 조짐</b>
+<blockquote>Statistics Canada에 따르면 10월 GDP는 전월 대비 0.2% 증가해 9월의 0.3% 위축을 일부 만회했다. 다만 11월 선행 추정치는 0.1% 감소해 성장세가 다시 약해지는 모습이다.
+<a href="https://www.wsj.com/economy/canada-gdp-tracking-weaker-after-return-to-growth-in-october-e6f8ec8c">[WSJ]</a></blockquote>
 
-<b>14. Jensen Huang "100% 복귀"...칩 밀반출 차단 약속하며 Alice Huang 스캔들 수습 나서</b>
-<blockquote>Nvidia CEO Jensen Huang은 팟캐스트에 출연해 자신이 "100% 돌아왔다"고 밝혔다. Alice Huang 스캔들 이후 한층 높은 책임 의식으로 임하겠다며 칩 밀반출 방지에 힘쓰겠다고 다짐했다.
-<a href="https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f">[WSJ]</a></blockquote>
+<b>14. BoJ, 당분간 분기별 금리 인상 기조 유지...FT Monetary Policy Radar 전망</b>
+<blockquote>FT의 Monetary Policy Radar 팀은 12월 BoJ 전망에서 일본은행이 당분간 분기마다 금리를 올리는 기존 속도를 유지할 것으로 내다봤다. 통화정책 경로의 연속성에 무게를 둔 분석이다.
+<a href="https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5">[FT]</a></blockquote>
 
-<b>15. 월가가 꼽은 2027년 최대 공포는 AI발 사이버 공격...주가에도 부담</b>
-<blockquote>최근 해킹 사고가 잇따르면서 최악의 상황은 아직 오지 않았다는 경고가 커지고 있다. 이런 우려는 주가를 짓누르는 요인으로도 작용하고 있다.
-<a href="https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8">[WSJ]</a></blockquote>
+<b>15. 트럼프 "이란 군사행동 임박 안 해"...유가 전일 상승분 반납</b>
+<blockquote>트럼프 대통령이 이란에 대한 즉각적인 군사행동 계획이 없다고 밝히면서 원유 선물이 전일 상승분을 되돌렸다. 중동발 에너지 수송 위협은 여전하지만 리스크 프리미엄은 낮아졌다. EIA 집계로는 미국 원유 재고가 수입 증가와 수출 감소로 늘었고, 정제설비가 풀가동에 가까운 가운데 석유제품 재고도 증가했다.
+<a href="https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a">[WSJ]</a> <a href="https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52">[WSJ]</a> <a href="https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8">[WSJ]</a></blockquote>
 
-<b>16. FT Monetary Policy Radar, Fed 2027년 상반기 추가 긴축 시나리오 제시...12월 전망</b>
-<blockquote>FT의 Monetary Policy Radar 팀이 12월 Federal Reserve 시나리오를 내놨다. 2027년 상반기에 Fed가 긴축을 더 단행하는 경로를 제시했다.
-<a href="https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47">[FT]</a></blockquote>
+<b>16. 美 천연가스 선물 하락 마감...1월 초 한파 예보 약화</b>
+<blockquote>미국 천연가스 선물은 1월 초 기상 전망에서 추위가 누그러지면서 하락 마감했다. 난방 수요 기대가 후퇴한 영향이다.
+<a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e">[WSJ]</a></blockquote>
 
-<b>17. 미 소비자신뢰지수 92.2로 급락...시장 변동성에 11월 회복세 꺾여</b>
-<blockquote>Conference Board의 12월 소비자신뢰지수는 92.2로, 하향 수정된 11월 수치(102.4)에서 10포인트 넘게 떨어졌다. 시장 변동성이 소비심리 회복 흐름에 찬물을 끼얹은 모습이다.
-<a href="https://www.wsj.com/economy/central-banking/u-s-consumer-confidence-reverses-from-november-recovery-c83d2dff">[WSJ]</a></blockquote>
+<b>17. 월가 "2027년 유가 하락"...중동 수출 복귀하지만 정제능력 부족은 여전</b>
+<blockquote>월가 주요 은행들은 중동 원유 수출이 재개되면서 내년 유가가 떨어질 것으로 내다봤다. 애널리스트들은 원유 공급은 늘겠지만 정제설비 부족 현상은 계속될 것으로 보고 있다.
+<a href="https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294">[FT]</a></blockquote>
 
-<b>18. 유로, 10여 년 만의 최대 연간 하락 눈앞...프랑스 국채 매도·에너지 고가가 발목</b>
-<blockquote>유로화가 연간 기준으로 10년 넘게 만에 가장 큰 낙폭을 기록할 전망이다. 프랑스 채권시장의 매도세와 높은 에너지 가격이 지난해 상승분의 대부분을 되돌렸다.
-<a href="https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602">[FT]</a></blockquote>
+<b>18. 이라크 새 실력자, 美·이란 전쟁 틈에 입지 강화...이란은 영향력 견제 나서</b>
+<blockquote>트럼프 대통령이 이라크 총리의 위상을 띄워주는 가운데 이란은 그의 영향력을 꺾으려 하고 있다. 미국과 이란의 전쟁 국면에서 이라크의 새 지도자가 정치적 수혜를 보고 있다는 Economist의 분석이다.
+<a href="https://www.economist.com/middle-east-and-africa/2026/12/23/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran">[Economist]</a></blockquote>
 
-<b>19. 유럽 은행주, 2022년 이후 최악의 한 해...공공부채·AI 사이버 리스크 부담</b>
-<blockquote>유럽 은행주가 2022년 이후 가장 부진한 연간 성적을 낼 처지다. 공공부채 증가에 대한 우려와 AI 관련 사이버 위험이 업종 전반을 눌렀다.
-<a href="https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f">[FT]</a></blockquote>
+<b>19. 러시아, 크리스마스 휴전 직전 우크라 대규모 공습...최소 16명 사망</b>
+<blockquote>러시아가 트럼프 대통령이 제안한 크리스마스이브 2일 휴전이 시작되기 직전 우크라이나를 폭격했다. 현지 당국은 최소 16명이 숨졌다고 밝혔다. 휴전을 앞두고 벌어진 공습이어서 협상 분위기에 미칠 영향이 주목된다.
+<a href="https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f">[FT]</a></blockquote>
 
-<b>20. Meloni, 총선 앞두고 감세 카드...이탈리아 하원, 2027 예산안 통과</b>
-<blockquote>이탈리아 하원이 2027년 예산안을 승인했다. 예산안에는 어려움을 겪는 가계를 돕는 일부 지원책이 담겼으며, Meloni 정부가 선거를 앞두고 유권자 달래기에 나선 것이라는 해석이 나온다.
-<a href="https://www.ft.com/content/64d149a4-9903-4c2e-8a02-4d039f3d6792">[FT]</a></blockquote>
+<b>20. 헤즈볼라, 베이루트 도로 봉쇄...레바논 시위 격화에 정정 불안 고조</b>
+<blockquote>레바논 수도 베이루트에서 시위가 거세지는 가운데 헤즈볼라가 도로를 막았다. 헤즈볼라는 크리스마스 트리 방화 사건과 선을 그었으나, 레바논 총리는 이란이 후원하는 이 조직이 '불화'를 조장한다고 비난했다.
+<a href="https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0">[FT]</a></blockquote>
 
-<b>21. 캐나다 11월 제조업 출하 0.3% 증가 추정...전월 대비 소폭 개선</b>
-<blockquote>Statistics Canada에 따르면 11월 제조업 출하는 전월보다 0.3% 늘어난 것으로 추정됐다.
-<a href="https://www.wsj.com/economy/canada-factory-sales-seen-up-in-november-31b1a936">[WSJ]</a></blockquote>
-
-<b>22. KB Home 4분기 매출 9% 감소...고금리에 주택시장 부진 심화</b>
-<blockquote>미국 주택건설업체 KB Home의 4분기 매출은 9% 줄어든 15억 4천만 달러로 집계됐다. 높은 금리가 주택시장 침체를 더 키웠다는 설명이다.
-<a href="https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a">[WSJ]</a></blockquote>
-
-<b>23. 2027년 원유 공급과잉 전망에 WSJ "속단은 이르다"</b>
-<blockquote>애널리스트들 사이에서는 2027년 원유 시장이 공급과잉에 빠질 것이라는 전망이 우세하다. WSJ는 이런 시각에 의문을 제기하며 단정하기 이르다고 짚었다.
-<a href="https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e">[WSJ]</a></blockquote>
-
-<b>24. 미 천연가스 선물, 3거래일 만에 반등...기온 하락 전망에 난방 수요 부각</b>
-<blockquote>미국 천연가스 선물이 3거래일 연속 하락세를 마치고 반등했다. 기상 모델이 다소 추운 날씨를 예상하면서 주말을 앞두고 난방 수요가 늘 것이라는 기대가 반영됐다.
-<a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-recover-some-ground-c9ff47c8">[WSJ]</a></blockquote>
-
-<b>25. 칠레, Anglo 직원 형사 고발...Los Bronces 광산 오염에 세계 최대 구리 생산국 여론 악화</b>
-<blockquote>칠레 정부가 수질 오염 사태와 관련해 Anglo 직원들을 형사 고발했다. Los Bronces 광산에서 오염 물질이 유출되면서 수도권을 중심으로 시민 분노가 커졌다.
-<a href="https://www.ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3">[FT]</a></blockquote>
-
-<b>26. 영국 전력망 운영사 Neso, 추가 자금 필요 경고...계통 운영비 급등</b>
-<blockquote>영국 전력 계통을 관리하는 Neso가 재무 경고를 내놨다. 전력 시스템 운영 부담이 커지며 비용이 급증한 탓에 추가 자금이 필요할 가능성이 크다.
-<a href="https://www.ft.com/content/fc7767dd-7542-4e63-a154-b8c18dcee5a9">[FT]</a></blockquote>
-
-<b>27. Shell, Silicon Ranch 지분 Apollo에 14.6억 달러 매각...주유소·편의점으로 투자 무게 이동</b>
-<blockquote>Shell은 Silicon Ranch 지분을 Apollo에 14억 6천만 달러에 넘기기로 했다. 미국 내 방대한 주유소·편의점 네트워크처럼 더 높은 수익이 기대되는 분야로 투자를 돌리기 위한 조치다.
-<a href="https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d">[WSJ]</a></blockquote>
+<b>21. 후티, 예멘 임시수도 아덴 사실상 포위...내전 판세 분수령</b>
+<blockquote>예멘 후티 반군이 정부의 사실상 수도인 아덴을 거의 둘러싼 것으로 전해졌다. 이번 전투가 예멘의 앞날을 가를 수 있다는 평가다.
+<a href="https://www.ft.com/content/25dc66ad-2f89-4e09-b119-9bf270186318">[FT]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
