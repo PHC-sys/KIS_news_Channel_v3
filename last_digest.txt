@@ -4,101 +4,29 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 기초소재 Market Talk, 금 선물 동향 점검...연말 원자재 시황 코멘트 집약</b>
-<blockquote>WSJ가 기초소재 업종을 다룬 Market Talk 모음을 내놨다. 금 선물 등 원자재 시장을 둘러싼 업계 코멘트와 분석이 담겼다.
-<a href="https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b">[WSJ]</a></blockquote>
+<b>1. 트럼프, 대중 반도체 규제안 서명...중국 "공급망 대충격" 경고에 무역휴전 균열</b>
+<blockquote>중국 상무부는 트럼프 대통령이 무역휴전 국면에서도 반도체 규제안에 서명한 데 대해 공급망에 "대규모 충격"이 불가피하다며 반발했다. 관세 부담도 도마에 올랐다. WSJ 칼럼은 자동차 관세의 비용을 $1,030억으로 추산했으며, 여기에는 철강·알루미늄에 붙는 국경세가 포함되지 않았다고 지적했다.
+<a href="https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2">[FT]</a> <a href="https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786">[WSJ]</a></blockquote>
 
-<b>2. 에너지·유틸리티 Market Talk, 원유 선물·Brookfield Infrastructure 주목...연휴 앞 에너지 시황 점검</b>
-<blockquote>WSJ가 에너지·유틸리티 업종 Market Talk 모음을 공개했다. 원유 선물과 Brookfield Infrastructure Partners 등이 주요 분석 대상으로 올랐다.
-<a href="https://www.wsj.com/business/energy-utilities-roundup-market-talk-698b32fc">[WSJ]</a></blockquote>
+<b>2. 핀란드 영공서 러시아 순항미사일 추정 물체 격추...NATO 우발적 확전 우려 부각</b>
+<blockquote>핀란드 정부는 이번 주 격추한 물체가 러시아 순항미사일일 가능성이 높다고 밝혔다. FT는 러시아가 NATO 영공을 침범한 사례가 잇따르는 가운데 가장 최근에 발생한 사건이라고 짚었다. 유럽 정상들은 우발적 침범이라도 우크라이나 전쟁이 의도치 않게 확전될 위험이 크다고 경고했다. 키이우에서는 러시아의 공격 규모가 유례없이 커진 속에서 시민들이 정전을 감수하며 크리스마스를 보냈다.
+<a href="https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6">[FT]</a> <a href="https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428">[WSJ]</a> <a href="https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51">[WSJ]</a></blockquote>
 
-<b>3. 트럼프, 칩 수출통제법에 마지못해 서명...미중 휴전 와중 대중 규제 현실화</b>
-<blockquote>트럼프 대통령이 내키지 않는 기색을 보이면서도 반도체 수출통제 법안에 서명하기로 했다. 같은 날 폭우와 강풍이 미국 연휴 여행길을 덮쳐 항공 차질이 빚어졌다는 소식도 함께 전해졌다.
-<a href="https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582">[WSJ]</a></blockquote>
+<b>3. 월가, 금값 연말 급락 뒤 2027년 반등 전망...연준 완화·중앙은행 수요가 근거</b>
+<blockquote>월가 주요 은행들은 연말 들어 금 가격이 가파르게 떨어졌지만 2027년에는 회복세를 보일 것으로 내다봤다. 미국 통화정책 완화 기조에 중앙은행과 ETF의 매수세가 이어지는 점이 가격을 끌어올릴 요인으로 꼽혔다.
+<a href="https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d">[FT]</a></blockquote>
 
-<b>4. 트럼프 "거부권 안 쓴다"...AI칩 대중 수출통제, 취약한 무역휴전에 변수</b>
-<blockquote>트럼프 대통령은 중국을 겨냥한 AI 칩 수출통제 법안에 거부권을 행사하지 않겠다고 밝혔다. 이 법안이 "많은 문제를 일으킬 것"이라고 인정하면서도 서명 방침을 굽히지 않았다. 불안한 무역휴전 국면에서 나온 결정이라는 점이 눈에 띈다.
-<a href="https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2">[FT]</a></blockquote>
+<b>4. 미국 프리미엄 카드 경쟁 격화...AmEx에는 막대한 비용 부담</b>
+<blockquote>카드사들이 연회비 $500 이상을 기꺼이 내는 고객을 확보하려는 경쟁에 속도를 내면서, American Express가 상당한 비용을 떠안게 됐다고 WSJ는 전했다. 기업들이 열성 고객에게 프리미엄 구독과 각종 혜택을 제공해 매출의 상당 부분을 의존하는 흐름도 확산하고 있다. 한편 WSJ 오피니언은 1978년 사실상 이뤄진 카드업계 규제 완화가 중산층 소비자에게 이득이 됐다며 높은 카드 금리를 옹호했다.
+<a href="https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5">[WSJ]</a> <a href="https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617">[WSJ]</a> <a href="https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61">[WSJ]</a></blockquote>
 
-<b>5. 트럼프, 대중 칩 수출 제한 법안 서명 수순...자국 반도체 산업 타격·무역전쟁 불씨 우려</b>
-<blockquote>트럼프 대통령은 이 법안이 미국 반도체 산업에 해가 되고 중국과의 무역전쟁을 촉발할 수 있다며 앞서 비판적 입장을 보였다. 그럼에도 중국으로의 칩 수출을 제한하는 이 법안에 서명할 것으로 WSJ는 전했다.
-<a href="https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372">[WSJ]</a></blockquote>
+<b>5. Amazon, AI 쇼핑 에이전트에 문호 개방...광고 매출 위협 감수</b>
+<blockquote>Amazon이 AI 에이전트 업체 Instinct와 손잡고 자사 상품을 추천하는 방식으로 AI 쇼핑 비서에 길을 열었다. 광고 매출이 줄어들 수 있다는 우려에도 Meta, OpenAI와 제휴하는 방안을 논의 중인 것으로 알려졌다.
+<a href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191">[FT]</a></blockquote>
 
-<b>6. 달러, 주요 통화 대비 보합...전 거래일 강세 뒤 숨 고르기</b>
-<blockquote>달러는 주요 통화 바스켓 대비 큰 변동 없이 거래됐다. 직전 거래일 강세를 보인 뒤 관망 흐름이 이어졌다.
-<a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2">[WSJ]</a></blockquote>
-
-<b>7. 국제유가 혼조 마감...중동 확전 우려 완화 vs 미 원유재고 예상 밖 증가</b>
-<blockquote>연휴를 앞두고 유가는 혼조세로 거래를 마쳤다. 장중 대부분은 약세였는데, 중동 군사 충돌 확대 우려가 누그러진 데다 미국 원유재고가 예상과 달리 늘어난 점이 시장에 소화됐다.
-<a href="https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1">[WSJ]</a></blockquote>
-
-<b>8. 유가, 연휴 단축주 소폭 상승 마감...중동 완화에도 페르시아만 해상 공격 불안 잔존</b>
-<blockquote>원유 선물은 연휴로 거래일이 줄어든 한 주를 완만한 오름세로 마쳤다. 중동 군사 확전 우려가 가라앉으며 하방 압력이 생겼지만, 페르시아만 선박 공격이 늘어날 수 있다는 걱정이 이를 상쇄했다.
-<a href="https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132">[WSJ]</a></blockquote>
-
-<b>9. 미 천연가스 선물 이틀 연속 하락...1월 초까지 온화한 날씨 예보가 압박</b>
-<blockquote>미국 천연가스 선물이 2거래일 연속 떨어졌다. 시장이 크리스마스 연휴 너머를 내다보며 1월 초까지 비교적 포근한 날씨가 이어질 것이라는 예보를 가격에 반영했다.
-<a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7">[WSJ]</a></blockquote>
-
-<b>10. 미 증시, 크리스마스이브 단축장 상승 마감...미중 휴전 6개월 연장에 산타랠리 기대</b>
-<blockquote>미국 증시는 짧게 열린 크리스마스이브 거래를 오름세로 마쳤다. 백악관이 중국과의 무역휴전을 6개월 연장한 데 투자자들이 환호하며 산타랠리 구간에 진입했다는 평가가 나왔다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde">[WSJ]</a></blockquote>
-
-<b>11. 금·은 이틀 연속 상승...유가·달러 약세에 반등 이어가</b>
-<blockquote>Comex 금 선물은 0.8% 오른 채 마감했고, 은은 2.3% 뛰었다. 두 귀금속 모두 2거래일 연속 상승세를 나타냈으며, 같은 시간 유가와 달러는 내림세를 보였다.
-<a href="https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b">[WSJ]</a></blockquote>
-
-<b>12. 무역휴전이 증시 랠리 연장 견인...국채 수익률은 높은 수준 지속</b>
-<blockquote>미중 무역휴전 연장이 주가 상승세를 이어가는 동력이 됐다. 수익률은 여전히 높은 수준에 머물러 있고, Anthropic 관련 내용도 함께 다뤄졌다.
-<a href="https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb">[WSJ]</a></blockquote>
-
-<b>13. 유럽, 에너지망 공격 방어 총력...러시아 우크라 타격 이후 사이버·사보타주 대비</b>
-<blockquote>러시아의 우크라이나 공습을 계기로 NATO와 EU가 에너지 인프라 보호에 속도를 내고 있다. 사이버 공격이나 사보타주가 역내 군사력과 경제를 마비시키는 일이 없도록 하겠다는 취지다.
-<a href="https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3">[WSJ]</a></blockquote>
-
-<b>14. 미 민주당 "쿠바 군사행동 반대"...트럼프 타격 검토에 정치권 충돌 예고</b>
-<blockquote>트럼프 대통령이 쿠바를 향한 강경 발언 수위를 높이며 공습 가능성을 저울질하는 가운데, 미국 민주당이 어떤 형태의 대쿠바 군사행동에도 반대하겠다고 밝혔다.
-<a href="https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1">[FT]</a></blockquote>
-
-<b>15. 전 BP CEO, 원자재 트레이더 Mercuria 회장 내정...에너지 업계 인사 이동</b>
-<blockquote>Murray Auchincloss 전 BP CEO가 원자재 트레이딩 업체 Mercuria의 회장직에 오를 예정이다. 그는 2025년 12월 BP CEO 자리에서 교체된 바 있다.
-<a href="https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1">[FT]</a></blockquote>
-
-<b>16. 미 증시, 미중 휴전 연장에 상승...크리스마스이브 단축장서 여름까지 휴전 합의</b>
-<blockquote>미국과 중국이 무역휴전을 여름까지 연장하기로 합의하면서 단축 거래된 크리스마스이브 증시가 올랐다.
-<a href="https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4">[WSJ]</a></blockquote>
-
-<b>17. 러-우, 이틀간 크리스마스 휴전 돌입...대규모 러시아 폭격 직후 불안한 소강</b>
-<blockquote>러시아와 우크라이나가 이틀간의 크리스마스 휴전을 시작했다. 우크라이나 도시들에 러시아의 대규모 폭격이 쏟아진 다음 날 이뤄진 휴전이라 지속 여부가 불투명하다는 평가다.
-<a href="https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae">[WSJ]</a></blockquote>
-
-<b>18. 캐나다 11월 도매판매 1.3% 증가 추정...10월 감소분 만회</b>
-<blockquote>Statistics Canada의 속보치에 따르면 11월 도매판매는 전월보다 1.3% 늘어난 것으로 추정됐다. 10월 감소세에서 반등하는 흐름이다.
-<a href="https://www.wsj.com/business/retail/canada-wholesale-sales-estimated-to-have-risen-in-november-6734d60b">[WSJ]</a></blockquote>
-
-<b>19. 러-우 휴전 대체로 유지...양측 모두 위반 주장, 전투 강도는 약화</b>
-<blockquote>트럼프 대통령이 중재한 크리스마스 휴전이 대체로 지켜지며 교전 강도가 낮아졌다. 다만 양측 모두 상대의 휴전 위반이 있었다고 보고했다.
-<a href="https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c">[FT]</a></blockquote>
-
-<b>20. 내년 AI 판도는 '현금이 왕'...2027 기업 기술 트렌드 점검</b>
-<blockquote>WSJ CIO Journal은 AI 분야에서 현금이 핵심 자원이 될 것이라고 짚었다. 2027년 기업 IT 시장을 형성할 추가 흐름도 함께 소개했다.
-<a href="https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1">[WSJ]</a></blockquote>
-
-<b>21. 중국, 해안경비대로 대만 포위망 조이기...'아나콘다 전략' 통일 압박 강화</b>
-<blockquote>Economist는 중국이 대만 주변에 해안경비대를 보내 압박 수위를 높이고 있다고 분석했다. 서서히 조여 들어가는 이른바 '아나콘다 전략'으로 대만 통일을 노린다는 설명이다.
-<a href="https://www.economist.com/china/2026/12/24/china-has-an-anaconda-strategy-for-unifying-with-taiwan">[Economist]</a></blockquote>
-
-<b>22. 중국 반도체 업계 "강력 대응" 촉구...미 칩 법안에 휴전 연장 이면 긴장</b>
-<blockquote>미중이 무역휴전을 6개월 연장한 가운데, 중국 반도체 업계 단체가 미국의 칩 관련 법안에 강력하게 대응해야 한다고 촉구했다.
-<a href="https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a">[WSJ]</a></blockquote>
-
-<b>23. 미중 무역휴전 7월까지 연장...Fed 선호 물가지표는 3년 만의 최고</b>
-<blockquote>미국과 중국이 무역휴전 시한을 7월까지 늘렸다. 같은 날 Fed가 선호하는 인플레이션 지표가 3년 내 가장 높은 수준을 기록했다는 소식도 전해졌다.
-<a href="https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a">[WSJ]</a></blockquote>
-
-<b>24. 트럼프, 쿠바 무력 사용 저울질...핵심 참모들은 리스크 경고</b>
-<blockquote>트럼프 대통령이 쿠바에 대한 군사력 사용을 검토 중이며, 주요 참모들은 그 위험성을 경고하고 있다고 WSJ가 보도했다.
-<a href="https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d">[WSJ]</a></blockquote>
+<b>6. 의회 금지 조치에 $300억 대마 유래 THC 산업 붕괴...농업법 허점 소멸</b>
+<blockquote>농업법의 허점을 믿고 사업을 키워온 대마 유래 THC 기업들이 의회가 해당 제품을 금지하면서 존립 위기에 몰렸다. 시장 규모 $300억에 달하는 업계가 무너지고 있다고 WSJ는 전했다.
+<a href="https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e">[WSJ]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
