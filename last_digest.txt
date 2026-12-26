@@ -4,29 +4,33 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 트럼프, 대중 반도체 규제안 서명...중국 "공급망 대충격" 경고에 무역휴전 균열</b>
-<blockquote>중국 상무부는 트럼프 대통령이 무역휴전 국면에서도 반도체 규제안에 서명한 데 대해 공급망에 "대규모 충격"이 불가피하다며 반발했다. 관세 부담도 도마에 올랐다. WSJ 칼럼은 자동차 관세의 비용을 $1,030억으로 추산했으며, 여기에는 철강·알루미늄에 붙는 국경세가 포함되지 않았다고 지적했다.
-<a href="https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2">[FT]</a> <a href="https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786">[WSJ]</a></blockquote>
+<b>1. Houthi, 사우디 수도 타격...에너지 인프라 겨냥 맞공격에 중동 확전 가속</b>
+<blockquote>Houthi의 공격으로 사우디 수도에서 2명이 숨졌다. 사우디가 Houthi의 에너지 인프라를 표적으로 삼는 가운데 전쟁이 확대되는 국면에서 나온 공격이다. 이라크에서는 Kataib Hizbollah가 바그다드 주재 미국 대사관과 Ali al-Zaidi 총리의 사업체를 위협하고 나서, 총리가 무장세력을 정부 통제 아래 두려는 시도와 맞물려 긴장이 고조되고 있다.
+<a href="https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a">[WSJ]</a> <a href="https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363">[FT]</a></blockquote>
 
-<b>2. 핀란드 영공서 러시아 순항미사일 추정 물체 격추...NATO 우발적 확전 우려 부각</b>
-<blockquote>핀란드 정부는 이번 주 격추한 물체가 러시아 순항미사일일 가능성이 높다고 밝혔다. FT는 러시아가 NATO 영공을 침범한 사례가 잇따르는 가운데 가장 최근에 발생한 사건이라고 짚었다. 유럽 정상들은 우발적 침범이라도 우크라이나 전쟁이 의도치 않게 확전될 위험이 크다고 경고했다. 키이우에서는 러시아의 공격 규모가 유례없이 커진 속에서 시민들이 정전을 감수하며 크리스마스를 보냈다.
-<a href="https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6">[FT]</a> <a href="https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428">[WSJ]</a> <a href="https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51">[WSJ]</a></blockquote>
+<b>2. 케냐, 아프리카 산유국 대열 합류...장기적으로 경제 체질 개선 기대</b>
+<blockquote>케냐가 아프리카에서 늘어나고 있는 산유국 대열에 이름을 올렸다. Economist는 이번 원유 생산 진입이 케냐 경제에 장기적으로 도움이 될 수 있다고 짚었다. 아프리카 산유국이 점차 늘어나는 흐름 속에 케냐가 새롭게 합류한 모양새다.
+<a href="https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers">[Economist]</a></blockquote>
 
-<b>3. 월가, 금값 연말 급락 뒤 2027년 반등 전망...연준 완화·중앙은행 수요가 근거</b>
-<blockquote>월가 주요 은행들은 연말 들어 금 가격이 가파르게 떨어졌지만 2027년에는 회복세를 보일 것으로 내다봤다. 미국 통화정책 완화 기조에 중앙은행과 ETF의 매수세가 이어지는 점이 가격을 끌어올릴 요인으로 꼽혔다.
-<a href="https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d">[FT]</a></blockquote>
+<b>3. 러시아, 휴전 종료와 함께 우크라이나 미사일 공습...키이우 전력·수도 끊겨</b>
+<blockquote>휴전이 끝나자마자 러시아가 우크라이나를 향해 미사일 공격을 퍼부었다. 이번 공습으로 최소 1명이 숨지고 13명이 다쳤다. 키이우 일부 지역은 전기와 수돗물 공급이 끊겼다.
+<a href="https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e">[FT]</a></blockquote>
 
-<b>4. 미국 프리미엄 카드 경쟁 격화...AmEx에는 막대한 비용 부담</b>
-<blockquote>카드사들이 연회비 $500 이상을 기꺼이 내는 고객을 확보하려는 경쟁에 속도를 내면서, American Express가 상당한 비용을 떠안게 됐다고 WSJ는 전했다. 기업들이 열성 고객에게 프리미엄 구독과 각종 혜택을 제공해 매출의 상당 부분을 의존하는 흐름도 확산하고 있다. 한편 WSJ 오피니언은 1978년 사실상 이뤄진 카드업계 규제 완화가 중산층 소비자에게 이득이 됐다며 높은 카드 금리를 옹호했다.
-<a href="https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5">[WSJ]</a> <a href="https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617">[WSJ]</a> <a href="https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61">[WSJ]</a></blockquote>
+<b>4. 미국 기업의 가격 책정 관행...연준 통화정책에 부담 요인으로</b>
+<blockquote>WSJ는 미국 기업들의 오랜 가격 책정 습관이 연준(Fed)에 만만치 않은 과제를 안기고 있다고 짚었다. 기업의 가격 결정 방식이 물가 안정을 추구하는 통화당국의 정책 운용 환경을 까다롭게 만든다는 분석이다.
+<a href="https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2">[WSJ]</a></blockquote>
 
-<b>5. Amazon, AI 쇼핑 에이전트에 문호 개방...광고 매출 위협 감수</b>
-<blockquote>Amazon이 AI 에이전트 업체 Instinct와 손잡고 자사 상품을 추천하는 방식으로 AI 쇼핑 비서에 길을 열었다. 광고 매출이 줄어들 수 있다는 우려에도 Meta, OpenAI와 제휴하는 방안을 논의 중인 것으로 알려졌다.
-<a href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191">[FT]</a></blockquote>
+<b>5. 글로벌 실질 주택가격, 2008년 이후 최장 하락세...고금리·가계 부담이 부동산 압박</b>
+<blockquote>글로벌 실질 주택가격이 2008년 이후 가장 긴 하락 흐름을 이어가고 있다. 금리 상승과 가계 지출 부담이 여러 나라의 부동산 시장을 짓누르고 있다. 반면 플로리다 Naples에서는 고령층을 중심으로 한 부유층이 유입되며 집값이 오르고 생산연령 인구는 빠져나가, 고령 주민에게 서비스를 제공할 젊은 인력을 구하는 데 애를 먹고 있다.
+<a href="https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759">[FT]</a> <a href="https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0">[WSJ]</a></blockquote>
 
-<b>6. 의회 금지 조치에 $300억 대마 유래 THC 산업 붕괴...농업법 허점 소멸</b>
-<blockquote>농업법의 허점을 믿고 사업을 키워온 대마 유래 THC 기업들이 의회가 해당 제품을 금지하면서 존립 위기에 몰렸다. 시장 규모 $300억에 달하는 업계가 무너지고 있다고 WSJ는 전했다.
-<a href="https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e">[WSJ]</a></blockquote>
+<b>6. 트럼프의 그린란드 발언 1년...미국 신뢰도 손상 남겼다</b>
+<blockquote>트럼프 대통령이 그린란드를 이미 미국 땅처럼 여기는 듯한 태도를 보이고 있다고 Economist가 전했다. 그린란드 사태가 불거진 지 1년이 지난 지금, 이 일련의 소동이 미국의 대외 신뢰도에 타격을 입혔다는 평가다.
+<a href="https://www.economist.com/europe/2026/12/26/donald-trump-thinks-greenland-is-american-now">[Economist]</a></blockquote>
+
+<b>7. 뉴멕시코 법무장관, Meta로부터 수십억 달러 받아내...빅테크 규제 공백 메우나</b>
+<blockquote>Raúl Torrez 뉴멕시코 법무장관이 Meta를 상대로 수십억 달러를 받아냈고, AI 경쟁을 핵무기에 비유하는 등 빅테크 견제에 앞장서고 있다. 비판론자들은 그가 일자리를 쫓아내고 있다고 지적하는 반면, 지지자들은 워싱턴이 손 놓은 빈자리를 채우고 있다고 평가한다.
+<a href="https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb">[WSJ]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
