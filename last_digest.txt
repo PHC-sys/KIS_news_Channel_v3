@@ -4,33 +4,57 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. Houthi, 사우디 수도 타격...에너지 인프라 겨냥 맞공격에 중동 확전 가속</b>
-<blockquote>Houthi의 공격으로 사우디 수도에서 2명이 숨졌다. 사우디가 Houthi의 에너지 인프라를 표적으로 삼는 가운데 전쟁이 확대되는 국면에서 나온 공격이다. 이라크에서는 Kataib Hizbollah가 바그다드 주재 미국 대사관과 Ali al-Zaidi 총리의 사업체를 위협하고 나서, 총리가 무장세력을 정부 통제 아래 두려는 시도와 맞물려 긴장이 고조되고 있다.
-<a href="https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a">[WSJ]</a> <a href="https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363">[FT]</a></blockquote>
+<b>1. 트럼프, 대중 칩 수출통제법 수용하며 "대만 침공 불가피" 경고...미중 기술 갈등 격화 신호</b>
+<blockquote>트럼프 대통령은 의회를 통과한 대중 수출통제 법안이 "3차 세계대전"으로 이어질 수 있다고 경고했다. 다만 법안이 그대로 법으로 확정되도록 두겠다는 입장이다. 중국의 대만 침공이 "불가피하다"는 발언도 함께 나와 반도체 공급망과 대만 리스크가 다시 부각됐다.
+<a href="https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4">[WSJ]</a></blockquote>
 
-<b>2. 케냐, 아프리카 산유국 대열 합류...장기적으로 경제 체질 개선 기대</b>
-<blockquote>케냐가 아프리카에서 늘어나고 있는 산유국 대열에 이름을 올렸다. Economist는 이번 원유 생산 진입이 케냐 경제에 장기적으로 도움이 될 수 있다고 짚었다. 아프리카 산유국이 점차 늘어나는 흐름 속에 케냐가 새롭게 합류한 모양새다.
-<a href="https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers">[Economist]</a></blockquote>
+<b>2. 대중 수출통제법, 트럼프 서명 없이 발효...서명 공언 뒤집은 배경에 '미국에 위험' 판단</b>
+<blockquote>트럼프 대통령이 중국 수출통제 법안에 서명하지 않고 법으로 발효되게 하겠다고 밝혔다. 당초 서명하겠다던 입장을 뒤집은 것으로, 이 법안이 미국에 "나쁘고 위험하다"는 이유를 들었다. 서명 없이 발효되는 이례적 경로를 택하면서 법안을 둘러싼 정책 혼선이 부각된다.
+<a href="https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d">[FT]</a></blockquote>
 
-<b>3. 러시아, 휴전 종료와 함께 우크라이나 미사일 공습...키이우 전력·수도 끊겨</b>
-<blockquote>휴전이 끝나자마자 러시아가 우크라이나를 향해 미사일 공격을 퍼부었다. 이번 공습으로 최소 1명이 숨지고 13명이 다쳤다. 키이우 일부 지역은 전기와 수돗물 공급이 끊겼다.
-<a href="https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e">[FT]</a></blockquote>
+<b>3. 트럼프 집권 후 미국발 무역장벽 급증...한번 세운 규제는 되돌리기 어렵다</b>
+<blockquote>Global Trade Alert 전문가들에 따르면 트럼프 대통령 복귀 이후 미국이 무역을 저해하는 조치를 대폭 늘린 것으로 나타났다. 과거 사례를 보면 이런 무역 규제는 한번 도입되면 철회하기가 쉽지 않았다. 관세와 각종 장벽이 일시적 협상 카드를 넘어 구조적으로 굳어질 가능성이 거론된다.
+<a href="https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19">[WSJ]</a></blockquote>
 
-<b>4. 미국 기업의 가격 책정 관행...연준 통화정책에 부담 요인으로</b>
-<blockquote>WSJ는 미국 기업들의 오랜 가격 책정 습관이 연준(Fed)에 만만치 않은 과제를 안기고 있다고 짚었다. 기업의 가격 결정 방식이 물가 안정을 추구하는 통화당국의 정책 운용 환경을 까다롭게 만든다는 분석이다.
-<a href="https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2">[WSJ]</a></blockquote>
+<b>4. 미국, 오픈 AI 모델 경쟁서 중국 추격 나서...Amazon·Nvidia 등 가세</b>
+<blockquote>Amazon과 Nvidia 등 미국 기업들이 오픈 AI 모델 분야에서 중국과의 경쟁에 본격적으로 뛰어들고 있다. 미국이 이 분야에서 중국을 앞설 수 있을지가 관건이라고 Economist는 짚었다. 미중 기술 경쟁의 무대가 AI 모델로 넓어지는 흐름이다.
+<a href="https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models">[Economist]</a></blockquote>
 
-<b>5. 글로벌 실질 주택가격, 2008년 이후 최장 하락세...고금리·가계 부담이 부동산 압박</b>
-<blockquote>글로벌 실질 주택가격이 2008년 이후 가장 긴 하락 흐름을 이어가고 있다. 금리 상승과 가계 지출 부담이 여러 나라의 부동산 시장을 짓누르고 있다. 반면 플로리다 Naples에서는 고령층을 중심으로 한 부유층이 유입되며 집값이 오르고 생산연령 인구는 빠져나가, 고령 주민에게 서비스를 제공할 젊은 인력을 구하는 데 애를 먹고 있다.
-<a href="https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759">[FT]</a> <a href="https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0">[WSJ]</a></blockquote>
+<b>5. AI 부채 CDS 비용 사상 최고...연중 오름세 이어 최근 수주 신고점 경신</b>
+<blockquote>AI 관련 부채의 부도 위험을 보장하는 CDS(신용부도스와프) 비용이 연중 계속 올라 최근 몇 주 사이 사상 최고치를 새로 썼다. AI 투자 확대 과정에서 쌓인 부채에 대한 시장의 경계감이 커지고 있음을 보여준다.
+<a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de">[FT]</a></blockquote>
 
-<b>6. 트럼프의 그린란드 발언 1년...미국 신뢰도 손상 남겼다</b>
-<blockquote>트럼프 대통령이 그린란드를 이미 미국 땅처럼 여기는 듯한 태도를 보이고 있다고 Economist가 전했다. 그린란드 사태가 불거진 지 1년이 지난 지금, 이 일련의 소동이 미국의 대외 신뢰도에 타격을 입혔다는 평가다.
-<a href="https://www.economist.com/europe/2026/12/26/donald-trump-thinks-greenland-is-american-now">[Economist]</a></blockquote>
+<b>6. 메가캡 기술주 다시 증시 주도권 탈환...'매그니피센트 7' 틀은 벗어났다</b>
+<blockquote>대형 기술주가 다시 시장 선두에 복귀했지만, 예전의 '매그니피센트 7'이라는 묶음으로는 설명하기 어렵다는 분석이 나왔다. 같은 뉴스레터는 유럽에서 잇따른 사고와 재난이 사보타주와 연결된다는 단서도 함께 다뤘다.
+<a href="https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e">[WSJ]</a></blockquote>
 
-<b>7. 뉴멕시코 법무장관, Meta로부터 수십억 달러 받아내...빅테크 규제 공백 메우나</b>
-<blockquote>Raúl Torrez 뉴멕시코 법무장관이 Meta를 상대로 수십억 달러를 받아냈고, AI 경쟁을 핵무기에 비유하는 등 빅테크 견제에 앞장서고 있다. 비판론자들은 그가 일자리를 쫓아내고 있다고 지적하는 반면, 지지자들은 워싱턴이 손 놓은 빈자리를 채우고 있다고 평가한다.
-<a href="https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb">[WSJ]</a></blockquote>
+<b>7. 미국 소송 전문 로펌, 일반 변호사에 보너스 $32만 지급...사모신용 부실이 일감 키워</b>
+<blockquote>미국 주요 소송 전문 로펌들이 일반 변호사에게 $32만의 보너스를 지급하기로 했다. 시니어 어소시에이트와 카운슬의 기본급은 2027년 최대 $45.5만까지 오른다. 사모신용 관련 문제가 불거지면서 소송 수요가 늘어난 점이 배경으로 꼽힌다.
+<a href="https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6">[FT]</a></blockquote>
+
+<b>8. 미국, 쿠바 인근 군사력 증강...타격설 확산 속 "훈련 목적" 선 긋기</b>
+<blockquote>미국이 쿠바 인근에서 군사 주둔을 늘리면서 타격 가능성을 둘러싼 관측이 커지고 있다. 트럼프 행정부는 쿠바 공산 정권을 향한 수사 수위를 높이고 있지만, 병력 배치는 훈련 차원이라는 입장이다. 카리브해 지정학 긴장이 한층 고조되는 양상이다.
+<a href="https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb">[FT]</a></blockquote>
+
+<b>9. 우크라이나 전쟁 여파 인접국으로 확산...핀란드 순항미사일 격추, 폴란드·몰도바 드론 추락</b>
+<blockquote>핀란드가 러시아 순항미사일로 의심되는 물체를 격추한 가운데, 폴란드와 몰도바에서도 자국 영토에 드론이 추락했다고 밝혔다. 러시아의 우크라이나 전쟁이 국경을 넘어 유럽 각국으로 번지는 모습이다.
+<a href="https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42">[FT]</a></blockquote>
+
+<b>10. 이스라엘, 베이루트 인근서 Hezbollah 사령관 제거...Tel Aviv선 Eisenkot 정부 규탄 시위</b>
+<blockquote>이스라엘이 베이루트 인근 공습으로 Hezbollah 사령관 Bilal Abu Issa를 사살했다. 같은 시각 Tel Aviv에서는 Eisenkot 정부에 항의하는 시위가 격화돼 충돌 과정에서 120명 넘게 다쳤다. 대외 군사 작전과 국내 정치 불안이 동시에 불거진 상황이다.
+<a href="https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363">[FT]</a></blockquote>
+
+<b>11. 이스라엘, 레바논서 Hezbollah 최고위 군사 지휘관 제거...Eisenkot 신정부 첫 고위급 타깃</b>
+<blockquote>이스라엘이 레바논에서 Hezbollah의 최고위급 군사 지휘관을 제거했다. Gadi Eisenkot 총리가 이끄는 새 정부 출범 이후 레바논에서 이뤄진 첫 고위급 인사 살해다. 중동 정세의 긴장 수위가 한 단계 더 올라갔다.
+<a href="https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301">[WSJ]</a></blockquote>
+
+<b>12. 미-캐나다 전력 갈등 새 불씨...가뭄·혹한에 수력 공급 차질</b>
+<blockquote>장기 가뭄과 극심한 한파로 캐나다산 전력 공급이 타격을 입으면서 미국과 캐나다 관계에 새로운 균열이 생기고 있다. New England 지역 전력 업체들은 부당하다며 반발하고 나섰다. 북미 전력 수급 불안이 양국 간 현안으로 번지는 모습이다.
+<a href="https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f">[FT]</a></blockquote>
+
+<b>13. 트럼프 행정부, 미국 거주 소말리아 이민자의 본국 송금 금지 추진...행정명령 예고</b>
+<blockquote>트럼프 행정부가 미국에 사는 소말리아 이민자들이 본국으로 보내는 송금을 막는 방안을 추진한다. 트럼프 대통령은 행정명령을 통해 송금을 금지하겠다고 밝혔다. 이민자 송금 자체를 겨냥한 정책이라는 점에서 향후 적용 범위가 주목된다.
+<a href="https://www.wsj.com/politics/policy/trump-plans-ban-on-money-sent-to-somalia-3d8b97a5">[WSJ]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
