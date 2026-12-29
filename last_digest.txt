@@ -4,137 +4,85 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. 미국, 아바나 해군기지 타격...쿠바 압박 캠페인 군사 단계로 격상</b>
-<blockquote>미국이 아바나의 해군 기지를 공격하며 대(對)쿠바 압박 캠페인의 수위를 끌어올렸다. 쿠바 정부는 "제한적이지만 전혀 정당화될 수 없는 공격"이라며 강하게 규탄했다.
-<a href="https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e">[FT]</a></blockquote>
+<b>1. WSJ 달러지수 100.78로 0.19% 상승...2거래일 연속 오르며 달러 강세 이어가</b>
+<blockquote>WSJ 달러지수가 0.2% 가까이 오른 100.78에 거래를 마쳤다. 이틀 연속 상승세다. 아시아 통화는 미국의 쿠바 공습 여파를 가늠하며 관망하는 흐름이었다.
+<a href="https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17">[WSJ]</a></blockquote>
 
-<b>2. 미·쿠바 군 첫 직접 충돌...쿠바 본토 타격의 사실관계</b>
-<blockquote>이번 공습은 쿠바 현지에서 미군과 쿠바군이 처음으로 직접 맞붙은 사건으로 기록됐다. WSJ는 지금까지 확인된 사실을 정리해 보도했다.
-<a href="https://www.wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649">[WSJ]</a></blockquote>
+<b>2. 미 증시 하락, 국채금리 상승에 연말 한산한 장세...차입비용 부담 부각</b>
+<blockquote>미국 증시가 하락 마감했다. 국채 수익률이 오른 데다 연말 마지막 주라 거래도 한산했다. 금리 상승이 주가를 누르는 모습이었다.
+<a href="https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b">[WSJ]</a></blockquote>
 
-<b>3. 트럼프 "추가 타격 예상 안 해"...WSJ 인터뷰서 미국 방어 위한 공습 강조</b>
-<blockquote>트럼프 대통령은 월요일 오전 WSJ와의 전화 인터뷰에서 이번 공격이 미국 방어를 위해 필요했다고 밝혔다. 추가 타격은 예상하지 않는다고 했으나, 같은 날 FT는 협상에 응하지 않으면 군사행동을 이어가겠다는 발언도 전했다.
-<a href="https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a">[WSJ]</a></blockquote>
+<b>3. 미 국채·유럽 금리 동반 상승...중동 공격·쿠바 공습에 지정학 우려 재점화</b>
+<blockquote>중동에서 새로운 공격이 이어지고 미국이 쿠바를 타격하면서 지정학적 우려가 다시 커졌다. 미 국채 수익률이 올랐고 유럽 국채 수익률도 함께 상승했다.
+<a href="https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9">[WSJ]</a></blockquote>
 
-<b>4. 트럼프, 쿠바에 '짧은' 협상 시한 제시...불응 시 추가 군사행동 예고</b>
-<blockquote>트럼프 대통령은 구체적인 요구사항은 밝히지 않은 채 아바나가 협상에 응하지 않으면 추가 군사행동을 명령하겠다고 말했다. 협상 창구는 '짧은' 기간만 열어두겠다는 입장이다.
-<a href="https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10">[FT]</a></blockquote>
+<b>4. 미 증시 소폭 하락...금리 상승과 아시아 AI주 급등 사이 줄다리기</b>
+<blockquote>미국 증시는 소폭 내림세를 보였다. 투자자들은 오른 차입비용과 아시아 시장에서 나타난 인공지능(AI) 관련주의 강한 흐름을 저울질했다.
+<a href="https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904">[WSJ]</a></blockquote>
 
-<b>5. Maduro 체포 이후 쿠바 정조준...트럼프 압박 캠페인 전개 과정</b>
-<blockquote>트럼프 대통령은 올해 1월 미군이 베네수엘라의 Maduro를 붙잡은 이후 공산국가 쿠바를 줄곧 겨냥해왔다. FT는 이번 공습에 이르기까지의 압박 캠페인 경과를 짚었다.
-<a href="https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f">[FT]</a></blockquote>
+<b>5. 금 선물 이틀 연속 하락...달러 강세·금리 상승에 Fed 의사록 주시</b>
+<blockquote>금 선물이 이틀 연속 내렸다. 달러가 강세를 보이고 국채 수익률이 오른 영향이다. 시장의 시선은 곧 공개될 Fed 의사록으로 쏠려 있다.
+<a href="https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f">[WSJ]</a></blockquote>
 
-<b>6. 트럼프의 쿠바 '불꽃놀이'는 도박...아바나 보복 vs 버티기 갈림길</b>
-<blockquote>FT는 이번 공습이 아바나 지도부의 대응에 따라 갈릴 위험한 승부수라고 평가했다. 쿠바가 보복에 나설지, 버티기에 들어갈지가 향후 전개의 관건으로 꼽힌다.
-<a href="https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5">[FT]</a></blockquote>
+<b>6. 러시아·중국, 미국의 쿠바 공습 규탄...UN 안보리 긴급회의로 확전 파장 확산</b>
+<blockquote>러시아와 중국이 미국의 쿠바 공격을 비난하고 나섰다. UN 안전보장이사회는 긴급회의를 열었다. 푸틴 대통령은 쿠바 지도자와의 통화에서 연대 의사를 밝혔다.
+<a href="https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd">[FT]</a></blockquote>
 
-<b>7. 쿠바 위협 명분 논란...트럼프 행정부 내부서도 "명확한 정보 없었다"</b>
-<blockquote>현직·전직 당국자들은 쿠바가 미국을 공격할 계획이 있었거나 실행할 능력이 있다는 명확한 정보는 없었다고 말했다. 드론 위협을 앞세운 트럼프 대통령의 공격 명분이 자국 행정부 일부 인사들의 평가와 엇갈리는 모습이다.
-<a href="https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1">[WSJ]</a></blockquote>
+<b>7. 미 공습 맞은 쿠바, 반체제 인사 단속 강화...공산 정권 체제 결속 시도</b>
+<blockquote>쿠바 당국이 저명한 인권운동가를 구금하고 경찰 순찰을 늘렸다. 미국의 공격 이후 정권이 힘을 과시하려는 움직임으로 해석된다.
+<a href="https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246">[FT]</a></blockquote>
 
-<b>8. 미국이 위협이라 한 쿠바 드론...전문가 "성능 제한적" 평가</b>
-<blockquote>워싱턴은 쿠바의 드론 프로그램이 국가안보에 위협이 된다고 주장했다. 그러나 전문가들은 해당 드론의 성능이 제한적이라고 본다.
-<a href="https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202">[FT]</a></blockquote>
+<b>8. 쿠바 공습에 민주당 의제 재편...전쟁권한 제한 표결·청문회 추진</b>
+<blockquote>미국의 쿠바 공격으로 비용 절감에 초점을 맞추려던 민주당의 새 의회 구상이 흔들리고 있다. 당 지도부는 트럼프 대통령의 군사권한을 제한하는 표결과 청문회를 추진하는 한편, 유권자 생활비 부담을 덜기 위한 입법도 병행할 계획이다.
+<a href="https://www.wsj.com/politics/democrats-rewrite-plans-for-new-congress-after-cuba-attack-756b3469">[WSJ]</a></blockquote>
 
-<b>9. 쿠바 공습에 미 의회·국제사회 반발...정치적 후폭풍 확산</b>
-<blockquote>트럼프 대통령의 최근 해외 군사행동을 두고 미 의원들의 반발이 거세다. 워싱턴과 주요국 수도에서도 규탄이 이어지고 있다.
-<a href="https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17">[FT]</a></blockquote>
+<b>9. 민주당, 쿠바 공습 즉각 제동 쉽지 않아...3월 중순 예산 대치가 분수령</b>
+<blockquote>새 의회에서 다수당이 되는 민주당이 트럼프 대통령의 쿠바 작전을 신속히 멈출 확실한 수단은 마땅치 않다는 분석이다. 애널리스트들은 3월 중순 예산 협상 전까지는 뚜렷한 방법이 없다고 지적했다.
+<a href="https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1">[FT]</a></blockquote>
 
-<b>10. 민주당, 추가 공습 차단 입법 시동...국제사회 비판 고조</b>
-<blockquote>민주당은 추가 공격을 막기 위한 움직임에 나섰고 국제사회의 비판도 커지고 있다. 이번 공습은 쿠바의 드론·미사일 프로그램을 겨냥한 것으로, 수개월에 걸친 압박 캠페인의 정점이었다.
-<a href="https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5">[FT]</a></blockquote>
+<b>10. 이란, 직접협상 제안 거부에도 유가 하락...시장은 협상 불발에 의미 부여 안 해</b>
+<blockquote>국제유가 선물이 하락 마감했다. 이란은 제재 해제와 이란 항구 봉쇄 해제가 포함되지 않는 한 미국의 직접 협상 제안을 받아들이지 않겠다는 입장이다. 시장은 이 거부 의사에 큰 비중을 두지 않았다.
+<a href="https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff">[WSJ]</a></blockquote>
 
-<b>11. 공습 직후 쿠바 내부 단속 강화...체포·감시·밀고로 반체제 억압</b>
-<blockquote>활동가들은 미국의 공격이 있고 불과 몇 시간 뒤 예고됐던 탄압의 물결이 이미 시작됐다고 전했다. 쿠바 당국은 체포와 감시, 밀고를 동원해 반체제 인사를 겨냥하고 있다.
-<a href="https://www.wsj.com/world/cuba-targets-dissent-with-arrests-surveillance-and-snitching-b8461c9a">[WSJ]</a></blockquote>
+<b>11. 유가 하락 마감...페르시아만 원유 흐름 유지가 중동 긴장 상쇄</b>
+<blockquote>페르시아만에서 원유 반출이 계속되면서 유가 선물이 내렸다. 이란의 선박 공격 강화와 미국과의 직접 협상 거부로 불거진 우려가 이 때문에 누그러졌다.
+<a href="https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba">[WSJ]</a></blockquote>
 
-<b>12. FAA, 쿠바 영공 미 항공기 운항 금지...항공사 결항·우회 비행</b>
-<blockquote>미 연방항공청(FAA)이 아바나 항구 타격 직후 미국 항공기의 쿠바 영공 진입을 금지했다. 이에 따라 항공사들이 항공편을 취소하거나 항로를 변경했다.
-<a href="https://www.wsj.com/business/airlines/airlines-cancel-reroute-flights-following-strike-on-cuba-667afdfb">[WSJ]</a></blockquote>
+<b>12. 이란 공격 확대에 선원 피해 급증...3월 이후 최악의 달, 호르무즈 원유 차단 압박</b>
+<blockquote>선원 사망자 수가 3월 이후 가장 많은 달로 기록됐다. 여러 수로에서 공격이 이어지는 가운데 테헤란이 호르무즈 해협을 통한 원유 흐름을 제한하려는 작전을 한층 강화하고 있다.
+<a href="https://www.wsj.com/world/middle-east/seafarers-suffer-deadliest-month-since-march-as-iran-steps-up-strikes-78f5e04b">[WSJ]</a></blockquote>
 
-<b>13. 쿠바 공습에 크루즈·항공주 약세...업종별 타격 부각</b>
-<blockquote>간밤 아바나 조선소 타격 소식에 미국 크루즈·항공 업종 주가가 장 초반 하락했다. 쿠바 사태의 영향이 관련 업종에 먼저 반영된 모습이다.
-<a href="https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef">[WSJ]</a></blockquote>
+<b>13. AI 메가딜에 글로벌 M&A 5조 달러 돌파...역대 두 번째 규모</b>
+<blockquote>AI 역량을 확보하려는 기업들의 인수 경쟁이 대형 딜을 이끌며 올해 글로벌 M&A 규모가 5조 달러를 넘어섰다. 역대 두 번째로 큰 거래 실적이다.
+<a href="https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad">[FT]</a></blockquote>
 
-<b>14. 미 증시 소폭 하락 마감...쿠바 사태 확전 우려는 제한적</b>
-<blockquote>뉴욕 증시는 소폭 내린 채 거래를 마쳤다. 투자자들은 간밤 쿠바 공습이 더 큰 분쟁으로 번지지 않기를 기대하는 분위기다.
-<a href="https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a">[WSJ]</a></blockquote>
+<b>14. 월가 투자은행, IPO 수수료 37억 달러...전년 대비 55% 급증</b>
+<blockquote>투자은행들의 기업공개(IPO) 관련 수입이 전년보다 55% 늘어난 37억 달러로 집계됐다. 상장 후 트레이딩 부진에도 수수료 수입이 이를 만회했다.
+<a href="https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08">[FT]</a></blockquote>
 
-<b>15. 나스닥, 쿠바 공습·반도체법 악재에 약세...낙폭은 장중 만회</b>
-<blockquote>나스닥은 쿠바 공습과 반도체법 이슈로 하락 압력을 받았다. 다만 증시는 오전 낙폭을 줄였고, 군사 공격이 광범위한 혼란으로 이어질 것이라는 우려는 떨쳐냈다.
-<a href="https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905">[WSJ]</a></blockquote>
+<b>15. Economist, 2027년 증시 폭락 가능성 진단...이익 증가세 지속 가능성에 의문</b>
+<blockquote>2027년에 증시가 마침내 폭락할지를 짚었다. 반드시 그렇지는 않다는 것이 결론이지만, 기업 이익 증가세가 지속하기 어려울 만큼 과열됐다고 경고했다.
+<a href="https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027">[Economist]</a></blockquote>
 
-<b>16. 미 국채금리 보합권...쿠바 공습에도 위험 거래 자제 속 제자리</b>
-<blockquote>미 국채 금리는 거의 변동이 없었다. 쿠바 군사시설 타격 이후 투자자들이 위험 자산 거래를 피한 가운데 금리는 제자리걸음을 했다.
-<a href="https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180">[WSJ]</a></blockquote>
+<b>16. 미국 저소득층, 카드 지출 증가 주도...소비자 비관론 속 '둠스펜딩'이 경기 지탱</b>
+<blockquote>소비자 심리는 비관적이지만 저소득 가구가 신용·직불카드 전체 지출 증가율을 이끄는 것으로 나타났다. 이른바 '둠스펜딩'이 미국 경제에 씁쓸한 성장 동력이 되고 있다.
+<a href="https://www.ft.com/content/98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8">[FT]</a></blockquote>
 
-<b>17. 달러, 쿠바 공격 후 주요국 통화 대비 강세...안전자산 수요 반영</b>
-<blockquote>트럼프 대통령이 아바나 해군 조선소를 공격했다고 밝힌 뒤 달러가 주요 선진국 통화 대비 올랐다. 안전자산 선호가 달러 매수로 이어졌다.
-<a href="https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed">[WSJ]</a></blockquote>
+<b>17. 미 주택가격 상승세 둔화...10월 Case-Shiller 전년비 1.9%</b>
+<blockquote>S&amp;P Cotality Case-Shiller 전국 주택가격지수가 10월까지 12개월간 1.9% 올랐다. 9월의 2.1%보다 소폭 낮아진 수치다.
+<a href="https://www.wsj.com/economy/housing/u-s-home-price-growth-moderated-slightly-in-october-d5d88135">[WSJ]</a></blockquote>
 
-<b>18. 국제유가 하락 마감...쿠바 공습은 "지정학 리스크 요인 추가" 수준</b>
-<blockquote>미 군사시설 타격에도 원유 선물은 하락 마감했다. 시장은 이번 공습이 지정학적 위험 요인을 하나 더한 것 외에 영향은 크지 않다고 본다.
-<a href="https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff">[WSJ]</a></blockquote>
+<b>18. 브라질 기업 부도율 10년 만의 최고...고금리가 기업 재무 압박</b>
+<blockquote>브라질 기업들의 디폴트가 10년 만에 가장 높은 수준으로 올랐다. 높은 금리 수준이 기업 재무에 부담으로 작용하고 있다.
+<a href="https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588">[FT]</a></blockquote>
 
-<b>19. 유가, 쿠바 공습 상승분 반납...시장은 "드론 무력화" 명분에 무덤덤</b>
-<blockquote>월요일 유가는 쿠바 공습 소식으로 올랐던 장 초반 상승분을 반납하고 하락 마감했다. 트럼프 행정부는 이번 공습이 쿠바의 드론 프로그램을 무력화하기 위한 것이라고 설명했다.
-<a href="https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844">[WSJ]</a></blockquote>
+<b>19. 민주당 첫 AI 안전 청문회, 2월 9일 개최...Musk·Zuckerberg 등 빅테크 수장 증인 출석</b>
+<blockquote>새 의회가 여는 민주당의 첫 대형 AI 안전 청문회에 Elon Musk, Mark Zuckerberg, OpenAI·Anthropic·Google 경영진이 증인으로 나온다. 일정은 2월 9일이다.
+<a href="https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c">[FT]</a></blockquote>
 
-<b>20. 금 선물 하락...달러·금리 동반 상승에 안전자산 매력 후퇴</b>
-<blockquote>금 선물은 하락 마감했다. 쿠바 공습 이후 안전자산 수요로 달러가 오르고 금리도 소폭 올랐다.
-<a href="https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c">[WSJ]</a></blockquote>
-
-<b>21. 올해 금은 안전자산보다 주식에 가까웠다...9월 이후 S&P 500과 동반 하락</b>
-<blockquote>WSJ는 기이했던 2026년 금 시장을 돌아보며 금이 9월 이후 대체로 S&P 500과 함께 떨어졌다고 짚었다. 전통적 안전자산보다 주식처럼 거래된 한 해였다는 분석이다.
-<a href="https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f">[WSJ]</a></blockquote>
-
-<b>22. 미 천연가스 선물 급락...2월 이후 하루 최대 낙폭</b>
-<blockquote>미 천연가스 선물이 2월 이후 가장 큰 일일 하락폭을 기록했다. 주말 기상 예보에서 1월 들어서도 더 따뜻한 날씨가 이어질 것으로 나오며 예상 수요가 줄었다.
-<a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25">[WSJ]</a></blockquote>
-
-<b>23. 귀금속·팜유 등 기초소재 시황 점검...원자재 시장 동향 종합</b>
-<blockquote>WSJ Market Talk가 귀금속과 팜유 등 기초소재 시장의 최신 동향을 종합했다. 연말 원자재 시장 분위기를 가늠할 참고 자료다.
-<a href="https://www.wsj.com/finance/commodities-futures/basic-materials-roundup-market-talk-dd293bd7">[WSJ]</a></blockquote>
-
-<b>24. 이란, 미국의 직접협상 제안 거부...수개월째 교착 장기화</b>
-<blockquote>JD Vance 부통령과 Scott Bessent 재무장관이 이란에 새 서한을 보내 수개월째 이어진 교착 상태를 풀기 위한 협상을 제안했으나, 이란이 이를 거부했다. 전쟁 종결을 위한 직접 대화의 길은 당분간 열리지 않게 됐다.
-<a href="https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db">[WSJ]</a></blockquote>
-
-<b>25. 러시아 회색지대 공세 거칠어져...핀란드 미사일·세르비아 폭발 '우크라 보복' 정황</b>
-<blockquote>핀란드에 떨어진 미사일과 세르비아에서 일어난 폭발이 러시아의 우크라이나 관련 보복 성격으로 보인다고 Economist가 짚었다. 러시아가 궁지에 몰릴수록 회색지대 도발이 한층 거칠어지고 있다는 분석이다.
-<a href="https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier">[Economist]</a></blockquote>
-
-<b>26. 푸틴, 러시아 미사일의 핀란드 영공 침범 인정...NATO 영토 깊숙이 진입</b>
-<blockquote>푸틴 대통령이 우크라이나로 향하던 러시아 미사일이 12월 23일 핀란드 영공으로 넘어왔다고 인정했다. 미사일은 핀란드 영공 깊숙이, 즉 NATO 영토 안까지 들어왔다.
-<a href="https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed">[FT]</a></blockquote>
-
-<b>27. 중국, 미국 신규 반도체 통제에 "콧방귀"...보복 경고에 불안감 묻어나</b>
-<blockquote>중국은 미국의 새 반도체 수출통제를 비웃으며 보복을 시사했다. 그러나 Economist는 이런 위협 자체가 중국의 불안감을 드러낸다고 평가했다.
-<a href="https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls">[Economist]</a></blockquote>
-
-<b>28. 트럼프, 미 반도체법 비판...중국·대만과의 관계 흔들 가능성</b>
-<blockquote>중국의 첨단 반도체 확보를 막기 위해 추진된 법안에 트럼프 대통령이 반대 목소리를 냈다. 이로 인해 미국과 중국, 미국과 대만의 관계에 문제가 생길 수 있다는 관측이 나온다.
-<a href="https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f">[WSJ]</a></blockquote>
-
-<b>29. AI가 고용시장 재편...시니어는 웃고 주니어는 울었다</b>
-<blockquote>WSJ는 AI가 노동시장을 어떻게 바꾸고 있는지에 대한 증거가 선명해지고 있다고 전했다. 숙련 근로자는 수혜를 보는 반면 초급 근로자는 타격을 받고 있으며, 2027년 전망에도 영향을 줄 것으로 분석했다.
-<a href="https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a">[WSJ]</a></blockquote>
-
-<b>30. AI 생성 이력서 범람에 채용 방식 회귀...디지털 지원서 가치 하락</b>
-<blockquote>봇이 만들어낸 이력서가 넘쳐나면서 디지털 지원서의 가치가 떨어지고 있다. 이에 채용 담당자들이 과거의 인재 발굴 방식으로 돌아가는 움직임이 나타나고 있다고 Economist가 전했다.
-<a href="https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways">[Economist]</a></blockquote>
-
-<b>31. 트럼프, 푸에르토리코 감독위원 임명 추진...전력公 파산 장기화 속 의회 권력 교체 앞두고</b>
-<blockquote>트럼프 대통령이 민주당이 의회 다수당이 되기 전에 푸에르토리코 재정감독위원회 위원들을 임명할 것으로 예상된다. 푸에르토리코 전력 공기업의 파산 절차는 여전히 마무리되지 않고 있다.
-<a href="https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321">[WSJ]</a></blockquote>
-
-<b>32. Coinbase, 크리스마스 해킹으로 약 $8,600만 손실...보안 결함 악용</b>
-<blockquote>Coinbase 최고보안책임자는 버그를 악용한 해커들이 암호화폐 거래소의 회사 자금을 빼돌렸다고 밝혔다. 크리스마스 당일 발생한 이번 해킹의 피해액은 약 $8,600만으로 추정된다.
-<a href="https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06">[WSJ]</a></blockquote>
-
-<b>33. 아시아 증시 변동성 확대...급등락 장세 속 투자 기회 모색</b>
-<blockquote>WSJ는 아시아 시장의 급격한 등락 속에서 수익을 내는 방법을 다뤘다. 투자와 자산관리 업계의 분석과 통찰을 모은 기사다.
-<a href="https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109">[WSJ]</a></blockquote>
+<b>20. 미국 반도체 수출통제 역대 최강도...칩 전쟁 위험한 새 국면 진입</b>
+<blockquote>미국이 내놓은 최신 수출통제 조치가 지금까지 중 가장 강력한 것으로 평가된다. Economist는 반도체를 둘러싼 갈등이 위험한 새 단계에 접어들었다고 진단했다.
+<a href="https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase">[Economist]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
