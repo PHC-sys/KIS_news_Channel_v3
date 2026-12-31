@@ -4,125 +4,77 @@
 
 ✅ <b>간밤의 주요 헤드라인</b>
 
-<b>1. Fed 12월 FOMC 의사록 공개...추가 금리 인상 기조 재확인</b>
-<blockquote>Fed가 올해 마지막 정책회의 의사록에서 끈질긴 인플레이션에 초점을 맞추고 추가 인상 의지를 분명히 했다. 올해 두 차례 단행한 금리 인상만으로는 물가 상승세를 잡기에 충분하지 않다는 우려가 담겼다.
-<a href="https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e">[WSJ]</a></blockquote>
+<b>1. 트럼프, 이란 신규 타격 검토...호르무즈 공격에 외교 교착, 확전 우려 재부상</b>
+<blockquote>트럼프 대통령과 참모진이 이란에 대한 새로운 타격 방안을 논의한 것으로 전해졌다. 외교적 진전이 없는 데다 호르무즈 해협에서 이란의 공격이 이어지자 몇 주째 불만이 쌓인 끝에 나온 논의다.
+<a href="https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a">[WSJ]</a></blockquote>
 
-<b>2. 美 증시, 의사록 충격에 연말 랠리 기대 후퇴...기술주 매도 압력</b>
-<blockquote>Fed 의사록이 새해 추가 금리 인상 전망을 확인해주면서 미국 증시가 크게 하락했다. 연말 랠리 기대가 약해진 가운데 높은 차입비용에 대한 우려가 커지며 기술주가 매물 부담을 받았다. 거래가 한산한 연말 장세였다.
-<a href="https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b">[WSJ]</a> <a href="https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf">[FT]</a></blockquote>
+<b>2. 국제유가 반등...이란 재타격 보도에 과잉공급 전망 눌렸던 위험 프리미엄 부활</b>
+<blockquote>트럼프 대통령이 이란에 대한 새 공습을 검토 중이라는 보도에 유가가 급등했다. 그동안 글로벌 공급 과잉 기대로 하락세를 보이던 유가에 지정학적 위험 프리미엄이 다시 얹힌 모습이다. 선물 가격은 큰 폭으로 오른 채 장을 마쳤다.
+<a href="https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1">[WSJ]</a></blockquote>
 
-<b>3. WSJ 달러지수 100.87로 3거래일 연속 상승...긴축 기대가 달러 지지</b>
-<blockquote>WSJ 달러지수가 0.08% 오른 100.87을 기록했다. 3거래일 연속 상승세다.
-<a href="https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0">[WSJ]</a></blockquote>
+<b>3. 美 10년물 금리 5% 돌파 마감...2001년 이후 처음, 이란 리스크가 기름 부어</b>
+<blockquote>미국 국채 금리가 트럼프 대통령의 이란 추가 타격 검토 소식에 급등했다. 10년물 금리는 연말 기준 처음으로 5%를 웃돌며 2001년 이후 최고 수준에서 한 해를 마감했다. FT는 중동 지역 교전 재개 가능성에 트레이더들이 불안해하고 있다고 전했다.
+<a href="https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106">[WSJ]</a> <a href="https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893">[FT]</a></blockquote>
 
-<b>4. 금 선물 하락 마감...달러 3거래일 연속 강세에 눌려</b>
-<blockquote>달러가 3거래일 연속 오르자 금 선물이 약세로 장을 마쳤다.
-<a href="https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0">[WSJ]</a></blockquote>
+<b>4. 美 증시, 이란 긴장에 연말 약세...추가 금리 인상 우려 겹쳐</b>
+<blockquote>올해 마지막 거래일 미국 증시는 이란 추가 타격 가능성에 유가가 뛰고 금리 인상 우려가 커지면서 하락했다. 이날 시장의 중심은 주식보다 트럼프 대통령발 이슈로 크게 움직인 원자재 시장이었다는 평가가 나온다.
+<a href="https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a">[WSJ]</a></blockquote>
 
-<b>5. 美 원유 재고 500만 배럴 급증...유가 추가 하락 압력</b>
-<blockquote>EIA에 따르면 美 상업용 원유 재고가 500만 배럴 늘었다. WSJ 조사에서 애널리스트들은 90만 배럴 감소를 예상했다. 예상 밖 대규모 재고 증가에 원유 선물은 최근의 낙폭을 더 키웠다.
-<a href="https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78">[WSJ]</a></blockquote>
+<b>5. 美 증시, 2022년 이후 최악의 한 해...금리 상승·AI 투자 우려에 랠리 급제동</b>
+<blockquote>FT는 올해 미국 증시가 2022년 이후 가장 부진한 한 해로 마감했다고 전했다. 금리 상승과 AI 지출을 둘러싼 우려가 맞물리면서 거침없던 상승 랠리가 갑작스럽게 멈춰 섰다는 분석이다.
+<a href="https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459">[FT]</a></blockquote>
 
-<b>6. 후티 反사우디 공습에도 유가 하락...재고 증가가 중동 리스크 상쇄</b>
-<blockquote>예멘 후티 반군이 사우디 에너지 인프라를 새로 공격하고 중동 해상 운송에 대한 공격 확대 우려도 커졌지만, 유가는 내렸다. 美 원유 재고가 크게 늘었다는 소식이 지정학 불안을 상쇄했다.
-<a href="https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e">[WSJ]</a></blockquote>
+<b>6. 격동의 한 해 마감한 시장...브렌트 연간 +48%, 나스닥은 고점 대비 11% 이상 하락</b>
+<blockquote>글로벌 원유 벤치마크 가격은 올해 48% 상승으로 마무리됐다. 나스닥은 10월 고점보다 11% 넘게 낮은 수준에서 한 해를 마쳤다. 새해 시장도 불확실성이 한층 커진 채 출발하게 됐다.
+<a href="https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26">[WSJ]</a></blockquote>
 
-<b>7. 후티, 예멘 넘어 역내 패권 노린다...사우디 우위에 정면 도전</b>
-<blockquote>이코노미스트는 최근 거둔 성과에 자신감을 얻은 시아파 무장세력 후티가 예멘 밖으로 야심을 키우고 있다고 짚었다. 사우디아라비아의 지역 내 지배력에 도전하는 양상이다.
-<a href="https://www.economist.com/middle-east-and-africa/2026/12/30/the-houthis-are-developing-ambitions-beyond-yemen">[Economist]</a></blockquote>
+<b>7. 구리, 美 정제구리 15% 관세 부과에 급등...글로벌 공급 부족 우려 재점화</b>
+<blockquote>미국이 정제 구리 수입품에 15% 관세를 깜짝 부과하면서 구리 가격이 장중 사상 최대 상승폭을 기록했다. 관세는 1월 1일부터 적용된다. 글로벌 공급난에 대한 우려가 다시 커진 영향이다.
+<a href="https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50">[WSJ]</a> <a href="https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b">[FT]</a></blockquote>
 
-<b>8. 美 천연가스 선물 하락...2월물이 근월물로 첫 데뷔</b>
-<blockquote>뉴욕상업거래소(Nymex) 2월물이 근월물 자리에 처음 오른 가운데 美 천연가스 선물이 하락 마감했다. 시장은 재고 지표 발표를 앞두고 있다.
-<a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1">[WSJ]</a></blockquote>
+<b>8. 트럼프, 캐나다산 자동차·부품에 35% 관세...북미 공급망 압박 가중</b>
+<blockquote>트럼프 대통령이 캐나다산 자동차와 부품에 대한 수입 관세를 35%로 올리기로 했다. FT는 이번 결정이 자동차 공급망에 새로운 부담을 지울 것이라고 전했다.
+<a href="https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063">[FT]</a></blockquote>
 
-<b>9. 12월 시카고 PMI 53.9...전월 57.4보다 확장 속도 둔화</b>
-<blockquote>MNI가 집계하는 시카고 비즈니스 바로미터가 12월 53.9를 기록했다. 11월 57.4에서 내려앉아 기업 활동이 이어지긴 했으나 증가 속도는 느려졌다.
-<a href="https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92">[WSJ]</a></blockquote>
+<b>9. 美, 中 자동차 15년간 판매 금지 입법...국가안보 명분에 자동차 시장 지각변동</b>
+<blockquote>트럼프 대통령이 서명한 법에 따라 중국산 자동차는 국가안보를 이유로 15년간 미국 내 판매가 막힌다. 수입 차량으로 가격 부담을 덜려던 소비자들의 기대는 꺾이게 됐다.
+<a href="https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd">[WSJ]</a></blockquote>
 
-<b>10. 스페인 12월 물가 9개월 만에 최저...ECB 인상 직후 안도 신호</b>
-<blockquote>유로존 4위 경제국 스페인의 12월 소비자물가 상승률이 연료 가격 하락에 힘입어 예상보다 크게 둔화하며 9개월 만의 최저 수준으로 내려왔다. ECB가 이달 금리를 올린 직후여서 물가 압력이 식고 있다는 안도감을 주는 지표로 평가된다.
-<a href="https://www.wsj.com/economy/global/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices-8b856d5b">[WSJ]</a></blockquote>
+<b>10. 금·은, 연간 기준 사상 최악 성과...마지막 거래일 반등도 낙폭 만회엔 역부족</b>
+<blockquote>금과 은은 31일 상승 마감했지만, 올해 연간 성과는 역대 최악 수준을 기록했다. 하루 반등이 한 해의 부진을 만회하기에는 부족했다.
+<a href="https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748">[WSJ]</a></blockquote>
 
-<b>11. 쿠바 대통령 "제국 앞에 무릎 꿇지 않겠다"...美 공습 후 강경 대응</b>
-<blockquote>쿠바 대통령이 美의 공습 이후 "제국 앞에 무릎 꿇지 않겠다"고 밝혔다. 공산 정권이 워싱턴의 요구에 굴복하지 않겠다는 뜻을 분명히 한 발언으로 해석된다.
-<a href="https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413">[FT]</a></blockquote>
+<b>11. 달러/엔 162.47...BOJ 개입 가능성에 시장 촉각</b>
+<blockquote>달러/엔 환율은 전일과 비슷한 162.47엔 수준에 머물렀다. 엔화 약세가 이어지면서 일본 당국의 외환시장 개입 가능성에 대한 트레이더들의 기대가 계속 유지되고 있다고 XM은 전했다.
+<a href="https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78">[WSJ]</a></blockquote>
 
-<b>12. 쿠바 '재개방' 투자, 미상환 부채가 발목...경제 재건 난관 예고</b>
-<blockquote>쿠바가 올해 민영화 쪽으로 몇 가지 시늉을 보였지만, 갚지 못한 채무가 경제 재건의 어려움을 드러내고 있다고 FT는 짚었다. 이른바 쿠바 재개방 트레이드가 만만치 않다는 지적이다.
-<a href="https://www.ft.com/content/63a2e1ad-1f5b-4ed8-b84a-5360de71f20b">[FT]</a></blockquote>
+<b>12. 비트코인, 연말 양자 관련 랠리 반납...$49,109로 상승폭 축소</b>
+<blockquote>비트코인은 밤사이 $51,000을 넘어서며 고점을 찍었으나, 오후 거래에서는 상승폭이 줄어 0.6% 오른 $49,109를 기록했다. 양자 관련 기대감이 불러온 연말 랠리가 힘을 잃은 모습이다.
+<a href="https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993">[WSJ]</a></blockquote>
 
-<b>13. 러시아, 휴전 직전 우크라 전력·수도망 타격...광부 수백 명 갱도 고립</b>
-<blockquote>러시아가 이틀간의 휴전 발효를 몇 시간 앞두고 미사일을 퍼부어 우크라이나 전력과 수도 공급을 공격했다. 일부 지역이 정전됐고 광부 수백 명이 지하에 갇혔다.
-<a href="https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e">[FT]</a></blockquote>
+<b>13. 美 천연가스, 연간 27% 하락 마감...온화한 겨울에 난방 수요 부진</b>
+<blockquote>미국 천연가스 선물은 올해 27% 내린 채 거래를 마쳤다. 겨울 초입 날씨가 포근해 난방 수요가 제한되면서 통상적인 계절적 재고 인출 규모가 줄어든 영향이다.
+<a href="https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8">[WSJ]</a></blockquote>
 
-<b>14. 이란, 이스라엘이 과학자 암살했다 주장...사실이면 4월 이후 첫 이란 본토 타격</b>
-<blockquote>이란이 이스라엘의 과학자 암살을 주장하며 비난했다. 사실로 확인되면 4월 이후 이스라엘이 이란 영토에서 벌인 첫 살해 사건이 된다.
-<a href="https://www.ft.com/content/f2d9760e-312f-456b-bc14-cfa251d2a426">[FT]</a></blockquote>
+<b>14. 美 신규 실업수당 청구 18.8만 건...전주 18.2만 건 대비 증가</b>
+<blockquote>12월 26일로 끝난 주간 미국의 신규 실업수당 청구 건수는 18만8천 건으로, 직전 주(18만2천 건)보다 6천 건 늘었다고 노동부가 밝혔다.
+<a href="https://www.wsj.com/economy/jobs/u-s-jobless-claims-rose-last-week-cde7cd39">[WSJ]</a></blockquote>
 
-<b>15. 헤즈볼라 폭동, 레바논 국가 취약성 노출...무장해제 거부 지속</b>
-<blockquote>이코노미스트는 헤즈볼라가 일으킨 폭동이 레바논 정부의 허약함을 드러냈다고 평가했다. 민병대가 무장해제 시도에 계속 저항하고 있다.
-<a href="https://www.economist.com/middle-east-and-africa/2026/12/30/riots-by-hizbullah-expose-the-weakness-of-lebanons-state">[Economist]</a></blockquote>
+<b>15. 새해 첫 주 FX·채권 시장 관심은 美 고용...비농업 고용보고서 등 지표 줄줄이</b>
+<blockquote>2027년 첫 거래 주간에는 핵심 지표인 비농업 고용보고서를 비롯해 미국 노동시장 관련 지표가 잇따라 나온다. 외환·채권시장의 방향성을 가를 변수로 주목된다.
+<a href="https://www.wsj.com/economy/central-banking/week-ahead-for-fx-bonds-u-s-jobs-data-in-focus-in-first-trading-week-of-2027-a07f1880">[WSJ]</a></blockquote>
 
-<b>16. 펜타곤 "中, 대만 공격 옵션 확대"...인민해방군 현대화 속도</b>
-<blockquote>美 국방부 보고서가 중국 인민해방군이 군 현대화에서 진전을 이뤘고 대만을 무력으로 점령할 능력도 강화했다고 경고했다.
-<a href="https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d">[FT]</a></blockquote>
+<b>16. 영국 에너지 요금, 1월 대폭 인상 뒤 봄 인하폭 1%에 그칠 듯...Andy Burnham 생계비 공약 부담</b>
+<blockquote>Cornwall Insight는 1월 큰 폭의 요금 인상 이후 봄철 에너지 요금 인하 폭이 1%에 불과할 것으로 내다봤다. 생계비 부담을 줄이겠다는 Andy Burnham의 공약에 압박이 커지고 있다.
+<a href="https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80">[FT]</a></blockquote>
 
-<b>17. 튀르키예, 러 S-400 반출...F-35 구매 걸림돌 해소 시도</b>
-<blockquote>튀르키예가 F-35 구매를 가로막아온 러시아제 S-400 미사일 시스템을 반출했다. 수년간 이어진 워싱턴과 앙카라 간 마찰 요인을 해소하려는 조치다.
-<a href="https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d">[WSJ]</a> <a href="https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e">[FT]</a></blockquote>
+<b>17. 캐나다 '비상 현금 비축' 권고에 은행 인출 러시...AI 기반 사이버공격 대비가 불러온 현금 수요 폭증</b>
+<blockquote>캐나다 정부가 AI를 활용한 금융사 사이버공격에 대비해 비상용 현금을 갖춰 두라고 권고한 뒤 유통 현금이 사상 최대 수준으로 급증했다.
+<a href="https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8">[WSJ]</a></blockquote>
 
-<b>18. 독일 "러시아가 방산업체 방화 지시"...드론 부품사 노린 공작 적발</b>
-<blockquote>독일 검찰은 러시아가 라트비아 국적 2명에게 지시해 이달 초 드론 부품 제조업체 인근에 폭발물을 설치하려 했다고 밝혔다. 시도는 사전에 저지됐다.
-<a href="https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d">[FT]</a></blockquote>
-
-<b>19. EU, 역외 완성차업체 겨냥...이코노미스트 "보호주의 역풍 가능성"</b>
-<blockquote>EU가 역외 자동차 제조업체를 겨냥한 조치를 추진하고 있다. 이코노미스트는 이런 보호주의가 오히려 부메랑이 될 가능성이 크다고 지적했다.
-<a href="https://www.economist.com/europe/2026/12/30/the-eu-is-taking-aim-at-outside-car-manufacturers">[Economist]</a></blockquote>
-
-<b>20. 민주당, 의회 장악 앞두고 월가 정조준...카드·PE·주택 규제 예고</b>
-<blockquote>민주당이 의회 다수당 지위를 넘겨받으면서 신용카드, 사모펀드, 주택 분야에서 월가를 겨냥한 조치를 준비하고 있다.
-<a href="https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9">[WSJ]</a></blockquote>
-
-<b>21. 퇴임 앞둔 Ron Johnson 상원의원 "부채 위기가 재정개혁 유일한 동력일 수도"</b>
-<blockquote>공화당 소속으로 곧 퇴임하는 Ron Johnson 상원의원은 재정적자가 급증하는 만큼 의회가 행동에 나서야 한다고 촉구했다. 실제 美 부채 위기가 닥쳐야만 재정 개혁이 가능할 수 있다고 경고했다.
-<a href="https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5">[FT]</a></blockquote>
-
-<b>22. 美 태양광업계, 트럼프 신재생 규제에 총력 로비...수백만 달러 투입</b>
-<blockquote>美 태양광 업계가 트럼프 행정부의 신재생에너지 압박에 맞서 우군을 로비하고 반대 세력을 약화시키는 데 수백만 달러를 쓰고 있다.
-<a href="https://www.ft.com/content/088b64d3-0010-493e-9626-eecb4b45d060">[FT]</a></blockquote>
-
-<b>23. NRG, 텍사스에 32억 달러 가스발전소...하이퍼스케일러와 15년 PPA</b>
-<blockquote>NRG Energy가 투자등급 클라우드·AI 하이퍼스케일러와 15년 전력구매계약(PPA)을 맺고 텍사스에 32억 달러 규모 가스발전소를 짓는다. 신규 데이터센터 전력 수요 약 1GW를 충당하는 규모다.
-<a href="https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2">[WSJ]</a></blockquote>
-
-<b>24. 텍사스 데이터센터 계획 전력 130GW 초과...영국 전력망 생산량 웃돌아</b>
-<blockquote>텍사스주가 추진하는 데이터센터들이 소비할 수 있는 전력 용량은 130GW가 넘는다. 영국 전력망이 생산할 수 있는 양보다 많은 수준이다.
-<a href="https://www.wsj.com/tech/how-big-is-texas-data-center-plan-well-show-you-f5163565">[WSJ]</a></blockquote>
-
-<b>25. 중국 세제 개편 '찔끔'...지방정부 재원 마련은 여전히 과제</b>
-<blockquote>이코노미스트는 중국의 이번 세제 개편이 소폭에 그쳐 재정 개혁 의지가 부족하다고 평가했다. 지방정부에는 새로운 수입원이 필요하다는 지적이다. 중앙정부가 지방의 자율성과 책임성을 부담스러워한다는 분석도 나왔다.
-<a href="https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage">[Economist]</a> <a href="https://www.economist.com/leaders/2026/12/30/taxing-is-hard-even-in-china">[Economist]</a></blockquote>
-
-<b>26. 이코노미스트 "AI, 생산성 높인 흔적 못 찾았다"...가장 유망한 분야서도 효과 제한적</b>
-<blockquote>이코노미스트가 샅샅이 조사했지만 AI가 생산성을 끌어올렸다는 증거는 찾기 어려웠다. 가장 유망하다는 분야에서도 기술의 영향은 제한적인 것으로 나타났다.
-<a href="https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity">[Economist]</a></blockquote>
-
-<b>27. 2026년 차트로 본 시장...이란 전쟁이 채권·금·환율 뒤흔들었다</b>
-<blockquote>FT는 올해 이란 전쟁이 채권, 금, 통화 시장을 뒤흔들었다고 정리했다. 투자자들은 AI 붐에 대한 불안도 키웠다.
-<a href="https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e">[FT]</a></blockquote>
-
-<b>28. 올해 최고 성과 증시는 동유럽...2026년 글로벌 증시 성적표</b>
-<blockquote>이코노미스트가 집계한 2026년 증시 성과에서 동유럽 증시가 선두를 차지했다.
-<a href="https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026">[Economist]</a></blockquote>
-
-<b>29. Goldman Sachs, M&A 시장 점유율 사상 최고...월가 대형 IB 독주</b>
-<blockquote>올해 딜메이킹이 호황을 누린 가운데 Goldman Sachs가 M&A 시장에서 사상 최대 점유율을 차지했다. 월가 엘리트 투자은행들이 경쟁사와의 격차를 벌렸다.
-<a href="https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596">[FT]</a></blockquote>
-
-<b>30. SMFG, 인도 Yes Bank 인수...57억 달러 투입해 지분 62% 확보</b>
-<blockquote>Sumitomo Mitsui Banking Corp.가 인도 지점을 Yes Bank와 합병하고 최대 57억 달러를 증자해 경영권을 확보한다. 인도 은행에 대한 외국 기업 인수로는 역대 최대 규모다.
-<a href="https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae">[WSJ]</a> <a href="https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0">[FT]</a></blockquote>
+<b>18. 시진핑 신년사, 기술·외교 성과 부각...4연임 가능성 속 '강한 중국' 이미지 구축</b>
+<blockquote>시진핑 국가주석은 TV로 중계된 신년사에서 중국의 기술력과 외교 성과를 강조했다. WSJ는 이번 메시지가 시 주석의 4연임 기대를 뒷받침하는 성격이라고 분석했다.
+<a href="https://www.wsj.com/world/china/xis-new-year-speech-projects-image-of-a-resilient-innovative-china-3d78e160">[WSJ]</a></blockquote>
 
 ━━━━━━━━━━━━━━━━━━━━
 📡 <b>출처: WSJ · FT · The Economist</b>
